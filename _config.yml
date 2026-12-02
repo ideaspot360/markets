@@ -12,6 +12,7 @@ github_username: ideaspot360
 
 # Build settings
 markdown: kramdown
+timezone: Asia/Seoul
 kramdown:
   input: GFM
   syntax_highlighter: rouge
