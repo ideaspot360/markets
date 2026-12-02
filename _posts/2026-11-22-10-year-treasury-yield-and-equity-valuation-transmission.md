@@ -127,7 +127,7 @@ However, corporate debt maturity profiles are not infinite. Over $1.8 trillion i
 
 $$\Delta \text{Interest Expense} = \text{Debt Refinanced} \times (r_{\text{new}} - r_{\text{old}})$$
 
-For an enterprise with $10 billion in debt facing a 300 basis point refinancing spread, annual pretax interest expense increases by $300 million. This structural increase in debt service costs reduces net income margins, lowering earnings per share ($E_1$) and elevating the effective price-to-earnings multiple even in the absence of stock price changes.
+For an enterprise with $10 billion in debt facing a 300 basis point refinancing spread, annual pretax interest expense increases by $300 million. This structural increase in debt service costs reduces net income margins, lowering earnings per share ($$E_1$$) and elevating the effective price-to-earnings multiple even in the absence of stock price changes.
 
 ---
 
