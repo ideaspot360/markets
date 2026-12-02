@@ -569,7 +569,8 @@ pre code {
 
 .footer-links {
   display: flex;
-  gap: 48px;
+  flex-wrap: wrap;
+  gap: 24px 48px;
 }
 
 .footer-col {
@@ -752,4 +753,22 @@ pre code {
   border-radius: 20px;
   pointer-events: none;
   letter-spacing: 0.02em;
+}
+
+/* Mobile 375px Horizontal Overflow Prevention */
+html, body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+.katex-display {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 4px 0;
+}
+
+.category-pills {
+  max-width: 100%;
+  overflow-x: auto;
 }
