@@ -148,11 +148,11 @@ The lower panel of Figures 1 and 2 details the running Maximum Drawdown (MDD) tr
 A pivotal mathematical concept uncovered by our backtest is the asymmetrical behavior of **Distribution Compounding** in different market regimes.
 
 ### The Mathematical Mechanics of Reverse Compounding
-Let portfolio wealth at time $t$ under continuous dividend reinvestment be defined as:
+Let portfolio wealth at time $$t$$ under continuous dividend reinvestment be defined as:
 
 $$W_t = N_t \times P_t$$
 
-where $N_t$ is the accumulated share count and $P_t$ is the market price per share. On an ex-dividend date $t_d$ with net cash distribution $D_{t_d}$, additional shares purchased are given by:
+where $$N_t$$ is the accumulated share count and $$P_t$$ is the market price per share. On an ex-dividend date $$t_d$$ with net cash distribution $$D_{t_d}$$, additional shares purchased are given by:
 
 $$\Delta N_{t_d} = \frac{N_{t_d - 1} \times D_{t_d}}{P_{t_d}}$$
 
@@ -160,7 +160,7 @@ yielding an updated share balance of:
 
 $$N_{t_d} = N_{t_d - 1} \left(1 + \frac{D_{t_d}}{P_{t_d}}\right)$$
 
-In an expanding market where the underlying price $P_t$ appreciates or remains stable ($P_T \ge P_0$), the compounded share count acts as a powerful performance multiplier:
+In an expanding market where the underlying price $$P_t$$ appreciates or remains stable ($$P_T \ge P_0$$), the compounded share count acts as a powerful performance multiplier:
 
 $$\text{TR Bonus} = W_{\text{reinvest}, T} - W_{\text{hold}, T} > 0$$
 
@@ -171,7 +171,7 @@ This positive compounding bonus was directly validated in our 1-year results:
 - **JEPI**: Reinvested TR (+8.81%) exceeded Hold (+8.57%) by **+0.24%p**.
 
 ### The Downside Threat: When Reinvestment Accelerates Losses
-However, allocators must recognize the severe mathematical threat that emerges when a covered call ETF enters a prolonged secular downtrend or deep bear market ($P_t \ll P_0$). 
+However, allocators must recognize the severe mathematical threat that emerges when a covered call ETF enters a prolonged secular downtrend or deep bear market ($$P_t \ll P_0$$). 
 
 When a fund distributes yields of 12% to 15% through internal NAV depletion while its share price drops, the dollar distribution per share shrinks:
 

@@ -68,22 +68,22 @@ The direct theoretical link between interest rates and stock valuations is deriv
 $$P_0 = \frac{D_1}{r - g}$$
 
 Where:
-- $P_0$ represents the intrinsic value of the equity asset,
-- $D_1$ represents next period expected dividends or free cash flow,
-- $r$ represents the required rate of return (equity discount rate),
-- $g$ represents the perpetual expected growth rate of cash flows.
+- $$P_0$$ represents the intrinsic value of the equity asset,
+- $$D_1$$ represents next period expected dividends or free cash flow,
+- $$r$$ represents the required rate of return (equity discount rate),
+- $$g$$ represents the perpetual expected growth rate of cash flows.
 
-The required rate of return $r$ is formulated via the Capital Asset Pricing Model (CAPM):
+The required rate of return $$r$$ is formulated via the Capital Asset Pricing Model (CAPM):
 
 $$r = R_f + \beta \times (\text{ERP})$$
 
-Where $R_f$ is the risk-free rate (proxied by the 10-Year Treasury yield), $\beta$ is market beta, and $\text{ERP}$ is the Equity Risk Premium. 
+Where $$R_f$$ is the risk-free rate (proxied by the 10-Year Treasury yield), $$\beta$$ is market beta, and $$\text{ERP}$$ is the Equity Risk Premium. 
 
-When the 10-Year Treasury yield ($R_f$) rises from 1.50% to 4.50%, the baseline required discount rate $r$ shifts upward by 300 basis points. Assuming an equity risk premium of 3.00% and a perpetual long-run growth rate $g$ of 2.00%:
-- Under a 1.50% risk-free rate: $r = 1.50\% + 3.00\% = 4.50\%$. The valuation spread $(r - g) = 4.50\% - 2.00\% = 2.50\%$, yielding an implied theoretical multiple of $\frac{1}{0.025} = 40.0\text{x}$.
-- Under a 4.50% risk-free rate: $r = 4.50\% + 3.00\% = 7.50\%$. The valuation spread $(r - g) = 7.50\% - 2.00\% = 5.50\%$, yielding an implied theoretical multiple of $\frac{1}{0.055} = 18.18\text{x}$.
+When the 10-Year Treasury yield ($$R_f$$) rises from 1.50% to 4.50%, the baseline required discount rate $$r$$ shifts upward by 300 basis points. Assuming an equity risk premium of 3.00% and a perpetual long-run growth rate $$g$$ of 2.00%:
+- Under a 1.50% risk-free rate: $$r = 1.50\% + 3.00\% = 4.50\%$$. The valuation spread $$(r - g) = 4.50\% - 2.00\% = 2.50\%$$, yielding an implied theoretical multiple of $$\frac{1}{0.025} = 40.0\text{x}$$.
+- Under a 4.50% risk-free rate: $$r = 4.50\% + 3.00\% = 7.50\%$$. The valuation spread $$(r - g) = 7.50\% - 2.00\% = 5.50\%$$, yielding an implied theoretical multiple of $$\frac{1}{0.055} = 18.18\text{x}$$.
 
-This mathematical reality highlights an unavoidable truth: holding perpetual cash flow growth ($g$) constant, an expansion in the baseline risk-free rate widens the denominator, mechanically forcing equilibrium valuation multiples to contract.
+This mathematical reality highlights an unavoidable truth: holding perpetual cash flow growth ($$g$$) constant, an expansion in the baseline risk-free rate widens the denominator, mechanically forcing equilibrium valuation multiples to contract.
 
 ### ② Channel 2: The Equity Risk Premium (ERP) Arbitrage & Cash Competition
 
@@ -94,8 +94,8 @@ The Equity Risk Premium (ERP) on a forward basis is defined as:
 $$\text{ERP} = \left(\frac{E_1}{P_0}\right) - Y_{10Y}$$
 
 Where:
-- $\frac{E_1}{P_0}$ represents the forward earnings yield of the S&P 500 (the mathematical inverse of the forward P/E ratio),
-- $Y_{10Y}$ represents the nominal yield on the 10-Year U.S. Treasury note.
+- $$\frac{E_1}{P_0}$$ represents the forward earnings yield of the S&P 500 (the mathematical inverse of the forward P/E ratio),
+- $$Y_{10Y}$$ represents the nominal yield on the 10-Year U.S. Treasury note.
 
 With the S&P 500 trading at 21.8x forward consensus earnings, the aggregate earnings yield stands at:
 
@@ -147,7 +147,7 @@ The infographic below illustrates the multi-layered transmission framework, conn
 
 To understand the mathematical boundaries governing equity pricing, we analyze a deterministic valuation sensitivity matrix. The model holds 2026 consensus normalized S&P 500 earnings per share at $275.00, evaluating theoretical fair value multiples across varying 10-Year Treasury yield environments and target risk premiums.
 
-| 10Y UST Yield ($Y_{10Y}$) | Target ERP Spread | Required Earnings Yield ($E/P$) | Implied Fair P/E Multiple | Theoretical S&P 500 Index Level | Valuation Deviation vs. Current (21.8x) | Macro Regime Classification |
+| 10Y UST Yield ($$Y_{10Y}$$) | Target ERP Spread | Required Earnings Yield ($$E/P$$) | Implied Fair P/E Multiple | Theoretical S&P 500 Index Level | Valuation Deviation vs. Current (21.8x) | Macro Regime Classification |
 | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
 | **2.00%** | +2.50% | 4.50% | **22.2x** | 6,105 | +1.8% | ZIRP / Pandemic Stimulus Era |
 | **3.00%** | +2.00% | 5.00% | **20.0x** | 5,500 | -8.3% | Moderate Neutral Benchmark |
@@ -161,7 +161,7 @@ To understand the mathematical boundaries governing equity pricing, we analyze a
 ### Deconstructing the Matrix Findings
 
 1. **The Magnitude of Valuation Distortion**: If the S&P 500 were priced to reflect a modest equity risk premium of +150 basis points above the current 4.45% Treasury yield, the equilibrium earnings yield would equal 5.95%. This equates to an equilibrium P/E multiple of 16.8x, representing an index fair value near 4,620.
-2. **The Growth Expectation Offset**: The current market price of 21.8x P/E can be justified under capital asset pricing models only if cash flow growth expectations ($g$) have risen significantly, primarily driven by anticipated artificial intelligence productivity gains, or if market participants anticipate rapid, sustained Federal Reserve rate cuts down to 3.00%.
+2. **The Growth Expectation Offset**: The current market price of 21.8x P/E can be justified under capital asset pricing models only if cash flow growth expectations ($$g$$) have risen significantly, primarily driven by anticipated artificial intelligence productivity gains, or if market participants anticipate rapid, sustained Federal Reserve rate cuts down to 3.00%.
 3. **Asymmetric Risk-Return Profile**: If 10-year yields rise further toward 5.00% due to expanded Treasury debt auction supply, the mathematical pressure toward 15.4x–16.5x multiples increases considerably.
 
 ---

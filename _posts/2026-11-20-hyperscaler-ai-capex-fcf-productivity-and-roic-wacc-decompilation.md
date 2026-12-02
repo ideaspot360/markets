@@ -70,7 +70,7 @@ Hyperscaler capital expenditures are distributed across four structural componen
 3. **Power Interconnection & Dedicated Energy Offtake (16% to 20%)**: Capitalized investments in substation interconnections, high-voltage transmission lines, and long-term utility agreements, including direct power purchase agreements (PPAs) with nuclear, geothermal, and natural gas thermal operators.
 4. **Proprietary ASIC Development (12% to 15%)**: Sustained capital commitment to internal silicon engineering programs—such as Google's Tensor Processing Units (TPU v5p/v6e), Amazon's Trainium2 and Inferentia2, and Microsoft's Maia 100—designed to establish captive architectural independence from external merchant silicon.
 
-The mathematical consequence of this infrastructure deployment is an unprecedented expansion of the Reinvestment Rate ($\text{RR}$), defined as:
+The mathematical consequence of this infrastructure deployment is an unprecedented expansion of the Reinvestment Rate ($$\text{RR}$$), defined as:
 
 $$\text{Reinvestment Rate} = \frac{\text{Capital Expenditures}}{\text{Cash Flow from Operations}}$$
 
@@ -80,7 +80,7 @@ Prior to FY2022, hyperscalers operated with a median Reinvestment Rate of 37.2%,
 
 ## 2. The ROIC vs. WACC Spread Framework: Economic Value Added Compression
 
-In corporate valuation theory, sustainable equity value creation is governed not by nominal top-line revenue growth, but by the magnitude of the spread between Return on Invested Capital ($\text{ROIC}$) and the Weighted Average Cost of Capital ($\text{WACC}$). The fundamental decompilation of hyperscaler capital allocation connects three foundational identities:
+In corporate valuation theory, sustainable equity value creation is governed not by nominal top-line revenue growth, but by the magnitude of the spread between Return on Invested Capital ($$\text{ROIC}$$) and the Weighted Average Cost of Capital ($$\text{WACC}$$). The fundamental decompilation of hyperscaler capital allocation connects three foundational identities:
 
 $$\text{ROIC} = \frac{\text{NOPAT}}{\text{Invested Capital}}, \quad \text{EVA} = \text{Invested Capital} \times (\text{ROIC} - \text{WACC}), \quad \text{FCF} = \text{CFO} - \text{CapEx}$$
 
@@ -90,15 +90,15 @@ $$\text{EVA Spread} = \text{ROIC} - \text{WACC}$$
 
 $$\text{Economic Value Added (EVA)} = \text{Invested Capital} \times (\text{ROIC} - \text{WACC})$$
 
-When $\text{ROIC} > \text{WACC}$, capital reinvestment compounds economic net worth and justifies valuation multiples above asset replacement value. However, if $\text{ROIC}$ contracts toward $\text{WACC}$, additional capital deployment ceases to create economic value and functions as value-neutral or value-destructive balance sheet expansion, regardless of accounting revenue growth rates.
+When $$\text{ROIC} > \text{WACC}$$, capital reinvestment compounds economic net worth and justifies valuation multiples above asset replacement value. However, if $$\text{ROIC}$$ contracts toward $$\text{WACC}$$, additional capital deployment ceases to create economic value and functions as value-neutral or value-destructive balance sheet expansion, regardless of accounting revenue growth rates.
 
 ### Theoretical Formulation of Invested Capital & ROIC
 
-Return on Invested Capital is computed using Net Operating Profit After Tax ($\text{NOPAT}$) divided by average Invested Capital ($\text{IC}$):
+Return on Invested Capital is computed using Net Operating Profit After Tax ($$\text{NOPAT}$$) divided by average Invested Capital ($$\text{IC}$$):
 
 $$\text{ROIC} = \frac{\text{NOPAT}}{\text{Invested Capital}} = \frac{\text{EBIT} \times (1 - t)}{\text{Total Debt} + \text{Total Equity} - \text{Excess Cash}}$$
 
-where $t$ represents the effective corporate marginal cash tax rate, and Invested Capital isolates operating assets deployed in core business activities, net of non-operating cash reserves and non-interest-bearing current liabilities (NIBCL).
+where $$t$$ represents the effective corporate marginal cash tax rate, and Invested Capital isolates operating assets deployed in core business activities, net of non-operating cash reserves and non-interest-bearing current liabilities (NIBCL).
 
 ### Cost of Capital (WACC) Dynamics in an Elevated Sovereign Rate Regime
 
@@ -106,11 +106,11 @@ The Weighted Average Cost of Capital is formulated as:
 
 $$WACC = \left( \frac{E}{V} \times K_e \right) + \left( \frac{D}{V} \times K_d \times (1 - t) \right)$$
 
-where $E/V$ is the equity weight of total enterprise value, $D/V$ is the debt weight, $K_d$ is the pre-tax marginal cost of debt, and $K_e$ is the cost of equity derived from the Capital Asset Pricing Model (CAPM):
+where $$E/V$$ is the equity weight of total enterprise value, $$D/V$$ is the debt weight, $$K_d$$ is the pre-tax marginal cost of debt, and $$K_e$$ is the cost of equity derived from the Capital Asset Pricing Model (CAPM):
 
 $$K_e = R_f + \beta_i \times \text{Equity Risk Premium (ERP)}$$
 
-With the U.S. 10-Year Treasury Yield ($R_f$) anchored near 4.40%, an institutional Equity Risk Premium ($ERP$) estimated at 4.60%, and megacap equity betas ($\beta$) situated between 1.05 and 1.25, the nominal cost of equity across technology leaders sits between 9.2% and 10.1%. When combined with post-tax marginal debt costs ($K_d \times (1 - t) \approx 3.8\%$), institutional baseline WACC hurdles for hyperscalers have reset significantly higher:
+With the U.S. 10-Year Treasury Yield ($$R_f$$) anchored near 4.40%, an institutional Equity Risk Premium ($$ERP$$) estimated at 4.60%, and megacap equity betas ($$\beta$$) situated between 1.05 and 1.25, the nominal cost of equity across technology leaders sits between 9.2% and 10.1%. When combined with post-tax marginal debt costs ($$K_d \times (1 - t) \approx 3.8\%$$), institutional baseline WACC hurdles for hyperscalers have reset significantly higher:
 
 - **Alphabet WACC**: 9.2%
 - **Microsoft WACC**: 9.0%
@@ -129,7 +129,7 @@ To evaluate economic value creation during the AI infrastructure transition, we 
 | **FY2026E ROIC** | 22.4% | 25.6% | 23.8% | 12.5% |
 | **FY2026E WACC** | 9.2% | 9.0% | 9.6% | 8.8% |
 | **FY2026E EVA Spread** | **+13.2%** | **+16.6%** | **+14.2%** | **+3.7%** |
-| **Spread Contraction ($\Delta$)** | **-1,150 bps** | **-1,170 bps** | **-1,090 bps** | **-650 bps** |
+| **Spread Contraction ($$\Delta$$)** | **-1,150 bps** | **-1,170 bps** | **-1,090 bps** | **-650 bps** |
 | **Invested Capital FY21 (\$B)** | \$185B | \$170B | \$110B | \$240B |
 | **Invested Capital FY26E (\$B)** | \$385B | \$390B | \$265B | \$480B |
 
@@ -157,7 +157,7 @@ $$\text{Straight-Line Annual Depreciation} = \frac{\text{Historical Asset Cost} 
 
 Between 2020 and 2023, Alphabet, Microsoft, Meta, and Amazon systematically adjusted the estimated useful life of their cloud server hardware upward from three to four years, and subsequently from four to six years. 
 
-While extending depreciable schedules reduces annual GAAP depreciation charges and inflates reported operating profit ($\text{EBIT}$), it creates an acute divergence from the technological reality of accelerated AI silicon cycles:
+While extending depreciable schedules reduces annual GAAP depreciation charges and inflates reported operating profit ($$\text{EBIT}$$), it creates an acute divergence from the technological reality of accelerated AI silicon cycles:
 
 1. **Silicon Obsolescence Velocity**: Cutting-edge AI accelerators follow rapid architecture release cadences (12- to 18-month cycles, as demonstrated by Nvidia's transition from A100 to H100, H200, and Blackwell B200). A GPU cluster deployed in 2023 experiences substantial economic obsolescence within 36 months, as newer hardware provides 3x to 5x higher compute density per megawatt.
 2. **Depreciation Inadequacy**: When hardware becomes economically obsolete or commercially unviable for frontier training after three years, carrying residual book value across a six-year schedule leaves substantial unamortized capital on the balance sheet.
@@ -165,7 +165,7 @@ While extending depreciable schedules reduces annual GAAP depreciation charges a
 
 ### The FCF Productivity Ratio
 
-To neutralize accounting depreciation policies, institutional research desks evaluate unencumbered Free Cash Flow ($\text{FCF}$) and the **FCF Productivity Ratio** ($\text{FCFP}$), which measures the raw cash flow generated per unit of invested capital:
+To neutralize accounting depreciation policies, institutional research desks evaluate unencumbered Free Cash Flow ($$\text{FCF}$$) and the **FCF Productivity Ratio** ($$\text{FCFP}$$), which measures the raw cash flow generated per unit of invested capital:
 
 $$\text{FCF} = \text{CFO} - \text{CapEx} = \text{Cash Flow from Operations} - \text{Capital Expenditures}$$
 
@@ -193,12 +193,12 @@ From a quantitative factor investing perspective, the transformation of hypersca
 
 ### Factor Exposure Regime Shift
 
-Hyperscalers have historically served as the dominant anchors of the **Quality Factor** ($\text{QMJ}$), which evaluates equities across four fundamental dimensions:
+Hyperscalers have historically served as the dominant anchors of the **Quality Factor** ($$\text{QMJ}$$), which evaluates equities across four fundamental dimensions:
 
 $$\text{Quality Score} = f(\text{Profitability}, \text{Growth}, \text{Safety}, \text{Payout})$$
 
-- **Profitability Factor Drag**: As asset intensity rises, gross profits over assets ($GP/A$) and return on assets ($ROA$) decline, reducing systematic Quality factor scores.
-- **Investment Factor Exposure ($\text{CMA}$ - Conservative Minus Aggressive)**: Within the Fama-French framework, firms exhibiting aggressive asset growth historically underperform firms with disciplined capital allocation. Hyperscalers have transitioned from neutral investment factor exposures into deeply negative $\text{CMA}$ territory (Aggressive Investment).
+- **Profitability Factor Drag**: As asset intensity rises, gross profits over assets ($$GP/A$$) and return on assets ($$ROA$$) decline, reducing systematic Quality factor scores.
+- **Investment Factor Exposure ($$\text{CMA}$$ - Conservative Minus Aggressive)**: Within the Fama-French framework, firms exhibiting aggressive asset growth historically underperform firms with disciplined capital allocation. Hyperscalers have transitioned from neutral investment factor exposures into deeply negative $$\text{CMA}$$ territory (Aggressive Investment).
 - **Duration & Rate Sensitivity**: As cash flows are deferred into distant terminal horizons to account for long-cycle data center monetization, hyperscaler equity duration lengthens, rendering their valuation multiples more vulnerable to sovereign yield curve shifts.
 
 ### Multiple Compression Sensitivity Formulation
@@ -207,16 +207,16 @@ The direct relationship between Return on Invested Capital, long-term growth, an
 
 $$\frac{P_0}{E_1} = \frac{1 - \frac{g}{\text{ROIC}}}{WACC - g}$$
 
-where $g$ represents the sustainable long-term net operating profit growth rate. 
+where $$g$$ represents the sustainable long-term net operating profit growth rate. 
 
 This formulation yields a critical mathematical insight:
 
-1. When $\text{ROIC} \gg WACC$, higher growth ($g$) magnifies the valuation multiple, justifying price-to-earnings ratios above 30x to 40x.
-2. When $\text{ROIC}$ contracts toward $WACC$, the term $\frac{g}{\text{ROIC}}$ approaches $\frac{g}{WACC}$. Rearranging the terms shows:
+1. When $$\text{ROIC} \gg WACC$$, higher growth ($$g$$) magnifies the valuation multiple, justifying price-to-earnings ratios above 30x to 40x.
+2. When $$\text{ROIC}$$ contracts toward $$WACC$$, the term $$\frac{g}{\text{ROIC}}$$ approaches $$\frac{g}{WACC}$$. Rearranging the terms shows:
 
 $$\lim_{\text{ROIC} \to WACC} \left[ \frac{1 - \frac{g}{\text{ROIC}}}{WACC - g} \right] = \frac{1 - \frac{g}{WACC}}{WACC - g} = \frac{\frac{WACC - g}{WACC}}{WACC - g} = \frac{1}{WACC}$$
 
-When ROIC equals WACC, growth ceases to add economic value. In this state, the theoretical price-to-earnings multiple converges directly to $\frac{1}{WACC}$, regardless of nominal growth rate $g$. 
+When ROIC equals WACC, growth ceases to add economic value. In this state, the theoretical price-to-earnings multiple converges directly to $$\frac{1}{WACC}$$, regardless of nominal growth rate $$g$$. 
 
 With current baseline WACC hovering around 9.2%, the terminal valuation multiple ceiling for an investment generating zero economic value added is:
 
@@ -224,9 +224,9 @@ $$\text{Multiple Floor} = \frac{1}{0.092} \approx 10.87\text{x forward earnings}
 
 ### Valuation Multiple Sensitivity Matrix (Forward P/E)
 
-The following sensitivity matrix illustrates theoretical equilibrium Forward P/E multiples across varying ROIC levels and Cost of Capital (WACC) assumptions, holding long-term terminal growth constant at $g = 4.5\%$:
+The following sensitivity matrix illustrates theoretical equilibrium Forward P/E multiples across varying ROIC levels and Cost of Capital (WACC) assumptions, holding long-term terminal growth constant at $$g = 4.5\%$$:
 
-| Invested Capital Return ($\text{ROIC}$) | WACC = 8.0% | WACC = 8.8% | WACC = 9.2% | WACC = 9.8% | WACC = 10.5% |
+| Invested Capital Return ($$\text{ROIC}$$) | WACC = 8.0% | WACC = 8.8% | WACC = 9.2% | WACC = 9.8% | WACC = 10.5% |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | **35.0% (Peak Software)** | 24.9x | 20.3x | 18.5x | 16.4x | 14.5x |
 | **30.0% (Moderate Asset Light)** | 24.3x | 19.7x | 18.1x | 16.0x | 14.2x |
@@ -235,9 +235,9 @@ The following sensitivity matrix illustrates theoretical equilibrium Forward P/E
 | **15.0% (Capital Heavy)** | 20.0x | 16.3x | 14.9x | 13.2x | 11.7x |
 | **10.0% (Near Cost of Capital)** | 15.7x | 12.8x | 11.7x | 10.4x | 9.2x |
 
-> Source: Market Context 360 Corporate Value Discount Model and quantitative factor sensitivity simulations ($g = 4.5\%$).
+> Source: Market Context 360 Corporate Value Discount Model and quantitative factor sensitivity simulations ($$g = 4.5\%$$).
 
-The matrix demonstrates that as hyperscaler ROIC declines from 32%–35% down to 20%–22% in an elevated interest rate environment ($WACC \approx 9.2\%$), equilibrium multiples mathematically contract from ~18.5x down to ~16.5x forward NOPAT equivalents. 
+The matrix demonstrates that as hyperscaler ROIC declines from 32%–35% down to 20%–22% in an elevated interest rate environment ($$WACC \approx 9.2\%$$), equilibrium multiples mathematically contract from ~18.5x down to ~16.5x forward NOPAT equivalents. 
 
 Any sustained trade above these levels relies explicitly on expectations that AI software applications will achieve rapid, high-margin monetization capable of re-accelerating ROIC back above 30%.
 

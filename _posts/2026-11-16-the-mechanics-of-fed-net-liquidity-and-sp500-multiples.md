@@ -135,7 +135,7 @@ Institutional capital allocators operating within this regime face three distinc
 
 First, forward equity returns cannot reliably depend on multiple expansion. Pushing the S&P 500 multiple past 22.5x in the current macro backdrop would require 10-year real yields to compress toward 1.20% or central banks to resume balance sheet expansion—neither of which is supported by persistent core inflation and structural Treasury issuance.
 
-Second, liquidity tracking must shift from headline asset totals to the Net Liquidity identity (`WALCL - WTREGEN - RRPONTSYD`). Historical regressions show that four-week rolling contractions in Net Liquidity correlate strongly with volatility clustering and equity drawdowns ($r = 0.81$). Monitoring the Federal Reserve H.4.1 statistical release each Thursday provides early visibility into reserves before they register in equity prices.
+Second, liquidity tracking must shift from headline asset totals to the Net Liquidity identity (`WALCL - WTREGEN - RRPONTSYD`). Historical regressions show that four-week rolling contractions in Net Liquidity correlate strongly with volatility clustering and equity drawdowns ($$r = 0.81$$). Monitoring the Federal Reserve H.4.1 statistical release each Thursday provides early visibility into reserves before they register in equity prices.
 
 Third, capital discipline dictates a shift toward organic Free Cash Flow productivity. In an environment where cash yields above 4.5% without duration or credit risk and central bank liquidity cushions are depleted, companies relying on low-rate refinancing or distant terminal value assumptions face heightened discount rate vulnerability.
 

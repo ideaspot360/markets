@@ -59,14 +59,14 @@ To understand Cumulative Volume Delta, one must first deconstruct the core engin
 
 ### The Bid-Ask Asymmetry and Trade Matching Rules
 
-At any given microsecond $t$, the state of the market is defined by:
-1. The Best Bid ($P_{\text{bid}, t}$): The highest price a passive participant is willing to pay to buy.
-2. The Best Ask ($P_{\text{ask}, t}$): The lowest price a passive participant is willing to accept to sell.
-3. The Bid-Ask Spread ($S_t = P_{\text{ask}, t} - P_{\text{bid}, t}$).
+At any given microsecond $$t$$, the state of the market is defined by:
+1. The Best Bid ($$P_{\text{bid}, t}$$): The highest price a passive participant is willing to pay to buy.
+2. The Best Ask ($$P_{\text{ask}, t}$$): The lowest price a passive participant is willing to accept to sell.
+3. The Bid-Ask Spread ($$S_t = P_{\text{ask}, t} - P_{\text{bid}, t}$$).
 
 A trade prints if and only if an aggressive participant submits an order that crosses the spread:
-- **Aggressive Buy (Market Buy)**: Matches against resting passive limit orders at the Best Ask ($P_{\text{ask}}$). This trade is categorized as **Ask-Initiated Volume** ($V_{\text{ask}}$).
-- **Aggressive Sell (Market Sell)**: Matches against resting passive limit orders at the Best Bid ($P_{\text{bid}}$). This trade is categorized as **Bid-Initiated Volume** ($V_{\text{bid}}$).
+- **Aggressive Buy (Market Buy)**: Matches against resting passive limit orders at the Best Ask ($$P_{\text{ask}}$$). This trade is categorized as **Ask-Initiated Volume** ($$V_{\text{ask}}$$).
+- **Aggressive Sell (Market Sell)**: Matches against resting passive limit orders at the Best Bid ($$P_{\text{bid}}$$). This trade is categorized as **Bid-Initiated Volume** ($$V_{\text{bid}}$$).
 
 A fundamental rule of market microstructure emerges from this structure: **price cannot advance upward unless the standing limit orders at the Ask are completely exhausted, and price cannot decline downward unless the standing limit orders at the Bid are completely exhausted.**
 
@@ -78,15 +78,15 @@ A fundamental rule of market microstructure emerges from this structure: **price
 
 ### Bar Delta Formulation
 
-For any discrete time interval, tick bar, or volume bar $t$, the **Volume Delta** ($\Delta_t$) represents the net imbalance between aggressive buying volume and aggressive selling volume:
+For any discrete time interval, tick bar, or volume bar $$t$$, the **Volume Delta** ($$\Delta_t$$) represents the net imbalance between aggressive buying volume and aggressive selling volume:
 
 $$\Delta_t = V_{\text{ask}, t} - V_{\text{bid}, t}$$
 
 Where:
-- $V_{\text{ask}, t} = \sum_{k=1}^{N_{\text{ask}}} Q_{\text{ask}, k}$ is the total volume of contracts executed via aggressive market buy orders crossing the ask.
-- $V_{\text{bid}, t} = \sum_{m=1}^{N_{\text{bid}}} Q_{\text{bid}, m}$ is the total volume of contracts executed via aggressive market sell orders hitting the bid.
+- $$V_{\text{ask}, t} = \sum_{k=1}^{N_{\text{ask}}} Q_{\text{ask}, k}$$ is the total volume of contracts executed via aggressive market buy orders crossing the ask.
+- $$V_{\text{bid}, t} = \sum_{m=1}^{N_{\text{bid}}} Q_{\text{bid}, m}$$ is the total volume of contracts executed via aggressive market sell orders hitting the bid.
 
-The Total Volume for the period ($V_{\text{total}, t}$) is the sum of both components:
+The Total Volume for the period ($$V_{\text{total}, t}$$) is the sum of both components:
 
 $$V_{\text{total}, t} = V_{\text{ask}, t} + V_{\text{bid}, t}$$
 
@@ -96,7 +96,7 @@ $$-\!V_{\text{total}, t} \le \Delta_t \le +V_{\text{total}, t}$$
 
 ### Cumulative Volume Delta (CVD) Formalization
 
-While bar delta measures localized order flow imbalance, institutional accumulators distribute execution across hundreds of thousands of transactions spanning hours or days. **Cumulative Volume Delta (CVD)** aggregates discrete delta periods from a defined reference epoch $t=0$ through horizon $T$:
+While bar delta measures localized order flow imbalance, institutional accumulators distribute execution across hundreds of thousands of transactions spanning hours or days. **Cumulative Volume Delta (CVD)** aggregates discrete delta periods from a defined reference epoch $$t=0$$ through horizon $$T$$:
 
 $$\text{CVD}_T = \sum_{t=0}^T \Delta_t = \sum_{t=0}^T \left( V_{\text{ask}, t} - V_{\text{bid}, t} \right)$$
 
@@ -159,8 +159,8 @@ To resolve this issue, execution algorithms deploy **Native and Synthetic Iceber
 $$Q_{\text{iceberg}} = Q_{\text{visible}} + Q_{\text{hidden}}$$
 
 Where:
-- $Q_{\text{visible}}$ is the displayed quantity shown in public market data feeds (e.g., 50 contracts).
-- $Q_{\text{hidden}}$ is the reserve quantity maintained on the broker's smart order router (SOR) or the exchange matching engine's native iceberg queue (e.g., 9,950 contracts).
+- $$Q_{\text{visible}}$$ is the displayed quantity shown in public market data feeds (e.g., 50 contracts).
+- $$Q_{\text{hidden}}$$ is the reserve quantity maintained on the broker's smart order router (SOR) or the exchange matching engine's native iceberg queue (e.g., 9,950 contracts).
 
 As aggressive market sellers consume the 50 visible contracts, the exchange matching engine instantaneously reloads another 50 contracts from the hidden reserve at the exact same price level. 
 
@@ -231,8 +231,8 @@ A standard Footprint bar displays trading activity split horizontally across the
 $$\text{Price Level } P_k \;\;:\;\; [V_{\text{bid}}(P_k) \;\;\times\;\; V_{\text{ask}}(P_k)]$$
 
 Where:
-- $V_{\text{bid}}(P_k)$ represents aggressive selling volume executed at the Bid.
-- $V_{\text{ask}}(P_k)$ represents aggressive buying volume executed at the Ask.
+- $$V_{\text{bid}}(P_k)$$ represents aggressive selling volume executed at the Bid.
+- $$V_{\text{ask}}(P_k)$$ represents aggressive buying volume executed at the Ask.
 
 ```
 Sample E-mini S&P 500 (ES) Footprint Cluster at Support (5,905.00):
@@ -251,15 +251,15 @@ Total Bar Delta: -18,430 Lots | Price Close: 5,906.25 (Rejection Wick!)
 
 ### Diagonal Imbalance Formulation
 
-Institutional order flow algorithms scan for **Diagonal Bid-Ask Imbalances**. Because market orders match diagonally against standing limit orders (an aggressive buy at $P_k$ matches against the ask, whereas an aggressive sell at $P_{k-1}$ matches against the bid), imbalance is evaluated diagonally:
+Institutional order flow algorithms scan for **Diagonal Bid-Ask Imbalances**. Because market orders match diagonally against standing limit orders (an aggressive buy at $$P_k$$ matches against the ask, whereas an aggressive sell at $$P_{k-1}$$ matches against the bid), imbalance is evaluated diagonally:
 
 $$\text{Ask Imbalance Ratio} = \frac{V_{\text{ask}}(P_k)}{V_{\text{bid}}(P_{k-1})}$$
 
 $$\text{Bid Imbalance Ratio} = \frac{V_{\text{bid}}(P_{k-1})}{V_{\text{ask}}(P_k)}$$
 
 A standard institutional threshold for a significant order flow imbalance is **300% (3.0x)**:
-- **Stacked Buy Imbalances**: Three or more consecutive price levels exhibiting Ask Imbalances $\ge 3.0\text{x}$. Signals aggressive institutional buying lifting offers.
-- **Stacked Sell Imbalances with Price Rejection**: Three or more consecutive price levels exhibiting Bid Imbalances $\ge 3.0\text{x}$ at the extreme low of a bar, accompanied by an immediate close back at the bar high. This is the definitive mathematical footprint of **Passive Absorption**.
+- **Stacked Buy Imbalances**: Three or more consecutive price levels exhibiting Ask Imbalances $$\ge 3.0\text{x}$$. Signals aggressive institutional buying lifting offers.
+- **Stacked Sell Imbalances with Price Rejection**: Three or more consecutive price levels exhibiting Bid Imbalances $$\ge 3.0\text{x}$$ at the extreme low of a bar, accompanied by an immediate close back at the bar high. This is the definitive mathematical footprint of **Passive Absorption**.
 
 ---
 
@@ -271,12 +271,12 @@ To eliminate subjective discretion, quantitative desks translate order flow phen
 
 | Microstructure Metric | Quantitative Baseline Threshold | Institutional Significance | Invalidation Trigger |
 | :--- | :--- | :--- | :--- |
-| **CVD Divergence** | Delta higher low during price equal/lower low ($\ge 2\sigma$ divergence) | Confirms passive limit buyers absorbing aggressive market selling | CVD breaks to a new decisive low alongside price |
-| **Bar Delta Imbalance** | Net bar delta flip from $-15,000$ to $+5,000$ within two consecutive 5-min bars | Confirms aggressive inventory transition from sellers to buyers | Delta remains deeply negative with accelerating downward velocity |
-| **Volume Spike Ratio** | Period volume $\ge 2.5\text{x}$ of 20-period volume moving average | Proves high liquidity exchange during the support/resistance test | Volume contracts below $0.8\text{x}$ moving average (low participation) |
-| **Footprint POC Location** | Point of Control (POC) located in lower $20\%$ of candlestick range | Confirms highest volume of contracts exchanged at the extreme low | POC forms in upper $25\%$ of candle while price breaks downward |
-| **Rejection Velocity** | Price recovers inside pre-sweep range within $\le 3$ bars | Validates liquidity sweep rather than true structural breakdown | Price prints 2 consecutive closes below the sweep extreme |
-| **Risk-to-Reward Ratio** | Asymmetric skew $\ge 1:3.5$ (Stop $\le 6$ ticks, Target $\ge 24$ ticks) | Mathematical expectancy maintained across probabilistic distributions | Entry price slippage exceeds 2 ticks from confirmed level |
+| **CVD Divergence** | Delta higher low during price equal/lower low ($$\ge 2\sigma$$ divergence) | Confirms passive limit buyers absorbing aggressive market selling | CVD breaks to a new decisive low alongside price |
+| **Bar Delta Imbalance** | Net bar delta flip from $$-15,000$$ to $$+5,000$$ within two consecutive 5-min bars | Confirms aggressive inventory transition from sellers to buyers | Delta remains deeply negative with accelerating downward velocity |
+| **Volume Spike Ratio** | Period volume $$\ge 2.5\text{x}$$ of 20-period volume moving average | Proves high liquidity exchange during the support/resistance test | Volume contracts below $$0.8\text{x}$$ moving average (low participation) |
+| **Footprint POC Location** | Point of Control (POC) located in lower $$20\%$$ of candlestick range | Confirms highest volume of contracts exchanged at the extreme low | POC forms in upper $$25\%$$ of candle while price breaks downward |
+| **Rejection Velocity** | Price recovers inside pre-sweep range within $$\le 3$$ bars | Validates liquidity sweep rather than true structural breakdown | Price prints 2 consecutive closes below the sweep extreme |
+| **Risk-to-Reward Ratio** | Asymmetric skew $$\ge 1:3.5$$ (Stop $$\le 6$$ ticks, Target $$\ge 24$$ ticks) | Mathematical expectancy maintained across probabilistic distributions | Entry price slippage exceeds 2 ticks from confirmed level |
 
 ---
 

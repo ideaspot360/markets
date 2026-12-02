@@ -43,45 +43,45 @@ Derivative market makers operate as continuous liquidity providers across exchan
 
 The structural framework illustrated above demonstrates how dealer positioning creates two fundamentally distinct intraday market environments:
 
-In a **Positive Gamma Regime ($GEX > 0$)**, market makers are long convexity relative to the underlying market. When spot prices decline, dealer delta decreases (leaving inventory net short relative to baseline), requiring market makers to purchase futures contracts to restore neutral balance. Conversely, when spot prices advance, dealer delta increases (leaving inventory net long), obligating dealers to sell futures into rising liquidity. This dynamic functions as an algorithmic mean-reverting buffer, compressing realized volatility and dampening intraday price excursions.
+In a **Positive Gamma Regime ($$GEX > 0$$)**, market makers are long convexity relative to the underlying market. When spot prices decline, dealer delta decreases (leaving inventory net short relative to baseline), requiring market makers to purchase futures contracts to restore neutral balance. Conversely, when spot prices advance, dealer delta increases (leaving inventory net long), obligating dealers to sell futures into rising liquidity. This dynamic functions as an algorithmic mean-reverting buffer, compressing realized volatility and dampening intraday price excursions.
 
-In a **Negative Gamma Regime ($GEX < 0$)**, market makers are short convexity. When spot prices decline, expanding put deltas force dealers to sell futures directly into falling bids, exacerbating downward momentum. Conversely, when spot prices recover, short call deltas obligate dealers to buy futures into rising offers. This pro-cyclical dynamic produces sharp liquidity vacuums, wider bid-ask spreads, and elevated intraday realized volatility.
+In a **Negative Gamma Regime ($$GEX < 0$$)**, market makers are short convexity. When spot prices decline, expanding put deltas force dealers to sell futures directly into falling bids, exacerbating downward momentum. Conversely, when spot prices recover, short call deltas obligate dealers to buy futures into rising offers. This pro-cyclical dynamic produces sharp liquidity vacuums, wider bid-ask spreads, and elevated intraday realized volatility.
 
 ---
 
 ## 2. Mathematical Foundations of Dealer Gamma & Dynamic Delta Hedging
 
-To evaluate market-maker positioning quantitatively, institutional research desks compute aggregate Dealer Gamma Exposure ($GEX$). Gamma ($\Gamma$) measures the second derivative of the theoretical option price ($V$) with respect to the underlying spot price ($S$), representing the rate of change of delta ($\Delta$):
+To evaluate market-maker positioning quantitatively, institutional research desks compute aggregate Dealer Gamma Exposure ($$GEX$$). Gamma ($$\Gamma$$) measures the second derivative of the theoretical option price ($$V$$) with respect to the underlying spot price ($$S$$), representing the rate of change of delta ($$\Delta$$):
 
 $$\Gamma = \frac{\partial^2 V}{\partial S^2} = \frac{\partial \Delta}{\partial S}$$
 
-Under the Black-Scholes-Merton model for a standard European index option without dividends, gamma is identical for call and put options at the same strike ($K$) and expiration ($T$):
+Under the Black-Scholes-Merton model for a standard European index option without dividends, gamma is identical for call and put options at the same strike ($$K$$) and expiration ($$T$$):
 
 $$\Gamma = \frac{\phi(d_1)}{S \sigma \sqrt{T}}$$
 
-where $\phi(\cdot)$ is the standard normal probability density function, $\sigma$ represents implied volatility, and $d_1$ is defined as:
+where $$\phi(\cdot)$$ is the standard normal probability density function, $$\sigma$$ represents implied volatility, and $$d_1$$ is defined as:
 
 $$d_1 = \frac{\ln(S / K) + \left(r + \frac{\sigma^2}{2}\right)T}{\sigma \sqrt{T}}$$
 
-### Aggregate Net Gamma Exposure ($GEX$) Formulation
+### Aggregate Net Gamma Exposure ($$GEX$$) Formulation
 
-Because customer flow is predominantly long call options at out-of-the-money strikes and long put options at downside strikes for portfolio insurance, market makers typically operate net short calls and net short puts. Accounting for dealer inventory sign conventions, aggregate Dealer Gamma Exposure ($GEX$) across all listed strikes is formulated as:
+Because customer flow is predominantly long call options at out-of-the-money strikes and long put options at downside strikes for portfolio insurance, market makers typically operate net short calls and net short puts. Accounting for dealer inventory sign conventions, aggregate Dealer Gamma Exposure ($$GEX$$) across all listed strikes is formulated as:
 
 $$\text{GEX} = \sum_{i=1}^{N} \Gamma_i \times S \times \text{Open Interest}_i \times 100 \times \text{Sign}_i$$
 
-where $\Gamma_i$ denotes option gamma at strike $i$, $S$ is the current S&P 500 spot index level, $\text{Open Interest}_i$ represents total open contracts at strike $i$, $100$ is the contract multiplier, and $\text{Sign}_i$ represents the dealer inventory polarity ($+1$ for net long dealer gamma, $-1$ for net short dealer gamma).
+where $$\Gamma_i$$ denotes option gamma at strike $$i$$, $$S$$ is the current S&P 500 spot index level, $$\text{Open Interest}_i$$ represents total open contracts at strike $$i$$, $$100$$ is the contract multiplier, and $$\text{Sign}_i$$ represents the dealer inventory polarity ($$+1$$ for net long dealer gamma, $$-1$$ for net short dealer gamma).
 
-To express this dynamic in terms of dollar capital required to re-hedge delta per 1% change in spot price, quantitative trading desks calculate aggregate Dollar Gamma Exposure ($\text{GEX}_{\$ / 1\%}$):
+To express this dynamic in terms of dollar capital required to re-hedge delta per 1% change in spot price, quantitative trading desks calculate aggregate Dollar Gamma Exposure ($$\text{GEX}_{\$ / 1\%}$$):
 
-$$\text{GEX}_{\$ / 1\%} = \sum_{i=1}^{N} \left[ \text{OI}_{\text{Call}, i} \times \Gamma_{\text{Call}, i} - \text{OI}_{\text{Put}, i} \times \Gamma_{\text{Put}, i} \right] \times S^2 \times 0.01 \times 100$$
+$$$\text{GEX}_{\$ / 1\%} = \sum_{i=1}^{N} \left[ \text{OI}_{\text{Call}, i} \times \Gamma_{\text{Call}, i} - \text{OI}_{\text{Put}, i} \times \Gamma_{\text{Put}, i} \right] \times S^2 \times 0.01 \times 100$$$
 
-where $\text{OI}_i$ represents open interest at strike $i$, and $S$ represents the current S&P 500 spot index level.
+where $$\text{OI}_i$$ represents open interest at strike $$i$$, and $$S$$ represents the current S&P 500 spot index level.
 
-To maintain delta neutrality ($\Delta_{\text{portfolio}} = 0$), the required change in futures delta ($\Delta_{\text{hedge}}$) in response to a change in underlying spot price ($\Delta S$) is governed by:
+To maintain delta neutrality ($$\Delta_{\text{portfolio}} = 0$$), the required change in futures delta ($$\Delta_{\text{hedge}}$$) in response to a change in underlying spot price ($$\Delta S$$) is governed by:
 
 $$\frac{d(\text{Hedge})}{dS} = -\text{GEX}_{\text{Total}}$$
 
-When $\text{GEX}_{\text{Total}} > 0$, the derivative $\frac{d(\text{Hedge})}{dS}$ is negative, mandating counter-cyclical execution (selling into rallies, buying into selloffs). When $\text{GEX}_{\text{Total}} < 0$, the derivative is positive, mandating pro-cyclical execution (selling into selloffs, buying into rallies).
+When $$\text{GEX}_{\text{Total}} > 0$$, the derivative $$\frac{d(\text{Hedge})}{dS}$$ is negative, mandating counter-cyclical execution (selling into rallies, buying into selloffs). When $$\text{GEX}_{\text{Total}} < 0$$, the derivative is positive, mandating pro-cyclical execution (selling into selloffs, buying into rallies).
 
 ---
 
@@ -89,9 +89,9 @@ When $\text{GEX}_{\text{Total}} > 0$, the derivative $\frac{d(\text{Hedge})}{dS}
 
 The table below delineates the empirical differences in market microstructure metrics across the three distinct dealer gamma regimes:
 
-| Microstructure Dimension | Positive Gamma Regime ($GEX > 0$) | Zero-Gamma Flip Level ($GEX \approx 0$) | Negative Gamma Regime ($GEX < 0$) |
+| Microstructure Dimension | Positive Gamma Regime ($$GEX > 0$$) | Zero-Gamma Flip Level ($$GEX \approx 0$$) | Negative Gamma Regime ($$GEX < 0$$) |
 | :--- | :--- | :--- | :--- |
-| **Dealer Inventory Convexity** | Net Long Gamma ($+\Gamma$) | Convexity Neutral ($\Gamma \approx 0$) | Net Short Gamma ($-\Gamma$) |
+| **Dealer Inventory Convexity** | Net Long Gamma ($$+\Gamma$$) | Convexity Neutral ($$\Gamma \approx 0$$) | Net Short Gamma ($$-\Gamma$$) |
 | **Delta Hedging Execution** | Counter-trend (buys dips, sells rallies) | Transition threshold; hedging impact neutral | Pro-trend (sells dips, buys rallies) |
 | **Realized Daily Volatility** | Suppressed (**8% – 13%** annualized) | Baseline inflection (**14% – 17%**) | Expanded (**18% – 34%** annualized) |
 | **Intraday Trend Persistence** | Low; high frequency of mean reversion | Unstable; directional initiation | High; persistent momentum runs and intraday trend days |
@@ -125,7 +125,7 @@ To observe how dealer hedging interactions manifest at the microstructural level
 
 $$\text{CVD}_t = \sum_{k=1}^{t} \left( V_{\text{Ask}, k} - V_{\text{Bid}, k} \right)$$
 
-where $V_{\text{Ask}}$ denotes volume executed at the ask (market buys) and $V_{\text{Bid}}$ denotes volume executed at the bid (market sells).
+where $$V_{\text{Ask}}$$ denotes volume executed at the ask (market buys) and $$V_{\text{Bid}}$$ denotes volume executed at the bid (market sells).
 
 ### Order Flow Absorption vs. Directional Follow-Through
 
@@ -141,7 +141,7 @@ Analyzing the interaction between CVD and spot price reveals the presence of dea
 
 For quantitative portfolio managers, systematic asset allocators, and volatility-targeting strategies, monitoring dealer gamma exposure provides concrete operational advantages:
 
-First, realized volatility forecasts that incorporate net GEX metrics demonstrate statistically significant improvements over pure historical GARCH models. When aggregate GEX is positive and large ($> +\$3\text{B}$ per 1% move), daily trading ranges contract by an empirical average of 34% relative to median baseline conditions. Allocators can safely deploy mean-reversion and range-bound harvesting algorithms in this environment.
+First, realized volatility forecasts that incorporate net GEX metrics demonstrate statistically significant improvements over pure historical GARCH models. When aggregate GEX is positive and large ($$> +\$3\text{B}$$ per 1% move), daily trading ranges contract by an empirical average of 34% relative to median baseline conditions. Allocators can safely deploy mean-reversion and range-bound harvesting algorithms in this environment.
 
 Second, the Zero-Gamma Flip level serves as a primary volatility trigger. When spot price trades within 0.5% of the calculated flip level, systematic risk budgets should adjust for regime transition. Crossing into negative gamma warrants widening stop-loss parameters, reducing gross leverage across directional strategies, and preparing for asymmetric downside skew.
 
@@ -151,9 +151,9 @@ Third, execution algorithms (TWAP/VWAP) must calibrate participation rates to de
 
 | S&P 500 Position Relative to Flip Level | Net Dollar GEX Regime | Expected Intraday Range | Dealer Delta Hedging Flow | Systematic Portfolio Action |
 | :--- | :--- | :---: | :--- | :--- |
-| **Spot > Flip + 2.0%** | Deep Positive ($> +\$4\text{B}/1\%$) | Narrow (**0.4% – 0.8%**) | Strong counter-trend futures absorption | Deploy mean-reversion & premium harvesting strategies |
-| **Spot within $\pm 0.5\%$ of Flip** | Transition Zone ($\approx \$0$) | Moderate (**0.9% – 1.4%**) | Hedging equilibrium; breakout inflection point | Tighten trailing stops; reduce gross directional leverage |
-| **Spot < Flip - 1.5%** | Deep Negative ($< -\$3\text{B}/1\%$) | Expanded (**1.8% – 3.5%**) | Accelerating pro-cyclical futures selling | Widen stop parameters; hedge tail convexity; route passive |
+| **Spot > Flip + 2.0%** | Deep Positive ($$> +\$4\text{B}/1\%$$) | Narrow (**0.4% – 0.8%**) | Strong counter-trend futures absorption | Deploy mean-reversion & premium harvesting strategies |
+| **Spot within $$\pm 0.5\%$$ of Flip** | Transition Zone ($$\approx \$0$$) | Moderate (**0.9% – 1.4%**) | Hedging equilibrium; breakout inflection point | Tighten trailing stops; reduce gross directional leverage |
+| **Spot < Flip - 1.5%** | Deep Negative ($$< -\$3\text{B}/1\%$$) | Expanded (**1.8% – 3.5%**) | Accelerating pro-cyclical futures selling | Widen stop parameters; hedge tail convexity; route passive |
 
 ---
 

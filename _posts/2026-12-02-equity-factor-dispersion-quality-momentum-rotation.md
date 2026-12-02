@@ -34,7 +34,7 @@ All four iShares MSCI USA factor ETFs charge an identical `0.15%` expense ratio,
 
 ## 2. 1-Year Empirical Performance & Risk-Adjusted Metrics
 
-All figures below are computed across 252 synchronized trading days (`2025-12-01 ~ 2026-12-01`) using dividend-adjusted total return series (`Adj Close`), annualized daily volatility ($\sigma_{\text{ann}} = \sigma_{\text{daily}} \times \sqrt{252}$), and peak-to-trough maximum drawdown (MDD).
+All figures below are computed across 252 synchronized trading days (`2025-12-01 ~ 2026-12-01`) using dividend-adjusted total return series (`Adj Close`), annualized daily volatility ($$\sigma_{\text{ann}} = \sigma_{\text{daily}} \times \sqrt{252}$$), and peak-to-trough maximum drawdown (MDD).
 
 ![U.S. Equity Factor Dispersion: Value, Quality & Min-Vol vs Momentum](/assets/images/posts/2026-12-02-us-equity-factor-dispersion-vlue-qual-mtum-usmv.png)
 
