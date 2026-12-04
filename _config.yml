@@ -31,7 +31,7 @@ header_pages:
 
 # Ads & Analytics (Configurable)
 google_analytics: "G-SNWRVFJ06Y" # e.g. G-XXXXXXXXXX
-google_adsense_client: "" # e.g. ca-pub-XXXXXXXXXXXXXXXX
+google_adsense_client: "ca-pub-9298402368500516" # Google AdSense Publisher ID
 
 # Plugins
 plugins:
