@@ -491,7 +491,7 @@ function initPanZoomLightbox() {
       <button class="panzoom-btn" id="pz-close" title="Close (Esc)" style="margin-left: 6px; font-weight: bold;">✕</button>
     </div>
     <div class="panzoom-viewport" id="pz-viewport">
-      <img class="panzoom-image" id="pz-image" src="" alt="Zoomable Image">
+      <img class="panzoom-image" id="pz-image" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Zoomable Image">
     </div>
     <div class="panzoom-hint">🖱️ Wheel / +, -: Zoom | Drag / Arrow Keys: Pan | Double-Click: 2.5x | 0 / R: Reset | ESC: Close</div>
   `;
