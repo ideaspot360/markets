@@ -73,7 +73,7 @@ where $$\Gamma_i$$ denotes option gamma at strike $$i$$, $$S$$ is the current S&
 
 To express this dynamic in terms of dollar capital required to re-hedge delta per 1% change in spot price, quantitative trading desks calculate aggregate Dollar Gamma Exposure ($$\text{GEX}_{\$ / 1\%}$$):
 
-$$$\text{GEX}_{\$ / 1\%} = \sum_{i=1}^{N} \left[ \text{OI}_{\text{Call}, i} \times \Gamma_{\text{Call}, i} - \text{OI}_{\text{Put}, i} \times \Gamma_{\text{Put}, i} \right] \times S^2 \times 0.01 \times 100$$$
+$$\text{GEX}_{\$ / 1\%} = \sum_{i=1}^{N} \left[ \text{OI}_{\text{Call}, i} \times \Gamma_{\text{Call}, i} - \text{OI}_{\text{Put}, i} \times \Gamma_{\text{Put}, i} \right] \times S^2 \times 0.01 \times 100$$
 
 where $$\text{OI}_i$$ represents open interest at strike $$i$$, and $$S$$ represents the current S&P 500 spot index level.
 
