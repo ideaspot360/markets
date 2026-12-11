@@ -6,21 +6,13 @@ layout: with_sidebar
 
 <article class="post-content">
   <header class="post-header">
-    <div class="post-meta">
-      <time datetime="{{ page.date | date_to_xmlschema }}">📅 {{ page.date | date: "%B %d, %Y" }}</time>
-      <span>&bull;</span>
-      <span>✍️ {{ page.author | default: site.author.name }}</span>
+    <div class="post-meta" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px;">
+      <time datetime="{{ page.date | date_to_xmlschema }}" style="white-space: nowrap;">📅 {{ page.date | date: "%B %d, %Y" }}</time>
+      <span aria-hidden="true">&bull;</span>
+      <span style="white-space: nowrap;">✍️ {{ page.author | default: site.author.name }}</span>
       {% if page.category %}
-      <span>&bull;</span>
-      <span class="category-badge">{{ page.category }}</span>
-      {% endif %}
-      {% if page.tags %}
-      <span>&bull;</span>
-      <div class="tags" style="display: inline-flex; margin-top: 0;">
-        {% for tag in page.tags %}
-        <span class="tag">#{{ tag }}</span>
-        {% endfor %}
-      </div>
+      <span aria-hidden="true">&bull;</span>
+      <span class="category-badge" style="white-space: nowrap;">{{ page.category }}</span>
       {% endif %}
     </div>
     <h1 class="post-title">{{ page.title }}</h1>
@@ -51,6 +43,16 @@ layout: with_sidebar
       {{ site.author.bio }}
     </p>
   </div>
+
+  {% if page.tags %}
+  <div class="post-tags-bottom" style="margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--border-color);">
+    <div class="tags" style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 0;">
+      {% for tag in page.tags %}
+      <span class="tag">#{{ tag }}</span>
+      {% endfor %}
+    </div>
+  </div>
+  {% endif %}
 
   {% include post_nav.html %}
 </article>
