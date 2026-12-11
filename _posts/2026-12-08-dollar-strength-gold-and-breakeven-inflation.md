@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[December 2026] Dollar Surge (DXY 104.84), Anchored Breakevens, and Real-Asset Compression: UUP vs GLD vs TIP vs EEM"
+title: "Dollar Surge (DXY 104.84), Anchored Breakevens, and Real-Asset Compression: UUP vs GLD vs TIP vs EEM"
 date: "2026-12-08 09:15:52 +09:00"
 status: RESERVED
 platform: markets

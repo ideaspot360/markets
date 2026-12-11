@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[December 2026] De-Concentration Payoff: Equal-Weight (RSP, QQQE) & Small-Cap (IWM) vs Cap-Weighted Concentration (2025–2026)"
+title: "De-Concentration Payoff: Equal-Weight (RSP, QQQE) & Small-Cap (IWM) vs Cap-Weighted Concentration (2025–2026)"
 date: "2026-12-07 19:05:20 +09:00"
 status: RESERVED
 platform: markets

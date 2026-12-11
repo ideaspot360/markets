@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[December 2026] Bear-Steepening, Positive ACM Term Premium, and Credit Spread Resilience: Fixed Income vs Equities"
+title: "Bear-Steepening, Positive ACM Term Premium, and Credit Spread Resilience: Fixed Income vs Equities"
 date: "2026-12-05 19:15:57 +09:00"
 status: RESERVED
 platform: markets

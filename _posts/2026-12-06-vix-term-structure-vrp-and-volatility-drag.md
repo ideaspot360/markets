@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[December 2026] Cboe VIX Term Structure, Contango Roll Bleed, and Volatility Risk Premium: SVIX vs VIXY vs SPY"
+title: "Cboe VIX Term Structure, Contango Roll Bleed, and Volatility Risk Premium: SVIX vs VIXY vs SPY"
 date: "2026-12-06 08:48:20 +09:00"
 status: RESERVED
 platform: markets
