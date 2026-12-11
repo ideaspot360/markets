@@ -33,11 +33,3 @@ main_menu:
       - title: "Platform Manifesto"
         slug: "manifesto"
         url: "/2026/11/16/welcome-to-market-context-360-manifesto.html"
-
-special_tracks:
-  - title: "📈 Systematic Income Overlays"
-    query: "Income"
-  - title: "🏛️ Fed Net Liquidity Regimes"
-    query: "Liquidity"
-  - title: "⚡ Zero Gamma & Volatility"
-    query: "Gamma"

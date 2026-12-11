@@ -326,22 +326,25 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const clearBtn = document.getElementById("sidebar-search-clear");
   let searchIndex = null;
-  let isFetchingIndex = false;
+  let searchIndexPromise = null;
 
   async function loadSearchIndex() {
-    if (searchIndex || isFetchingIndex) return searchIndex;
-    isFetchingIndex = true;
-    try {
-      const res = await fetch("/search.json");
-      if (res.ok) {
-        searchIndex = await res.json();
+    if (searchIndex) return searchIndex;
+    if (searchIndexPromise) return searchIndexPromise;
+    searchIndexPromise = (async () => {
+      try {
+        const res = await fetch("/search.json");
+        if (res.ok) {
+          searchIndex = await res.json();
+        }
+      } catch (e) {
+        console.warn("Failed to load search.json", e);
+      } finally {
+        searchIndexPromise = null;
       }
-    } catch (e) {
-      console.warn("Failed to load search.json", e);
-    } finally {
-      isFetchingIndex = false;
-    }
-    return searchIndex;
+      return searchIndex;
+    })();
+    return searchIndexPromise;
   }
 
   loadSearchIndex();
@@ -385,6 +388,10 @@ document.addEventListener("DOMContentLoaded", () => {
       mainCol.insertBefore(searchSection, mainCol.firstChild);
     }
 
+    Array.from(mainCol.children).forEach((el) => {
+      if (el !== searchSection) el.style.display = "none";
+    });
+
     searchSection.innerHTML = `
       <div class="search-status-bar">
         <span>🔍 Search results for <strong>"${query}"</strong>: <strong>${results.length}</strong> publication(s)</span>
@@ -418,6 +425,9 @@ document.addEventListener("DOMContentLoaded", () => {
     const resetBtn = document.getElementById("btn-search-reset");
     if (resetBtn) {
       resetBtn.addEventListener("click", () => {
+        Array.from(mainCol.children).forEach((el) => {
+          if (el !== searchSection) el.style.display = "";
+        });
         searchSection.remove();
         searchInputs.forEach((inp) => (inp.value = ""));
         if (clearBtn) clearBtn.style.display = "none";
@@ -455,7 +465,13 @@ document.addEventListener("DOMContentLoaded", () => {
     clearBtn.addEventListener("click", () => {
       searchInputs.forEach((inp) => (inp.value = ""));
       clearBtn.style.display = "none";
+      const mainCol = document.getElementById("main-content") || document.querySelector(".site-main-column");
       const sec = document.getElementById("search-results-section");
+      if (mainCol) {
+        Array.from(mainCol.children).forEach((el) => {
+          if (el !== sec) el.style.display = "";
+        });
+      }
       if (sec) sec.remove();
       history.pushState(null, null, window.location.pathname);
     });
@@ -472,6 +488,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   window.addEventListener("popstate", handleUrlHash);
+  window.addEventListener("hashchange", handleUrlHash);
   handleUrlHash();
 });
 
