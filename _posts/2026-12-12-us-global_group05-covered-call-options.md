@@ -12,6 +12,8 @@ sources: ["REX Shares — FEPI & AIPI Official Prospectuses (rexshares.com)", "Y
 fact_check_sources: ["https://www.sec.gov/edgar (SEC EDGAR Official Fund Prospectuses & N-PORT Filings)", "https://finance.yahoo.com (AIPI, YMAG, YMAX, FEPI, QQQ Daily Telemetry)"]
 ---
 
+> <strong>[Benchmark Alignment Notice · Heterogeneous Thematic &amp; FoF Baskets]</strong> <code>FEPI</code> (equal-weight FANG+), <code>AIPI</code> (AI infrastructure), <code>YMAG</code> (M7 fund-of-funds), and <code>YMAX</code> (60+ single-stock ETF FoF) hold <strong>fundamentally different portfolios</strong>. <strong>QQQ is included solely as a broad tech reference index</strong> to contextualize risk-adjusted income across these distinct structures.
+
 Single-stock option-income strategies targeting <strong>Artificial Intelligence (AI)</strong> and **Magnificent 7** equities sit at the aggressive edge of the covered-call universe. Yet the four flagship U.S. vehicles—<strong>AIPI</strong>, <strong>FEPI</strong>, <strong>YMAG</strong>, and <strong>YMAX</strong>—split into two fundamentally different architectures: <strong>REX Shares (AIPI, FEPI)</strong> holds physical equity baskets directly at a `0.65%` expense ratio and writes slightly out-of-the-money (OTM) single-stock calls, whereas <strong>YieldMax (YMAG, YMAX)</strong> operates as a synthetic fund-of-funds charging `~1.33%–1.34%`.
 
 Over the 251 synchronized trading days from December 5, 2025 to December 4, 2026, the Nasdaq-100 benchmark (<strong>QQQ</strong>) survived autumn volatility to deliver `+5.12%` Simple Hold (`+5.11%` Reinvest TR). By contrast, all four M7/AI ultra-yield funds suffered `-24.71%` to `-39.81%` price erosion despite `22%–36%` cash distribution yields, finishing negative on a total-return basis.
@@ -26,7 +28,7 @@ Over the 251 synchronized trading days from December 5, 2025 to December 4, 2026
 | **FEPI** (REX Shares) | `0.65%` / `~$585M–$600M+` | Physical FANG & Innovation tech basket | Direct OTM single-stock covered calls on held stocks (`33x` payouts) |
 | **YMAG** (YieldMax) | `~1.34%` / `~$244M` | Fund-of-Funds across 7 Mag-7 single-stock ETFs | Layered synthetic option income exposure (`53x` payouts) |
 | **YMAX** (YieldMax) | `~1.33%` / `~$268M–$310M+` | Fund-of-Funds across full YieldMax single-stock suite | Broad high-volatility synthetic option overlay (`53x` payouts) |
-| **QQQ** (Invesco, Benchmark) | `0.20%` | Nasdaq-100 Index | No option overlay (Quarterly cash dividends, `4x`) |
+| **QQQ** (Invesco, Ref. Index) | `0.20%` | Nasdaq-100 Index | No option overlay (Quarterly cash dividends, `4x`) |
 
 ---
 
@@ -42,11 +44,11 @@ Over the 251 synchronized trading days from December 5, 2025 to December 4, 2026
 | **YMAG** | `$14.71` ➔ `$9.71` | `-33.99%` | `$4.82` (`53x`) | `+32.79%` | **`-1.20%`** | **`-12.61%`** |
 | **FEPI** | `$46.32` ➔ `$34.88` | `-24.71%` | `$10.21` (`33x`) | `+22.05%` | **`-2.66%`** | `-18.43%` |
 | **YMAX** | `$10.70` ➔ `$6.44` | `-39.81%` | `$3.86` (`53x`) | **`+36.11%`** | **`-3.70%`** | `-18.06%` |
-| **QQQ** (Benchmark) | `$625.48` ➔ `$654.41` | **`+4.63%`** | `$3.09` (`4x`) | `+0.49%` | **`+5.12%`** | `-19.82%` |
+| **QQQ** (Ref. Index) | `$625.48` ➔ `$654.41` | **`+4.63%`** | `$3.09` (`4x`) | `+0.49%` | **`+5.12%`** | `-19.82%` |
 
 ### [Set 2] Full Ex-Dividend Reinvestment (Reinvest TR)
 
-*(Benchmark `QQQ` is evaluated on an identical ex-dividend reinvestment basis.)*
+*(Ref. Index `QQQ` is evaluated on an identical ex-dividend reinvestment basis.)*
 
 ![Big Tech M7 & AI Income ETFs (AIPI vs YMAG vs YMAX vs FEPI) — Full Reinvest TR](/assets/images/posts/global_group05_ai_m7_covered_call_reinvest_202612.png)
 
@@ -56,7 +58,7 @@ Over the 251 synchronized trading days from December 5, 2025 to December 4, 2026
 | **YMAG** | `-1.20%` | **`-1.93%`** | `-0.73%p` | **`-15.58%`** | `-7.04%p` |
 | **YMAX** | `-3.70%` | **`-3.93%`** | `-0.23%p` | `-19.85%` | `-9.04%p` |
 | **FEPI** | `-2.66%` | **`-4.16%`** | `-1.50%p` | `-22.54%` | `-9.27%p` |
-| **QQQ** (Benchmark) | `+5.12%` | **`+5.11%`** | `-0.01%p` | `-19.90%` | Benchmark |
+| **QQQ** (Ref. Index) | `+5.12%` | **`+5.11%`** | `-0.01%p` | `-19.90%` | Benchmark |
 
 ---
 

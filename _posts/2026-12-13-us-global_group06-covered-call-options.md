@@ -11,6 +11,8 @@ fact_check_sources: ["https://finance.yahoo.com (Yahoo Finance — TLTW, LQDW, B
 verification_date: "2026-12-10"
 ---
 
+> <strong>[Benchmark Alignment Notice · Cross-Credit Fixed Income Roundup]</strong> These four bond-income ETFs span distinct fixed-income segments: <strong>20+ Year Treasuries (TLTW), Investment-Grade Corporates (LQDW), Core Aggregate + SPX Put Spread (BNDI), and High-Yield Corporates (HYGW)</strong>. <strong>TLT is shown strictly as a long-duration Treasury reference</strong>—not a 1:1 underlying for credit or aggregate bond funds.
+
 Fixed-income investors navigating sticky long-end Treasury yields face a persistent dilemma: long-duration bonds offer asymmetric upside during recessions, yet rate volatility can erode price returns for years. **Bond BuyWrite ETFs** address this rate-volatility drag by systematically selling call options (or `SPX` put spreads) against fixed-income baskets to convert volatility into monthly cash flow.
 
 Over the 251-trading-day window from **December 10, 2025 to December 9, 2026**, the 20+ Year Treasury benchmark (**TLT**) posted a `-8.20%` price return and a `-3.77%` Simple Hold Total Return. However, because `HYGW`, `LQDW`, `BNDI`, and `TLTW` track fundamentally different bond segments with vastly different durations (`~3 years` for high yield vs `~16–17 years` for 20Y+ Treasuries), comparing them solely against `TLT` conflates credit/duration differences with option overlay performance. Below, we evaluate both the cohort-wide comparison and each ETF's **1:1 spread against its exact underlying bond ETF (`HYG`, `LQD`, `AGG`, `TLT`)**.
@@ -47,7 +49,7 @@ Over the 251-trading-day window from **December 10, 2025 to December 9, 2026**, 
 
 ### [Set 2] Full Reinvestment Total Return (100% Ex-Date Close Reinvestment)
 
-*(Benchmark `TLT` monthly distributions of `$3.91` are also 100% reinvested at ex-date close prices for strict 1:1 parity.)*
+*(Ref. Index `TLT` monthly distributions of `$3.91` are also 100% reinvested at ex-date close prices for strict 1:1 parity.)*
 
 ![US Bond BuyWrite 1-Year Empirical Performance — Full Reinvestment TR](/assets/images/posts/global_group06_bond_buywrite_reinvest_202612.png)
 

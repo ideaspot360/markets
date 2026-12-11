@@ -12,6 +12,8 @@ sources: ["Roundhill Investments — QDTE & XDTE Official Prospectuses (roundhil
 fact_check_sources: ["https://www.sec.gov/edgar (SEC EDGAR Official Fund Prospectuses & N-PORT Filings)", "https://finance.yahoo.com (XDTE, WDTE, QDTE, QQQY, SPY, QQQ Daily Telemetry)"]
 ---
 
+> <strong>[Benchmark Alignment Notice · Dual Benchmark Pairing (2:2)]</strong> This 0DTE income comparison spans two distinct underlying indices: <strong>QDTE and QQQY track the Nasdaq-100 (QQQ)</strong>, while <strong>XDTE and WDTE track the S&amp;P 500 (SPY)</strong>. Evaluate each pair against its corresponding benchmark rather than treating all four as holding identical equities.
+
 Zero Days to Expiration (<strong>0DTE</strong>) option-income ETFs represent one of the highest-frequency income structures in U.S. equity markets. Rather than writing monthly contracts that lock in multi-week upside caps, funds such as <strong>XDTE</strong>, <strong>WDTE</strong>, <strong>QDTE</strong>, and <strong>QQQY</strong> harvest intraday theta decay every trading day and distribute cash to shareholders **51 times per year** (weekly). Yet paying out `24%–33%` annualized distributions comes with a critical trade-off: **structural net asset value (NAV) erosion**.
 
 Over the 251 synchronized trading days from December 5, 2025 to December 4, 2026, comparing both **Simple Hold** and **Full Ex-Dividend Reinvestment (Reinvest TR)** outcomes against **SPY** (`+7.33%` Reinvest TR) and **QQQ** (`+5.11%` Reinvest TR) exposes how S&P 500 0DTE funds (<strong>XDTE +8.11%</strong>, <strong>WDTE +7.40%</strong>) outperformed while Nasdaq-100 0DTE funds suffered `-22%` to `-27%` principal price declines.

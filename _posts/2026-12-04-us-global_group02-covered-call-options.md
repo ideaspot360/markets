@@ -12,6 +12,8 @@ sources: ["J.P. Morgan Asset Management Official Disclosures (jpmorgan.com)", "N
 fact_check_sources: ["https://www.sec.gov/edgar (U.S. SEC EDGAR Official Fund Prospectuses & N-PORT Filings)", "https://www.cboe.com (Cboe Global Markets NDX Option Specifications)", "https://finance.yahoo.com (Market Telemetry & Distribution History)"]
 ---
 
+> <strong>[Benchmark Alignment Notice · Conditional Match]</strong> <code>QQQI</code>, <code>GPIQ</code>, and <code>QYLD</code> track the Nasdaq-100 directly, whereas <strong>JEPQ utilizes an actively selected Nasdaq-100 equity sleeve combined with ELNs</strong>. Readers should view <code>QQQ</code> as the common benchmark while accounting for <code>JEPQ</code>'s active weighting differences.
+
 As of December 2026, U.S.-listed Nasdaq-100 option-income ETFs represent roughly $70 billion in combined assets under management across their four flagship vehicles: **JEPQ**, **QQQI**, **GPIQ**, and **QYLD**. While all four harvest elevated tech-sector implied volatility to distribute monthly income, their mechanics diverge across **ELN-linked active equity baskets**, **Section 1256 NDX index options**, **dynamic 25%–75% overwrite bands**, and **mechanical 100% at-the-money (ATM) buy-writes**.
 
 Over the 252-trading-day window from December 2, 2025 to December 2, 2026, the Nasdaq-100 benchmark (**QQQ**) experienced a sharp mid-year rally (+22% peak) followed by an autumn pullback, finishing with a `+7.61%` simple-hold total return (`+7.12%` price gain plus `+0.50%` cash dividends). Measuring both **Simple Hold** and **Full Ex-Dividend Reinvestment (Reinvest TR)** outcomes reveals how each option-overlay engine navigated a volatile, mean-reverting tech tape.

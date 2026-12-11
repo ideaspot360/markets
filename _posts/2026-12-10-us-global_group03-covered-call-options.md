@@ -12,6 +12,8 @@ sources: ["First Trust / Vest Financial — KNG Official Fund Filings (ftportfol
 fact_check_sources: ["https://www.sec.gov/edgar (SEC EDGAR Official Fund Prospectuses & N-PORT Filings)", "https://finance.yahoo.com (KNG, BALI, DIVO, QDVO, SPY Daily Telemetry)"]
 ---
 
+> <strong>[Benchmark Alignment Notice · Multi-Strategy Roundup]</strong> These four funds (<code>DIVO</code>, <code>KNG</code>, <code>BALI</code>, <code>QDVO</code>) employ distinct equity baskets ranging from dividend aristocrats to quant large-caps and tech growth stocks. <strong>SPY and SCHD serve as reference style benchmarks</strong> rather than identical 1:1 underlyings.
+
 Unlike 100% at-the-money (ATM) index buy-writes that mechanically cap all equity upside, **quality dividend-growth and tactical option-income ETFs** seek to balance monthly cash distributions with durable capital preservation. Across the four flagship U.S. vehicles in this cohort—**KNG**, **BALI**, **DIVO**, and **QDVO**—total assets under management exceed `$13 billion`, yet their underlying equity sleeves and option-writing engines diverge sharply.
 
 Over the 251 synchronized trading days from December 5, 2025 to December 4, 2026, market leadership rotated away from mega-cap concentration toward dividend aristocrats and broader large-cap value. Measuring both **Simple Hold** and **Full Ex-Dividend Reinvestment (Reinvest TR)** outcomes against the S&P 500 benchmark (<strong>SPY</strong>, `+7.33%` Reinvest TR) reveals why <strong>KNG (+16.75%)</strong> more than doubled `SPY` while growth-tilted <strong>QDVO (+2.69%)</strong> lagged.
@@ -26,7 +28,7 @@ Over the 251 synchronized trading days from December 5, 2025 to December 4, 2026
 | **BALI** (BlackRock iShares) | `~$1.5B–$2.0B` / `0.35%` | Actively managed diversified U.S. large-cap blend | Systematic S&P 500 Index (`SPX`) call writing (+ index futures overlay) |
 | **DIVO** (Amplify / CWP) | `~$7.8B` / `0.56%` | Actively managed high-quality large-cap dividend growers | Selective, tactical single-stock covered calls on individual holdings |
 | **QDVO** (Amplify / CWP) | `~$700M–$750M` / `0.56%` | Concentrated U.S. large-cap growth & mega-cap tech | Opportunistic short-dated single-stock covered calls |
-| **SPY** (State Street, Benchmark) | `~$770B–$810B` / `0.09%` | Market-cap weighted S&P 500 Index | No option overlay (quarterly cash dividends) |
+| **SPY** (State Street, Ref. Index) | `~$770B–$810B` / `0.09%` | Market-cap weighted S&P 500 Index | No option overlay (quarterly cash dividends) |
 
 ---
 
@@ -42,11 +44,11 @@ Over the 251 synchronized trading days from December 5, 2025 to December 4, 2026
 | **BALI** | `$31.76` ➔ `$32.37` | `+1.92%` | `$2.41` (`11x`) | `+7.59%` | **`+9.51%`** | `-9.55%` |
 | **DIVO** | `$45.49` ➔ `$45.71` | `+0.48%` | `$2.99` (`12x`) | `+6.58%` | **`+7.06%`** | `-8.51%` |
 | **QDVO** | `$29.40` ➔ `$27.08` | `-7.89%` | `$3.15` (`12x`) | **`+10.71%`** | **`+2.82%`** | `-13.90%` |
-| **SPY** (Benchmark) | `$685.69` ➔ `$728.08` | `+6.18%` | `$7.58` (`4x`) | `+1.11%` | **`+7.29%`** | `-11.35%` |
+| **SPY** (Ref. Index) | `$685.69` ➔ `$728.08` | `+6.18%` | `$7.58` (`4x`) | `+1.11%` | **`+7.29%`** | `-11.35%` |
 
 ### [Set 2] Full Ex-Dividend Reinvestment (Reinvest TR)
 
-*(Benchmark `SPY` is evaluated on an identical ex-dividend reinvestment basis.)*
+*(Ref. Index `SPY` is evaluated on an identical ex-dividend reinvestment basis.)*
 
 ![Quality Dividend Covered Calls (KNG vs BALI vs DIVO vs QDVO) — Full Reinvest TR](/assets/images/posts/global_group03_dividend_growth_reinvest_202612.png)
 
@@ -56,7 +58,7 @@ Over the 251 synchronized trading days from December 5, 2025 to December 4, 2026
 | **BALI** | `+9.51%` | **`+9.63%`** | `+0.12%p` | `-10.20%` | `+2.30%p` |
 | **DIVO** | `+7.06%` | **`+7.24%`** | `+0.18%p` | `-8.98%` | `-0.09%p` |
 | **QDVO** | `+2.82%` | **`+2.69%`** | `-0.13%p` | `-15.20%` | `-4.64%p` |
-| **SPY** (Benchmark) | `+7.29%` | **`+7.33%`** | `+0.04%p` | `-11.46%` | Benchmark |
+| **SPY** (Ref. Index) | `+7.29%` | **`+7.33%`** | `+0.04%p` | `-11.46%` | Benchmark |
 
 ---
 

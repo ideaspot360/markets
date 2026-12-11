@@ -11,6 +11,8 @@ fact_check_sources: ["https://finance.yahoo.com (Yahoo Finance — NVDY, TSLY, A
 verification_date: "2026-12-11"
 ---
 
+> <strong>[Benchmark Alignment Notice · Distinct Single-Stock Underlyings]</strong> Each ETF in this group writes synthetic covered calls on a <strong>different single stock</strong> (<code>NVDY</code> on NVDA, <code>TSLY</code> on TSLA, <code>AMZY</code> on AMZN, <code>FBY</code> on META). Any benchmark curves shown serve solely as reference points to illustrate how single-stock volatility drives option income and NAV behavior across different mega-cap names.
+
 Single-stock synthetic covered call ETFs—popularized by YieldMax—have attracted billions in retail capital with headline distribution yields exceeding `30% to 70%`. Yet synthetic FLEX-option structures introduce severe path dependency: upside rallies are capped weekly/monthly, while downside drawdowns remain fully exposed.
 
 Over the 250-trading-day window from **December 11, 2025 to December 9, 2026**, we analyze four flagship single-stock option-income ETFs—**NVDY** (`NVDA`), **TSLY** (`TSLA`), **AMZY** (`AMZN`), and **FBY** (`META`)—alongside **each fund's exact underlying stock** under both Simple Hold and Full Reinvestment regimes.

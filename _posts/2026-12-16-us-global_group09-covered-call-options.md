@@ -11,6 +11,8 @@ fact_check_sources: ["https://finance.yahoo.com (Yahoo Finance — RYLD, IWMI, R
 verification_date: "2026-12-11"
 ---
 
+> <strong>[Benchmark Alignment Notice · Full Underlying Match]</strong> All four ETFs analyzed here (<code>RYLD</code>, <code>IWMI</code>, <code>RDTE</code>, <code>IWMY</code>) share the exact same underlying exposure: the <strong>Russell 2000 Index</strong>. Performance differences relative to the benchmark (<code>IWM</code>) directly reflect variations in option tenor (monthly vs. 0DTE/weekly) and overwrite structure rather than portfolio composition.
+
 Small-cap equities in the Russell 2000 carry structurally higher implied volatility than large-cap S&P 500 names, generating richer option premiums across covered-call and credit-spread strategies. Yet high volatility cuts both ways: sharp whipsaws and 0DTE path dependency can quickly erode principal if upside participation is miscalibrated.
 
 Over the 251-trading-day window from **December 11, 2025 to December 10, 2026**, the unhedged Russell 2000 benchmark (**IWM**) posted a modest `+3.51%` Simple Hold Total Return (`+3.50%` Reinvest) with a `-15.54%` drawdown. Across this range-bound small-cap tape, we compare four distinct volatility-harvesting engines: **RYLD**, **IWMI**, **RDTE**, and **IWMY**.

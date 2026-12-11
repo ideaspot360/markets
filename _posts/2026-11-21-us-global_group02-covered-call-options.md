@@ -28,6 +28,8 @@ fact_check_sources:
   - "https://www.cboe.com/indices/data/bxn/ (Cboe Nasdaq-100 BuyWrite Index Historical Data & Methodology)"
 ---
 
+> <strong>[Benchmark Alignment Notice · Conditional Match]</strong> <code>QQQI</code>, <code>GPIQ</code>, and <code>QYLD</code> track the Nasdaq-100 directly, whereas <strong>JEPQ utilizes an actively selected Nasdaq-100 equity sleeve combined with ELNs</strong>. Readers should view <code>QQQ</code> as the common benchmark while accounting for <code>JEPQ</code>'s active weighting differences.
+
 The Nasdaq-100 has historically served as Wall Street's premier engine of equity capital appreciation, driven by the structural dominance of megacap technology leaders. However, the relentless surge in institutional demand for cash flow has fueled an unprecedented expansion in tech-oriented systematic income strategies. Today, the Nasdaq-100 covered call landscape represents approximately $70 billion in cumulative assets under management (AUM), offering nominal distribution yields ranging from 9% to upwards of 15%.
 
 For allocators, the central quantitative dilemma is straightforward: how much structural equity upside is surrendered in exchange for rich monthly option premiums? Over the 1-year empirical window spanning November 21, 2025 to November 20, 2026, the underlying tech benchmark navigated sharp micro-regime shifts, marked by high intraday volatility and multiple tech sector rotations. In this empirical study, we deconstruct and compare the four flagship systematic income vehicles—**JEPQ**, **QQQI**, **GPIQ**, and **QYLD**—against the benchmark **QQQ** across two synchronized holding scenarios: cash distribution hold versus full distribution compounding reinvestment.

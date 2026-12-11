@@ -11,6 +11,8 @@ fact_check_sources: ["https://finance.yahoo.com (Yahoo Finance — BTCI, MSTY, C
 verification_date: "2026-12-11"
 ---
 
+> <strong>[Benchmark Alignment Notice · Heterogeneous Crypto Underlyings]</strong> This crypto-income roundup spans different underlying exposures: <strong>BTCI and YBIT reference spot Bitcoin (IBIT), MSTY tracks MSTR, and CONY tracks COIN</strong>. Reference curves (<code>IBIT</code>/<code>MSTR</code>) are provided as gauges for crypto beta rather than a uniform 1:1 underlying.
+
 Crypto-linked option-income ETFs convert extreme digital-asset implied volatility (`40% to 85%+` annualized) into massive monthly or weekly cash yields (`19% to 42%` over the past year). Yet a severe crypto drawdown exposes the structural flaw of ultra-high distributions: **mechanical reinvestment into falling shares accelerates capital erosion**.
 
 Over the 251-trading-day crypto drawdown window from **December 11, 2025 to December 10, 2026**, we evaluate four flagship crypto-income ETFs—**BTCI**, **MSTY**, **CONY**, and **YBIT**—directly against their respective spot/equity underlyings (**IBIT**, **MSTR**, **COIN**) under Simple Hold and Full Reinvestment regimes.

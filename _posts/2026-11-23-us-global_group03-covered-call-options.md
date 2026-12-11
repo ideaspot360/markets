@@ -26,6 +26,8 @@ fact_check_sources:
   - "https://www.cboe.com (Chicago Board Options Exchange - Cboe BuyWrite & Target Income Index Methodologies)"
 ---
 
+> <strong>[Benchmark Alignment Notice · Multi-Strategy Roundup]</strong> These four funds (<code>DIVO</code>, <code>KNG</code>, <code>BALI</code>, <code>QDVO</code>) employ distinct equity baskets ranging from dividend aristocrats to quant large-caps and tech growth stocks. <strong>SPY and SCHD serve as reference style benchmarks</strong> rather than identical 1:1 underlyings.
+
 The search for durable cash flow in equity markets often creates a direct conflict between capital growth and immediate distribution yield. Traditional covered call strategies written against broad indices—such as mechanical 100% at-the-money (ATM) programs—frequently sacrifice substantial equity upside during bull regimes, capping long-term portfolio wealth in exchange for static option premium. In response to this structural limitation, a sophisticated sub-asset class has emerged: **dividend growth and tactical active covered call ETFs**.
 
 Rather than mechanically overwriting the entire equity book, these hybrid funds combine fundamental equity portfolios—specifically blue-chip dividend aristocrats or high-conviction dividend growers—with selective, discretionary, or target-income call writing overlays. Over the 1-year empirical window spanning November 21, 2025 to November 20, 2026 (251 consecutive trading sessions), U.S. dividend-oriented equities experienced robust relative strength, while tech-heavy indices faced cyclical rotation and choppy consolidation.
@@ -76,7 +78,7 @@ In the Hold scenario, distributions are collected as uninvested cash, reflecting
 | **BALI** (iShares Large Cap Income) | $10,000 | $10,045.13 | +0.45% | $857.51 | $10,902.64 | **+9.03%** | 8.58% | **-9.49%** | 0.81 |
 | **DIVO** (Amplify CWP Enhanced Div) | $10,000 | $9,892.04 | -1.08% | $680.61 | $10,572.65 | **+5.73%** | 6.81% | **-8.47%** | 0.61 |
 | **QDVO** (Amplify CWP Growth & Inc) | $10,000 | $8,957.83 | -10.42% | $1,104.91 | $10,062.74 | **+0.63%** | 11.05% | **-13.79%** | 0.12 |
-| <strong style="color: #F59E0B;">Schwab U.S. Dividend Equity ETF (SCHD Benchmark)</strong> | $10,000 | $12,523.98 | +25.24% | $389.30 | $12,913.28 | **+29.13%** | 3.89% | **-6.70%** | 2.26 |
+| <strong style="color: #F59E0B;">Schwab U.S. Dividend Equity ETF (SCHD Ref. Index)</strong> | $10,000 | $12,523.98 | +25.24% | $389.30 | $12,913.28 | **+29.13%** | 3.89% | **-6.70%** | 2.26 |
 
 *Supplemental Reference: Broad market benchmark SPDR S&P 500 ETF Trust (SPY) delivered +5.82% total return ($10,582.11 final wealth, 1.15% yield, -11.35% MDD, 0.47 Sharpe) over the identical time window.*
 
@@ -96,7 +98,7 @@ In the Reinvestment scenario, all cash distributions are systematically reinvest
 | **BALI** (iShares Large Cap Income) | $10,000 | $10,890.54 | **+8.91%** | +8.91% | -10.20% | 0.77 | **-0.12%p** |
 | **DIVO** (Amplify CWP Enhanced Div) | $10,000 | $10,565.17 | **+5.65%** | +5.65% | -8.98% | 0.58 | **-0.07%p** |
 | **QDVO** (Amplify CWP Growth & Inc) | $10,000 | $9,987.03 | **-0.13%** | -0.13% | -15.20% | 0.07 | **-0.76%p** |
-| <strong style="color: #F59E0B;">Schwab U.S. Dividend Equity ETF (SCHD Benchmark TR)</strong> | $10,000 | $12,961.63 | **+29.62%** | +29.62% | **-6.87%** | 2.25 | **+0.48%p** |
+| <strong style="color: #F59E0B;">Schwab U.S. Dividend Equity ETF (SCHD Ref. Index TR)</strong> | $10,000 | $12,961.63 | **+29.62%** | +29.62% | **-6.87%** | 2.25 | **+0.48%p** |
 
 *Supplemental Reference: SPDR S&P 500 ETF Trust TR (SPY TR) registered +5.80% total return ($10,579.80 final wealth, -11.46% MDD, 0.47 Sharpe, -0.02%p drag).*
 
@@ -138,7 +140,7 @@ A pivotal mathematical finding from our 1-year backtest is that **all four cover
 - **KNG**: Hold +14.21% ➔ Reinvest +14.02% (**-0.19%p drag**)
 - **BALI**: Hold +9.03% ➔ Reinvest +8.91% (**-0.12%p drag**)
 - **DIVO**: Hold +5.73% ➔ Reinvest +5.65% (**-0.07%p drag**)
-- **Benchmark SCHD**: Hold +29.13% ➔ Reinvest +29.62% (**+0.48%p positive compounding**)
+- **Ref. Index SCHD**: Hold +29.13% ➔ Reinvest +29.62% (**+0.48%p positive compounding**)
 
 ### The Mechanics of Reverse Compounding Drag
 

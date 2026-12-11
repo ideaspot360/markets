@@ -27,6 +27,8 @@ fact_check_sources:
   - "https://www.cboe.com/indices/data/bxm/ (Cboe S&P 500 BuyWrite Index Historical Data & Methodology)"
 ---
 
+> <strong>[Benchmark Alignment Notice · Conditional Match]</strong> While <code>SPYI</code>, <code>GPIX</code>, and <code>XYLD</code> track the S&amp;P 500 equity basket directly, <strong>JEPI holds an actively managed, low-volatility equity portfolio paired with ELNs</strong>. When comparing against <code>SPY</code>, note that <code>JEPI</code>'s divergence stems from both its active stock selection and its option overlay.
+
 The derivative-enhanced income landscape has experienced an unprecedented structural transformation over the past three years. Within the United States exchange-traded fund ecosystem, the S&P 500 covered call segment alone now commands more than **$68 billion in aggregate assets under management (AUM)**. For institutional allocators and self-directed income investors, the fundamental question is no longer whether to generate systematic income via option overwrites, but rather which structural engineering methodology delivers optimal risk-adjusted cash flow without inducing permanent capital erosion.
 
 Investors frequently encounter a critical analytical trap: conflating double-digit headline distribution yields with total investment performance. While nominal yields between 8% and 13% provide steady cash flow, they often mask severe opportunity costs during sustained equity rallies, or worse, accelerate capital depletion during market drawdowns through the mechanics of reverse compounding drag.
