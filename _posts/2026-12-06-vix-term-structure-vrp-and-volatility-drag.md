@@ -14,7 +14,7 @@ image: "/assets/images/posts/tech_vix_term_structure_ratio_202612.png"
 description: "While equity-index charts measure price direction, the Cboe VIX futures complex measures the market's real-time pricing of variance across time horizons."
 ---
 
-While equity-index charts measure price direction, the **Cboe VIX futures complex** measures the market's real-time pricing of variance across time horizons. Comparing the 30-day **Cboe Volatility Index (`^VIX`)** against the 93-day **Cboe 3-Month Volatility Index (`^VIX3M`)** exposes whether institutional hedgers are paying a normal term premium for future uncertainty (**contango**) or scrambling for immediate crash protection (**backwardation**). Over the 253 common trading days from December 1, 2025 to December 2, 2026, this structural distinction governed both the **Volatility Risk Premium (VRP)** and the stark divergence between `SPY` (`+9.78%`), `SVIX` (`+2.62%`), and `VIXY` (`-41.44%`).
+Price charts tell you where stocks went; the <strong>Cboe VIX futures curve</strong> tells you how nervously institutions are paying for protection right now. Lining up 30-day <strong><code>^VIX</code></strong> against 93-day <strong><code>^VIX3M</code></strong> separates calm <strong>contango</strong> from panicked <strong>backwardation</strong>. Across 253 trading days (December 1, 2025 to December 2, 2026), that curve slope drove both the <strong>Volatility Risk Premium (VRP)</strong> and a massive gap between <code>SPY</code> (<code>+9.78%</code>), <code>SVIX</code> (<code>+2.62%</code>), and <code>VIXY</code> (<code>-41.44%</code>).
 
 ---
 

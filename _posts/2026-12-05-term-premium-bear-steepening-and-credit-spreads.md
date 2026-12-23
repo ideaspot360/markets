@@ -14,7 +14,7 @@ image: "/assets/images/posts/macro_term_premium_yield_curve_202612.png"
 description: "As of early December 2026, U.S. fixed-income markets are operating in a structurally distinct regime from the post-GFC era: bear-steepening combined with..."
 ---
 
-As of early December 2026, U.S. fixed-income markets are operating in a structurally distinct regime from the post-GFC era: **bear-steepening combined with a persistently positive term premium**. Heading into the December 9, 2026 FOMC meeting—where market pricing anticipates a 25 bps hike from the `3.75%–4.00%` target range to `4.00%–4.25%`—the benchmark 10-year U.S. Treasury yield (`^TNX`) has climbed back above the `5.00%` psychological threshold to `5.08%` (after peaking at `5.31%` on October 5, 2026). Yet despite a `+98 bps` surge in 10-year yields over the past 253 trading days, corporate high-yield credit spreads (`ICE BofA HY OAS`) remain compressed near `3.68%–3.77%` (`368–377 bps`), and the S&P 500 (`SPY`) delivered a `+9.78%` total return.
+Long-end Treasury yields climbing faster than short bills is not the bond market investors grew up with after 2008. Heading into the December 9, 2026 FOMC meeting—with markets pricing a 25 bps hike from <code>3.75%–4.00%</code> to <code>4.00%–4.25%</code>—the 10-year yield (<code>^TNX</code>) pushed back above <code>5.00%</code> to <code>5.08%</code> (after peaking at <code>5.31%</code> on October 5, 2026). Even after a <code>+98 bps</code> surge in 253 trading days, high-yield spreads (<code>ICE BofA HY OAS</code>) stayed tight around <code>3.68%–3.77%</code> (<code>368–377 bps</code>), and <code>SPY</code> returned <code>+9.78%</code>.
 
 ---
 

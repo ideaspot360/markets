@@ -14,9 +14,9 @@ image: "/assets/images/posts/2026-12-02-us-equity-factor-dispersion-vlue-qual-mt
 description: "Institutional equity factor allocation relies on the premise that systematic risk premia—Value, Quality, Momentum, and Minimum Volatility—exhibit low..."
 ---
 
-Institutional equity factor allocation relies on the premise that systematic risk premia—**Value**, **Quality**, **Momentum**, and **Minimum Volatility**—exhibit low cross-correlation across macroeconomic regimes. While broad capitalization-weighted benchmarks such as the S&P 500 (**SPY**) concentrate exposure in mega-cap growth leaders, single-factor vehicles isolate distinct balance-sheet, valuation, and price-trend characteristics.
+Factor investors diversify across <strong>Value</strong>, <strong>Quality</strong>, <strong>Momentum</strong>, and <strong>Minimum Volatility</strong> for one simple reason: no single style wins every macro regime. While <strong>SPY</strong> drifts heavily into mega-cap growth, single-factor ETFs isolate valuation, balance-sheet strength, and price trend cleanly.
 
-Over the 252-trading-day window from December 1, 2025 to December 1, 2026, U.S. equity factor dispersion widened dramatically. While **SPY** delivered a `+9.81%` adjusted total return (`15.02%` annualized volatility, `-11.46%` maximum drawdown), factor spreads between **Enhanced Value (VLUE)** and **Momentum (MTUM)** exceeded `33.60%p`, accompanied by an equally stark divergence in realized drawdown profiles.
+From December 1, 2025 through December 1, 2026 (252 trading days), that spread blew wide open. <strong>SPY</strong> returned <code>+9.81%</code> (<code>15.02%</code> volatility, <code>-11.46%</code> MDD), yet the gap between <strong>Enhanced Value (VLUE)</strong> and <strong>Momentum (MTUM)</strong> topped <code>33.60%p</code>—with equally stark differences in drawdown pain.
 
 ---
 
