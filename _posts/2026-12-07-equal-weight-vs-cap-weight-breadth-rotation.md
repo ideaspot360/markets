@@ -14,7 +14,7 @@ image: "/assets/images/posts/equities_breadth_total_return_202612.png"
 description: "Entering December 2026, the S&P 500 (SPY) remains historically top-heavy: roughly 37% to 39.8% (~38% average) of its total market capitalization sits in..."
 ---
 
-Entering December 2026, the S&P 500 (`SPY`) remains historically top-heavy: roughly **37% to 39.8%** (`~38%` average) of its total market capitalization sits in just its **top 10 holdings**, with Information Technology and Communication Services driving nearly half of index variance. When index leadership narrows to a handful of mega-caps, cap-weighted benchmarks carry acute idiosyncratic concentration risk. Over the 253 trading days from December 1, 2025 to December 2, 2026, **market breadth rotation** reversed that concentration trade: equal-weight (`RSP`, `QQQE`) and small-cap (`IWM`) indices decisively outperformed both `SPY` and `QQQ` on an absolute and risk-adjusted basis.
+Putting nearly <strong>37% to 39.8%</strong> (<code>~38%</code> average) of an S&amp;P 500 portfolio into just <strong>10 stocks</strong> works wonderfully until leadership turns. Entering December 2026, Information Technology and Communication Services still drove almost half of <code>SPY</code> variance—yet over the 253 trading days from December 1, 2025 to December 2, 2026, <strong>market breadth rotation</strong> flipped the leaderboard: equal-weight (<code>RSP</code>, <code>QQQE</code>) and small-cap (<code>IWM</code>) funds beat both <code>SPY</code> and <code>QQQ</code> on total and risk-adjusted return.
 
 ---
 

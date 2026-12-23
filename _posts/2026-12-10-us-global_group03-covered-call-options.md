@@ -16,9 +16,9 @@ description: "Unlike 100% at-the-money (ATM) index buy-writes that mechanically 
 
 > <strong>[Benchmark Alignment Notice · Multi-Strategy Roundup]</strong> These four funds (<code>DIVO</code>, <code>KNG</code>, <code>BALI</code>, <code>QDVO</code>) employ distinct equity baskets ranging from dividend aristocrats to quant large-caps and tech growth stocks. <strong>SPY and SCHD serve as reference style benchmarks</strong> rather than identical 1:1 underlyings.
 
-Unlike 100% at-the-money (ATM) index buy-writes that mechanically cap all equity upside, **quality dividend-growth and tactical option-income ETFs** seek to balance monthly cash distributions with durable capital preservation. Across the four flagship U.S. vehicles in this cohort—**KNG**, **BALI**, **DIVO**, and **QDVO**—total assets under management exceed `$13 billion`, yet their underlying equity sleeves and option-writing engines diverge sharply.
+Not every covered-call buyer wants to surrender the entire bull market just to collect a monthly check. That explains why <strong>KNG</strong>, <strong>BALI</strong>, <strong>DIVO</strong>, and <strong>QDVO</strong> together hold over <code>$13 billion</code> in AUM: each pairs selective or partial option writing with a higher-quality equity sleeve instead of mechanically capping 100% of the index ATM.
 
-Over the 251 synchronized trading days from December 5, 2025 to December 4, 2026, market leadership rotated away from mega-cap concentration toward dividend aristocrats and broader large-cap value. Measuring both **Simple Hold** and **Full Ex-Dividend Reinvestment (Reinvest TR)** outcomes against the S&P 500 benchmark (<strong>SPY</strong>, `+7.33%` Reinvest TR) reveals why <strong>KNG (+16.75%)</strong> more than doubled `SPY` while growth-tilted <strong>QDVO (+2.69%)</strong> lagged.
+From December 5, 2025 through December 4, 2026 (251 trading days), rotation away from concentrated mega-caps rewarded dividend aristocrats. Tracking both <strong>Simple Hold</strong> and <strong>Full Ex-Dividend Reinvestment (Reinvest TR)</strong> against <strong>SPY</strong> (<code>+7.33%</code> TR) shows why <strong>KNG (+16.75%)</strong> more than doubled the S&amp;P 500 while growth-skewed <strong>QDVO (+2.69%)</strong> trailed behind.
 
 ---
 

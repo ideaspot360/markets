@@ -14,7 +14,7 @@ image: "/assets/images/posts/macro_dxy_correlation_and_path_202612.png"
 description: "As of early December 2026, the global currency and real-asset complex is governed by a sharp divergence between nominal U.S. dollar strength and anchored..."
 ---
 
-As of early December 2026, the global currency and real-asset complex is governed by a sharp divergence between **nominal U.S. dollar strength** and **anchored long-term inflation expectations**. Driven by resilient U.S. labor and manufacturing indicators alongside hawkish Federal Reserve pricing ahead of the December FOMC meeting, the **U.S. Dollar Index (`DXY`)** has climbed `+5.46%` over the past year to **`104.84`**—up from its `2026-01-27` trough of `96.22`. Crucially, however, the **10-Year Breakeven Inflation Rate (`T10YIE`)** remains anchored near **`2.15%`**, compressing physical gold (`GLD`, `-13.94%`) while propelling cash-backed dollar exposure (`UUP`, `+9.87%`) to equity-like returns with a fraction of equity volatility.
+A surging U.S. dollar usually spells trouble for inflation hedges—unless inflation expectations refuse to budge. Heading into December 2026, resilient U.S. data and hawkish Fed pricing lifted the <strong>U.S. Dollar Index (<code>DXY</code>)</strong> by <code>+5.46%</code> over the past year to <strong><code>104.84</code></strong> (up from its <code>2026-01-27</code> low of <code>96.22</code>), while the <strong>10-Year Breakeven Inflation Rate (<code>T10YIE</code>)</strong> stayed pinned near <strong><code>2.15%</code></strong>. The math hit non-yielding bullion hard: gold (<code>GLD</code>) slipped <code>-13.94%</code> while cash-backed dollar proxy <code>UUP</code> earned <code>+9.87%</code> with a fraction of equity volatility.
 
 ---
 
