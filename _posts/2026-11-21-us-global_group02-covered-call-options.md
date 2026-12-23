@@ -48,7 +48,7 @@ While all four vehicles seek cash flow from the Nasdaq-100 index, their underlyi
 | **Inception Date** | May 3, 2022 | Jan 30, 2024 | Oct 24, 2023 | Dec 11, 2013 |
 | **Issuer / Sponsor** | J.P. Morgan Asset Management | NEOS Investments | Goldman Sachs Asset Management | Global X Management |
 | **Underlying Index / Benchmark** | Nasdaq-100 Index / `QQQ` | Nasdaq-100 Index / `QQQ` | Nasdaq-100 Index / `QQQ` | Cboe Nasdaq-100 BuyWrite / `QQQ` |
-| **Net Expense Ratio** | 0.35% | 0.68% | 0.35% | 0.60% |
+| **Net Expense Ratio** | 0.35% | 0.68% | 0.29% (0.35% gross) | 0.60% |
 | **AUM (Assets Under Mgt)** | ~$41.7B | ~$14.7B | ~$5.5B | ~$7.9B |
 | **Underlying Equity Basket** | Fundamental Defensive Tech Basket | Full Nasdaq-100 Portfolio | Full Nasdaq-100 Replication | Full Nasdaq-100 Index Basket |
 | **Option Overlay Mechanics** | Equity-Linked Notes (ELN) OTM Calls | Section 1256 NDX Call Spread | Dynamic Flex Overwrite (25%–75%) | 100% At-The-Money (ATM) Monthly Roll |

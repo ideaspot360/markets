@@ -53,7 +53,7 @@ Before analyzing empirical performance, allocators must understand that these fo
 |:---:|:---:|:---:|---|
 | **JEPI**<br>JPMorgan Equity Premium Income ETF | JPMorgan Chase & Co.<br>**0.35%** | ~$46.8B<br>**8.10%** (Realized 1Y) | **Active Defensive Equities + ELNs**: Invests ~80-85% in low-beta, high-quality US large caps, allocating the remaining ~15-20% to Equity-Linked Notes (ELNs) that sell 1-month out-of-the-money (OTM) SPX call options to generate cash distributions. |
 | **SPYI**<br>NEOS S&P 500 High Income ETF | NEOS Investments<br>**0.68%** | ~$12.4B<br>**13.24%** (Realized 1Y) | **Full Index Basket + Section 1256 Call Spreads**: Holds physical S&P 500 equities while executing an options collar/spread (writing out-of-the-money SPX index options and buying higher out-of-the-money calls), opening 2-3% upside participation with 60/40 tax treatment. |
-| **GPIX**<br>Goldman Sachs S&P 500 Core Premium Income ETF | Goldman Sachs Asset Mgmt<br>**0.35%** | ~$6.5B<br>**8.94%** (Realized 1Y) | **Physical S&P 500 + Dynamic Flex Overwrite**: Maintains 100% direct physical exposure to S&P 500 constituent stocks, dynamically scaling call option coverage between **25% and 75%** depending on market volatility, skew, and momentum regimes. |
+| **GPIX**<br>Goldman Sachs S&P 500 Core Premium Income ETF | Goldman Sachs Asset Mgmt<br>**0.29% net** (0.35% gross) | ~$6.5B<br>**8.94%** (Realized 1Y) | **Physical S&P 500 + Dynamic Flex Overwrite**: Maintains 100% direct physical exposure to S&P 500 constituent stocks, dynamically scaling call option coverage between **25% and 75%** depending on market volatility, skew, and momentum regimes. |
 | **XYLD**<br>Global X S&P 500 Covered Call ETF | Global X (Mirae Asset)<br>**0.60%** | ~$2.8B<br>**10.61%** (Realized 1Y) | **100% Mechanical ATM BuyWrite (BXM)**: Replicates the Cboe S&P 500 BuyWrite Index by holding full S&P 500 equities and writing 100% notional at-the-money (ATM) 1-month SPX index call options on the third Friday of each calendar month. |
 | <strong style="color: #F59E0B;">SPY</strong><br><strong style="color: #F59E0B;">SPDR S&P 500 ETF Trust</strong> | State Street Global Advisors<br>**0.09%** | ~$620.0B<br>**1.14%** (Realized 1Y) | **Unhedged Benchmark Core**: Direct unhedged market capitalization-weighted physical basket of the 500 leading US corporations. Serves as the foundational baseline for capital appreciation and total return. |
 
@@ -193,7 +193,7 @@ For wealth managers, family offices, and individual income allocators, the empir
 
 ### 1. Core Total Return & Tactical Alpha (`GPIX`)
 - **Ideal Allocation**: Core equity allocation seeking higher cash flow than traditional index funds without relinquishing market participation.
-- **Key Advantage**: The 25-75% dynamic flex overwrite generated **+12.31% Total Return**, outperforming the unhedged S&P 500 index by +93 bps while maintaining a competitive 0.35% expense ratio.
+- **Key Advantage**: The 25-75% dynamic flex overwrite generated **+12.31% Total Return**, outperforming the unhedged S&P 500 index by +93 bps while maintaining a competitive 0.29% net expense ratio (0.35% gross, contractual fee waiver through at least April 30, 2027).
 
 ### 2. High Current Cash Flow & Tax Efficiency (`SPYI`)
 - **Ideal Allocation**: Taxable accounts requiring maximum monthly income (13.24% yield) to fund living expenses or operational liabilities.

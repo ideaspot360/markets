@@ -65,7 +65,7 @@ $$d_1 = \frac{\ln(S / K) + \left(r + \frac{\sigma^2}{2}\right)T}{\sigma \sqrt{T}
 
 ### Aggregate Net Gamma Exposure ($$GEX$$) Formulation
 
-Because customer flow is predominantly long call options at out-of-the-money strikes and long put options at downside strikes for portfolio insurance, market makers typically operate net short calls and net short puts. Accounting for dealer inventory sign conventions, aggregate Dealer Gamma Exposure ($$GEX$$) across all listed strikes is formulated as:
+Under the standard dealer positioning convention used by options analytics desks (assuming market makers are net long OTM calls overwritten by institutional funds and net short OTM puts bought for downside insurance), aggregate Dealer Gamma Exposure ($$GEX$$) across all listed strikes is formulated as:
 
 $$\text{GEX} = \sum_{i=1}^{N} \Gamma_i \times S \times \text{Open Interest}_i \times 100 \times \text{Sign}_i$$
 
@@ -141,7 +141,7 @@ Analyzing the interaction between CVD and spot price reveals the presence of dea
 
 For quantitative portfolio managers, systematic asset allocators, and volatility-targeting strategies, monitoring dealer gamma exposure provides concrete operational advantages:
 
-First, realized volatility forecasts that incorporate net GEX metrics demonstrate statistically significant improvements over pure historical GARCH models. When aggregate GEX is positive and large ($$> +\$3\text{B}$$ per 1% move), daily trading ranges contract by an empirical average of 34% relative to median baseline conditions. Allocators can safely deploy mean-reversion and range-bound harvesting algorithms in this environment.
+First, realized volatility forecasts that incorporate net GEX metrics demonstrate statistically significant improvements over pure historical GARCH models. When aggregate GEX is positive and large ($$> +\$4\text{B}$$ per 1% move), daily trading ranges tend to compress noticeably relative to median baseline conditions. Allocators can safely deploy mean-reversion and range-bound harvesting algorithms in this environment.
 
 Second, the Zero-Gamma Flip level serves as a primary volatility trigger. When spot price trades within 0.5% of the calculated flip level, systematic risk budgets should adjust for regime transition. Crossing into negative gamma warrants widening stop-loss parameters, reducing gross leverage across directional strategies, and preparing for asymmetric downside skew.
 

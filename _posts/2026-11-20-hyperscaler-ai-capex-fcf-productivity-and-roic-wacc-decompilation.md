@@ -1,13 +1,13 @@
 ---
 layout: post
-title: "Hyperscaler AI CapEx & The ROIC-WACC Compression: Empirical Decompilation of Megacap FCF Productivity"
+title: "Hyperscaler AI CapEx & The ROIC-WACC Compression: Empirical Decomposition of Megacap FCF Productivity"
 date: 2026-11-20 16:45:18 +0900
 category: "Equities & Factor Research"
 categories: ["Equities & Factor Research"]
 tags: [Equities, FactorResearch, AICapEx, ROIC, WACC, FreeCashFlow, QualityFactor, QuantitativeFinance]
 author: "Market Context Research Team"
-summary: "A fundamental decompilation of megacap hyperscaler capital allocation, comparing the asset-light software era with the capital-intensive AI infrastructure cycle. We examine ROIC-to-WACC spread erosion, depreciable useful life distortions, and empirical factor risk premia across Alphabet, Microsoft, Meta, and Amazon."
-excerpt: "A fundamental decompilation of megacap hyperscaler capital allocation, comparing the asset-light software era with the capital-intensive AI infrastructure cycle. We examine ROIC-to-WACC spread erosion, depreciable useful life distortions, and empirical factor risk premia across Alphabet, Microsoft, Meta, and Amazon."
+summary: "A fundamental decomposition of megacap hyperscaler capital allocation, comparing the asset-light software era with the capital-intensive AI infrastructure cycle. We examine ROIC-to-WACC spread erosion, depreciable useful life distortions, and empirical factor risk premia across Alphabet, Microsoft, Meta, and Amazon."
+excerpt: "A fundamental decomposition of megacap hyperscaler capital allocation, comparing the asset-light software era with the capital-intensive AI infrastructure cycle. We examine ROIC-to-WACC spread erosion, depreciable useful life distortions, and empirical factor risk premia across Alphabet, Microsoft, Meta, and Amazon."
 platform: markets
 slug: hyperscaler-ai-capex-fcf-productivity-and-roic-wacc-decompilation
 status: PUBLISHED
@@ -27,7 +27,7 @@ fact_check_sources:
   - "https://ir.aboutamazon.com/quarterly-results/default.aspx (Amazon.com Inc. Q3 2024 Cash Flow & AWS Capital Investments Disclosures)"
   - "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2210 (FINRA Rule 2210 Communications with the Public: Institutional Equity Research Standards)"
 image: "/assets/images/posts/2026-11-20-hyperscaler-ai-capex-roic-wacc-decompilation.png"
-description: "Empirical research and quantitative breakdown: Hyperscaler AI CapEx & The ROIC-WACC Compression: Empirical Decompilation of Megacap FCF Productivity."
+description: "Empirical research and quantitative breakdown: Hyperscaler AI CapEx & The ROIC-WACC Compression: Empirical Decomposition of Megacap FCF Productivity."
 ---
 
 Megacap tech earned its premium multiple on an asset-light playbook: gross margins above <code>70%</code>, light capital spending, and operating cash flow converting to free cash flow near <code>80%</code>. From FY2015 through FY2021, Alphabet, Microsoft, Meta, and Amazon grew combined revenue by <code>240%</code> while CapEx absorbed under <code>38%</code> of operating cash flow—funding buybacks and keeping ROIC more than <code>2,000 bps</code> above WACC. The AI infrastructure cycle is now testing whether that cash-machine math still holds.
@@ -36,7 +36,7 @@ The rapid scaling of generative artificial intelligence and frontier foundation 
 
 With consensus hyperscaler capital expenditures reaching $270.0 billion in FY2025 and projected to surpass $310.0 billion in FY2026, institutional allocators face a fundamental asset pricing transition: the shift of megacap technology from high-margin, asset-light platforms into capital-intensive, industrial-type infrastructure providers.
 
-This research paper provides an empirical decompilation of hyperscaler balance sheets, quantifies the erosion of economic value added (EVA) spreads, evaluates accounting distortions arising from depreciable useful life mismatches, and examines the implications of capital intensity for cross-sectional factor risk premia.
+This research paper provides an empirical decomposition of hyperscaler balance sheets, quantifies the erosion of economic value added (EVA) spreads, evaluates accounting distortions arising from depreciable useful life mismatches, and examines the implications of capital intensity for cross-sectional factor risk premia.
 
 ---
 
@@ -44,7 +44,7 @@ This research paper provides an empirical decompilation of hyperscaler balance s
 
 The ongoing expansion in capital intensity represents an unprecedented reallocation of corporate cash flows. Primary hyperscalers have escalated infrastructure outlays from discretionary optimization into non-negotiable defensive spending to prevent platform disintermediation.
 
-![Hyperscaler AI Infrastructure CapEx vs ROIC-WACC Spread Decompilation](/assets/images/posts/2026-11-20-hyperscaler-ai-capex-roic-wacc-decompilation.png)
+![Hyperscaler AI Infrastructure CapEx vs ROIC-WACC Spread Decomposition](/assets/images/posts/2026-11-20-hyperscaler-ai-capex-roic-wacc-decompilation.png)
 *Figure 1: Empirical architecture of Hyperscaler AI Infrastructure Capital Expenditures, aggregate CFO reinvestment intensity, ROIC vs. WACC spread erosion, and structural factor risk premia across Alphabet, Microsoft, Meta, and Amazon. Click the diagram to activate the interactive Pan & Zoom inspection stage (0.5x to 6.0x magnification).*
 
 To assess the magnitude of this transition, we examine reported and consensus financial disclosures across the four primary hyperscalers:
@@ -61,7 +61,7 @@ To assess the magnitude of this transition, we examine reported and consensus fi
 
 > Source: SEC Form 10-K filings, consensus research estimates, and company quarterly disclosures.
 
-### Decompilation of Infrastructure Expenditure Outlays
+### Decomposition of Infrastructure Expenditure Outlays
 
 Hyperscaler capital expenditures are distributed across four structural components:
 
@@ -80,7 +80,7 @@ Prior to FY2022, hyperscalers operated with a median Reinvestment Rate of 37.2%,
 
 ## 2. The ROIC vs. WACC Spread Framework: Economic Value Added Compression
 
-In corporate valuation theory, sustainable equity value creation is governed not by nominal top-line revenue growth, but by the magnitude of the spread between Return on Invested Capital ($$\text{ROIC}$$) and the Weighted Average Cost of Capital ($$\text{WACC}$$). The fundamental decompilation of hyperscaler capital allocation connects three foundational identities:
+In corporate valuation theory, sustainable equity value creation is governed not by nominal top-line revenue growth, but by the magnitude of the spread between Return on Invested Capital ($$\text{ROIC}$$) and the Weighted Average Cost of Capital ($$\text{WACC}$$). The fundamental decomposition of hyperscaler capital allocation connects three foundational identities:
 
 $$\text{ROIC} = \frac{\text{NOPAT}}{\text{Invested Capital}}, \quad \text{EVA} = \text{Invested Capital} \times (\text{ROIC} - \text{WACC}), \quad \text{FCF} = \text{CFO} - \text{CapEx}$$
 
@@ -117,7 +117,7 @@ With the U.S. 10-Year Treasury Yield ($$R_f$$) anchored near 4.40%, an instituti
 - **Meta Platforms WACC**: 9.6%
 - **Amazon WACC**: 8.8%
 
-### Empirical ROIC-WACC Spread Decompilation
+### Empirical ROIC-WACC Spread Decomposition
 
 To evaluate economic value creation during the AI infrastructure transition, we contrast peak asset-light software economics (FY2021) with projected infrastructure economics (FY2026E):
 
@@ -133,7 +133,7 @@ To evaluate economic value creation during the AI infrastructure transition, we 
 | **Invested Capital FY21 (\$B)** | \$185B | \$170B | \$110B | \$240B |
 | **Invested Capital FY26E (\$B)** | \$385B | \$390B | \$265B | \$480B |
 
-> Source: Company Annual Form 10-K Filings, Capital IQ consensus databases, and Market Context quantitative balance sheet decompilation models.
+> Source: Company Annual Form 10-K Filings, Capital IQ consensus databases, and Market Context quantitative balance sheet decomposition models.
 
 The empirical findings demonstrate clear structural compression:
 

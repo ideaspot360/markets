@@ -46,6 +46,8 @@ Put 48 covered call ETFs and ETNs from 12 completely different asset buckets sid
 | **G11** | Commodities &amp; China | **USOI** | `58.56%` | `+40.48%` | `+42.75%` | `-23.36%` | `1.53` | `GLDI` (`-10.92%`), `KLIP` (`-17.10%`), `SLVO` (`-23.62%`) |
 | **G12** | Semis/Tech Single | **AMDY** | `81.27%` | `+65.76%` | `+68.60%` | `-35.12%` | `1.11` | `APLY` (`+13.09%`), `MSFO` (`-6.05%`), `GOOY` (`-11.97%`) |
 
+*Note: Individual cohort posts (`G11`, `G12`) may differ by `0.14%p–2.25%p` from this unified monthly snapshot due to ex-dividend settlement and data-snapshot timing differences across pulls.*
+
 ---
 
 ## 2. Yield vs. Max Drawdown Trade-Off Across Asset Classes
