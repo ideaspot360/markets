@@ -26,6 +26,7 @@ fact_check_sources:
   - "https://www.sec.gov/edgar/browse/?CIK=0001432353 (Global X Funds - XYLD SEC Filings)"
   - "https://www.cboe.com/indices/data/bxm/ (Cboe S&P 500 BuyWrite Index Historical Data & Methodology)"
 image: "/assets/images/posts/group01_sp500_covered_call_comparison_v2.png"
+description: "The derivative-enhanced income landscape has experienced an unprecedented structural transformation over the past three years. Within the United States..."
 ---
 
 > <strong>[Benchmark Alignment Notice · Conditional Match]</strong> While <code>SPYI</code>, <code>GPIX</code>, and <code>XYLD</code> track the S&amp;P 500 equity basket directly, <strong>JEPI holds an actively managed, low-volatility equity portfolio paired with ELNs</strong>. When comparing against <code>SPY</code>, note that <code>JEPI</code>'s divergence stems from both its active stock selection and its option overlay.
@@ -232,6 +233,13 @@ For wealth managers, family offices, and individual income allocators, the empir
 > This publication is strictly for informational, educational, and research purposes and does not constitute financial, investment, legal, or tax advice. No statement herein should be construed as an offer to sell, a solicitation of an offer to buy, or a recommendation for any security, portfolio, or trading strategy. While market telemetry, distribution metrics, and historical backtest figures are compiled from publicly available sources and regulatory filings, reporting lags, data provider methodologies, or adjustment differences may cause minor numerical variances; readers should independently verify all figures against primary filings. Past performance is no guarantee of future results, and all capital allocation decisions carry substantial risk, including the possible loss of principal.
 
 ---
+
+
+## Related Internal Research
+
+- [[November 2026] Nasdaq-100 Tech Titans Showdown: JEPQ vs QQQI vs GPIQ vs QYLD](/options%20&%20systematic%20income/2026/11/21/us-global_group02-covered-call-options.html)
+- [[November 2026] Dividend Growth Meets Covered Calls: DIVO vs KNG vs BALI vs QDVO — Capital Preservation vs Maximum Yield](/options%20&%20systematic%20income/2026/11/23/us-global_group03-covered-call-options.html)
+
 
 <div class="legal-disclaimer post-disclaimer">
   <strong>Legal Notice &amp; Data Disclosures</strong><br>

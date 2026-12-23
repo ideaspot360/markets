@@ -11,6 +11,7 @@ verification_date: "2026-12-03"
 sources: ["Federal Reserve Bank of St. Louis (FRED) — 10-Year & 5-Year Breakeven Inflation (T10YIE, T5YIE)", "ICE Futures U.S. — U.S. Dollar Index (DXY) Spot & Futures Specifications", "Yahoo Finance Daily Close & Adjusted Total Return Telemetry (2025-12-01 ~ 2026-12-02)"]
 fact_check_sources: ["https://fred.stlouisfed.org (FRED T10YIE & T5YIE Breakeven Inflation Series)", "https://finance.yahoo.com (DX-Y.NYB, UUP, GLD, TIP, EEM, SPY Telemetry)"]
 image: "/assets/images/posts/macro_dxy_correlation_and_path_202612.png"
+description: "As of early December 2026, the global currency and real-asset complex is governed by a sharp divergence between nominal U.S. dollar strength and anchored..."
 ---
 
 As of early December 2026, the global currency and real-asset complex is governed by a sharp divergence between **nominal U.S. dollar strength** and **anchored long-term inflation expectations**. Driven by resilient U.S. labor and manufacturing indicators alongside hawkish Federal Reserve pricing ahead of the December FOMC meeting, the **U.S. Dollar Index (`DXY`)** has climbed `+5.46%` over the past year to **`104.84`**—up from its `2026-01-27` trough of `96.22`. Crucially, however, the **10-Year Breakeven Inflation Rate (`T10YIE`)** remains anchored near **`2.15%`**, compressing physical gold (`GLD`, `-13.94%`) while propelling cash-backed dollar exposure (`UUP`, `+9.87%`) to equity-like returns with a fraction of equity volatility.
@@ -60,6 +61,13 @@ Two empirical contrasts stand out. First, **`UUP` (`+9.87%`) matched `SPY` (`+9.
 3. **Watch `DXY 105` as the Global Liquidity Pressure Valve**: With `DXY` closing right at its 12-month high (`104.84`), any further breakout will test emerging-market equity resilience (`EEM`) and commodity-linked cash flows.
 
 ---
+
+
+## Related Internal Research
+
+- [Bear-Steepening, Positive ACM Term Premium, and Credit Spread Resilience: Fixed Income vs Equities](/macro%20intelligence/2026/12/05/term-premium-bear-steepening-and-credit-spreads.html)
+- [Treasury Yield Curve Architecture: Real Rates, Breakeven Inflation, and Credit Spread Transmission](/macro%20intelligence/2026/12/23/treasury-yield-curve-real-rates-credit-spreads.html)
+
 
 ## References & Primary Sources
 - [Federal Reserve Bank of St. Louis (FRED) — 10-Year & 5-Year Breakeven Inflation (`T10YIE`, `T5YIE`)](https://fred.stlouisfed.org)

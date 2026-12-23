@@ -25,6 +25,7 @@ fact_check_sources:
   - "https://www.spglobal.com/spdji/en/indices/equity/sp-500 (S&P 500 Index Earnings and Multiple Fundamentals)"
   - "https://www.federalreserve.gov/releases/z1/ (Federal Reserve Financial Accounts of the United States - Z.1 Release)"
 image: "/assets/images/posts/2026-11-21-treasury-yield-equity-transmission.png"
+description: "Across modern capital markets, the 10-Year U.S. Treasury note represents the foundational risk-free discount rate against which all financial assets are..."
 ---
 
 Across modern capital markets, the 10-Year U.S. Treasury note represents the foundational risk-free discount rate against which all financial assets are priced. Over the past four decades, institutional allocators grew accustomed to a structural secular decline in sovereign bond yields, which culminated in the Zero Interest Rate Policy (ZIRP) era. During that multi-year regime, nominal 10-year yields below 2.0% justified equity valuation multiples expanding well beyond historical norms.
@@ -241,6 +242,13 @@ In a macroeconomic regime characterized by 4.40% to 4.75% 10-Year Treasury yield
 > This publication is strictly for informational, educational, and research purposes and does not constitute financial, investment, legal, or tax advice. No statement herein should be construed as an offer to sell, a solicitation of an offer to buy, or a recommendation for any security, portfolio, or trading strategy. While market telemetry, distribution metrics, and historical backtest figures are compiled from publicly available sources and regulatory filings, reporting lags, data provider methodologies, or adjustment differences may cause minor numerical variances; readers should independently verify all figures against primary filings. Past performance is no guarantee of future results, and all capital allocation decisions carry substantial risk, including the possible loss of principal.
 
 ---
+
+
+## Related Internal Research
+
+- [The Mechanics of Fed Net Liquidity: Why S&P 500 Multiples Face a Structural Ceiling](/macro%20intelligence/2026/11/16/the-mechanics-of-fed-net-liquidity-and-sp500-multiples.html)
+- [Bear-Steepening, Positive ACM Term Premium, and Credit Spread Resilience: Fixed Income vs Equities](/macro%20intelligence/2026/12/05/term-premium-bear-steepening-and-credit-spreads.html)
+
 
 <div class="legal-disclaimer post-disclaimer">
   <strong>Legal Notice &amp; Data Disclosures</strong><br>

@@ -85,6 +85,13 @@ During **Backwardation** (`20` sessions, `8.0%`), `^VIX9D` (`28.81`) surged *abo
 - **Forward Window Overlap and Small Sample Size:** The `20` backwardation sessions cluster into a handful of stress episodes (yielding `n = 15` completed 21-day forward observations), and rolling 5-day/21-day returns overlap heavily. Consequently, the `+3.86%` average 21-day rebound describes *observed sample behavior* during 2026 stress clusters, not a stationary trading guarantee.
 - **No Premature Front-Running:** Notice that the `21D` positive hit rate during backwardation was only `53.3%`—barely above a coin flip—even though the mean return was `+3.86%`. Acute stress produces fat tails in *both* directions: sharp relief rallies coexist with severe continuation selloffs before true exhaustion lows form.
 
+
+## Related Internal Research
+
+- [Cross-Index Volatility Risk Premium and VVIX Regimes: VIX, VXN, and VXD Dispersion Mechanics](/market%20structure%20&%20technicals/2027/01/11/cross-index-vrp-vvix-regimes-vix-vxn-vxd.html)
+- [Equity Market Structure, Order Flow Proxies, and Liquidity Concentration Across Volatility Regimes](/market%20structure%20&%20technicals/2027/01/08/order-flow-liquidity-concentration-volatility-regimes.html)
+
+
 ## References
 
 - Cboe Global Markets, *VIX, VIX9D, VIX3M & VIX6M Index Methodology* (`https://www.cboe.com/tradable_products/vix/`)

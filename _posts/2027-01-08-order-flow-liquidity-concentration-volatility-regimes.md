@@ -109,6 +109,13 @@ For institutional execution desks and systematic risk managers, three practical 
 - **Volume-Adjusted Sizing:** Because peak dollar volume in `SPY` (`$106.12B`) and `QQQ` (`$84.55B`) clusters around volatility spikes and expiration cycles, static time-weighted execution schedules can expose large orders to elevated adverse selection when `VIX > 22`. Scaling participation schedules by regime-conditional volume and intraday range reduces slippage risk.
 - **Monitoring Term Structure Before Spot Breaks:** Tracking the `VIX / VIX3M` ratio provides an early structural gauge of hedging stress. Over the sample year, the `8.0%` of sessions spent in backwardation concentrated the largest negative returns and widest intraday ranges across large-, tech-, and small-cap equities alike.
 
+
+## Related Internal Research
+
+- [Implied Skewness, Volatility Term Structure Inversion, and Institutional Tail-Risk Hedging Mechanics](/market%20structure%20&%20technicals/2027/01/05/implied-skewness-vix-term-structure-tail-risk-hedging.html)
+- [Cross-Index Volatility Risk Premium and VVIX Regimes: VIX, VXN, and VXD Dispersion Mechanics](/market%20structure%20&%20technicals/2027/01/11/cross-index-vrp-vvix-regimes-vix-vxn-vxd.html)
+
+
 ## References
 
 - FINRA, *ATS Transparency Data & OTC Transparency Data* (`https://www.finra.org/finra-data/browse-catalog/ats-transparency-data`)

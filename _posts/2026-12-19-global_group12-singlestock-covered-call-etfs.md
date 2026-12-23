@@ -87,6 +87,13 @@ Weekly reinvestment amplified divergence across the four names:
 
 ---
 
+
+## Related Internal Research
+
+- [[December 2026] Real Assets & China Covered Call Showdown: GLDI vs SLVO vs USOI vs KLIP — ETN Credit Risk & Reverse Compounding Drag](/options%20&%20systematic%20income/2026/12/18/global_group11-commodities-china-covered-call-etns.html)
+- [[December 2026 Monthly Roundup] All 12 US Covered Call Groups (48 ETFs/ETNs) Ranked: Yield, Drawdown & Total Return](/options%20&%20systematic%20income/2026/12/20/global_monthly_summary-202612-us-covered-call-roundup.html)
+
+
 <div class="legal-disclaimer post-disclaimer">
   <strong>Legal Notice &amp; Data Disclosures</strong><br>
   <em>Market Context 360 is an independent financial research publication providing impersonal macroeconomic, quantitative, and market microstructure analysis for informational and educational purposes only. Nothing contained herein constitutes individualized investment advice, financial planning, or a recommendation or solicitation to buy, sell, or hold any security, derivative, commodity, or financial instrument. Market Context 360 is not a Registered Investment Adviser (RIA), broker-dealer, or fiduciary under the U.S. Investment Advisers Act of 1940 or FINRA regulations. While market telemetry, distribution metrics, and historical backtest figures are compiled from publicly available sources and official regulatory filings, unexpected discrepancies, reporting lags, or computational variances may occur due to data provider methodologies, dividend/split adjustments, or timing differences. Readers should independently verify all figures against primary exchange records, SEC EDGAR filings, and official fund prospectuses prior to executing any capital allocation decisions. Past performance is not indicative of future results, and all capital allocation decisions carry substantial risk, including the potential loss of principal.</em>

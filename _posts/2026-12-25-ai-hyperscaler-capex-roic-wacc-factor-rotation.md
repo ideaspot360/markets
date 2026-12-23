@@ -85,6 +85,13 @@ Evaluating megacap technology equities during an infrastructure CapEx super-cycl
 
 ---
 
+
+## Related Internal Research
+
+- [Free Cash Flow Yield vs. Semiconductor Beta: Why Cash-Flow Quality Compounded Superior Risk-Adjusted Alpha](/equities%20&%20factor%20research/2026/12/22/free-cash-flow-yield-vs-semiconductor-beta-factor-dispersion.html)
+- [Momentum Factor Crowding, Dividend Growth Quality, and Multi-Factor Rebalancing Payoffs](/equities%20&%20factor%20research/2026/12/28/momentum-factor-crowding-dividend-growth-rebalancing.html)
+
+
 <div class="legal-disclaimer post-disclaimer">
   <strong>Legal Notice &amp; Data Disclosures</strong><br>
   <em>Market Context 360 is an independent financial research publication providing impersonal macroeconomic, quantitative, and market microstructure analysis for informational and educational purposes only. Nothing contained herein constitutes individualized investment advice, financial planning, or a recommendation or solicitation to buy, sell, or hold any security, derivative, commodity, or financial instrument. Market Context 360 is not a Registered Investment Adviser (RIA), broker-dealer, or fiduciary under the U.S. Investment Advisers Act of 1940 or FINRA regulations. While market telemetry, distribution metrics, and historical backtest figures are compiled from publicly available sources and official regulatory filings, unexpected discrepancies, reporting lags, or computational variances may occur due to data provider methodologies, dividend/split adjustments, or timing differences. Readers should independently verify all figures against primary exchange records, SEC EDGAR filings, and official fund prospectuses prior to executing any capital allocation decisions. Past performance is not indicative of future results, and all capital allocation decisions carry substantial risk, including the potential loss of principal.</em>

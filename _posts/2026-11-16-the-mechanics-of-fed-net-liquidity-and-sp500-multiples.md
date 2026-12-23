@@ -25,6 +25,7 @@ fact_check_sources:
   - "https://fred.stlouisfed.org/series/DFII10 (Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis, Inflation-Indexed)"
   - "https://www.federalreserve.gov/releases/h41 (Federal Reserve Statistical Release H.4.1: Factors Affecting Reserve Balances)"
 image: "/assets/images/posts/2026-11-16-fed-net-liquidity-framework.png"
+description: "In macroeconomic theory, market narrative frequently tracks asset price, but asset price over medium horizons remains anchored to systemic dollar..."
 ---
 
 In macroeconomic theory, market narrative frequently tracks asset price, but asset price over medium horizons remains anchored to systemic dollar liquidity.
@@ -164,6 +165,13 @@ Third, capital discipline dictates a shift toward organic Free Cash Flow product
 > This publication is strictly for informational, educational, and research purposes and does not constitute financial, investment, legal, or tax advice. No statement herein should be construed as an offer to sell, a solicitation of an offer to buy, or a recommendation for any security, portfolio, or trading strategy. While market telemetry, distribution metrics, and historical backtest figures are compiled from publicly available sources and regulatory filings, reporting lags, data provider methodologies, or adjustment differences may cause minor numerical variances; readers should independently verify all figures against primary filings. Past performance is no guarantee of future results, and all capital allocation decisions carry substantial risk, including the possible loss of principal.
 
 ---
+
+
+## Related Internal Research
+
+- [The 10-Year Treasury Yield and Equity Valuation: The Mechanical Transmission Channels to S&P 500 Multiples](/macro%20intelligence/2026/11/22/10-year-treasury-yield-and-equity-valuation-transmission.html)
+- [Bear-Steepening, Positive ACM Term Premium, and Credit Spread Resilience: Fixed Income vs Equities](/macro%20intelligence/2026/12/05/term-premium-bear-steepening-and-credit-spreads.html)
+
 
 <div class="legal-disclaimer post-disclaimer">
   <strong>Legal Notice &amp; Data Disclosures</strong><br>

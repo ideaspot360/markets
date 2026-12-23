@@ -59,6 +59,13 @@ This structural inversion carries three critical implications for market microst
 
 ---
 
+
+## Related Internal Research
+
+- [Cboe VIX Term Structure, Contango Roll Bleed, and Volatility Risk Premium: SVIX vs VIXY vs SPY](/market%20structure%20&%20technicals/2026/12/06/vix-term-structure-vrp-and-volatility-drag.html)
+- [Implied vs. Realized Volatility, 0DTE Gamma Pinning, and Dealer Hedging Microstructure](/market%20structure%20&%20technicals/2026/12/24/implied-vs-realized-volatility-0dte-dealer-hedging.html)
+
+
 <div class="legal-disclaimer post-disclaimer">
   <strong>Legal Notice &amp; Data Disclosures</strong><br>
   <em>Market Context 360 is an independent financial research publication providing impersonal macroeconomic, quantitative, and market microstructure analysis for informational and educational purposes only. Nothing contained herein constitutes individualized investment advice, financial planning, or a recommendation or solicitation to buy, sell, or hold any security, derivative, commodity, or financial instrument. Market Context 360 is not a Registered Investment Adviser (RIA), broker-dealer, or fiduciary under the U.S. Investment Advisers Act of 1940 or FINRA regulations. While market telemetry, distribution metrics, and historical backtest figures are compiled from publicly available sources and official regulatory filings, unexpected discrepancies, reporting lags, or computational variances may occur due to data provider methodologies, dividend/split adjustments, or timing differences. Readers should independently verify all figures against primary exchange records, SEC EDGAR filings, and official fund prospectuses prior to executing any capital allocation decisions. Past performance is not indicative of future results, and all capital allocation decisions carry substantial risk, including the potential loss of principal.</em>

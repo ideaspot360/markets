@@ -25,6 +25,7 @@ fact_check_sources:
   - "https://www.sec.gov/marketstructure/research.html (SEC Division of Trading and Markets Equity Market Structure Studies)"
   - "https://www.cmegroup.com/trading/equity-index/us-index/e-mini-sandp500.html (CME E-mini S&P 500 ES Contract Specifications)"
 image: "/assets/images/posts/2026-11-22-cvd-order-flow-absorption.png"
+description: "In traditional technical analysis, market participants rely almost exclusively on time-aggregated candlestick charts (OHLCV), treating price action as a..."
 ---
 
 In traditional technical analysis, market participants rely almost exclusively on time-aggregated candlestick charts (OHLCV), treating price action as a continuous series of geometric patterns. However, modern financial electronic markets do not operate on geometry. At the exchange matching engine level—such as CME Globex or Nasdaq TotalView—asset prices move strictly through the dynamic interaction between aggressive market orders and passive limit orders.
@@ -335,6 +336,13 @@ By incorporating **Cumulative Volume Delta (CVD)**, **Limit Order Book depth ana
 > This publication is strictly for informational, educational, and research purposes and does not constitute financial, investment, legal, or tax advice. No statement herein should be construed as an offer to sell, a solicitation of an offer to buy, or a recommendation for any security, portfolio, or trading strategy. While market telemetry, distribution metrics, and historical backtest figures are compiled from publicly available sources and regulatory filings, reporting lags, data provider methodologies, or adjustment differences may cause minor numerical variances; readers should independently verify all figures against primary filings. Past performance is no guarantee of future results, and all capital allocation decisions carry substantial risk, including the possible loss of principal.
 
 ---
+
+
+## Related Internal Research
+
+- [Dealer Gamma Exposure & The Zero-Gamma Flip: How Market Maker Hedging Governs S&P 500 Volatility](/market%20structure%20&%20technicals/2026/11/17/dealer-gamma-exposure-and-zero-gamma-volatility-triggers.html)
+- [Cboe VIX Term Structure, Contango Roll Bleed, and Volatility Risk Premium: SVIX vs VIXY vs SPY](/market%20structure%20&%20technicals/2026/12/06/vix-term-structure-vrp-and-volatility-drag.html)
+
 
 <div class="legal-disclaimer post-disclaimer">
   <strong>Legal Notice &amp; Data Disclosures</strong><br>

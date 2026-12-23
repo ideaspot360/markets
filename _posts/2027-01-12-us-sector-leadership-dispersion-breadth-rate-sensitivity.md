@@ -77,6 +77,13 @@ where $r = r_f + \text{ERP}$ captures the required return on equity (or, at the 
 - **High-Frequency Rate Sensitivity vs. Full-Year Drift:** Daily OLS betas to `^TNX` capture *co-movement at daily horizons* (such as bond-proxy repricing in `XLRE` and `XLP`), not deterministic full-year return paths. Macro shocks that reprice oil, fiscal deficits, or sector-specific earnings revisions can dominate linear rate beta over 12 months.
 - **Regime Dependency:** A single 250-day window featuring `+84.1 bps` higher yields and surging energy returns is not a stationary forecast. In a disinflationary easing cycle where `^TNX` falls sharply and real growth re-accelerates, leadership historically rotates back toward long-duration cyclicals such as `XLY` and `XLC`.
 
+
+## Related Internal Research
+
+- [US Equity Factor Dispersion: Quality, Value, Momentum, and Minimum Volatility Risk-Adjusted Payoffs](/equities%20&%20factor%20research/2027/01/09/us-equity-factor-dispersion-quality-value-momentum-minvol.html)
+- [Equity Size, Weighting Concentration, and Rate Sensitivity: QQQ, SPY, RSP, and IWM Empirical Regimes](/equities%20&%20factor%20research/2027/01/15/equity-size-weighting-concentration-rate-sensitivity.html)
+
+
 ## References
 
 - S&P Dow Jones Indices, *S&P 500 Equal Weight Index Methodology* (`https://www.spglobal.com/spdji/en/indices/equity/sp-500-equal-weight-index/`)

@@ -11,6 +11,7 @@ verification_date: "2026-12-07"
 sources: ["First Trust / Vest Financial — KNG Official Fund Filings (ftportfolios.com)", "BlackRock iShares — BALI Official Fund Disclosures (ishares.com)", "Amplify ETFs / Capital Wealth Planning — DIVO & QDVO Official Filings (amplifyetfs.com)", "Yahoo Finance Daily Close & Distribution Telemetry (2025-12-05 ~ 2026-12-04)"]
 fact_check_sources: ["https://www.sec.gov/edgar (SEC EDGAR Official Fund Prospectuses & N-PORT Filings)", "https://finance.yahoo.com (KNG, BALI, DIVO, QDVO, SPY Daily Telemetry)"]
 image: "/assets/images/posts/global_group03_dividend_growth_comparison_202612.png"
+description: "Unlike 100% at-the-money (ATM) index buy-writes that mechanically cap all equity upside, quality dividend-growth and tactical option-income ETFs seek to..."
 ---
 
 > <strong>[Benchmark Alignment Notice · Multi-Strategy Roundup]</strong> These four funds (<code>DIVO</code>, <code>KNG</code>, <code>BALI</code>, <code>QDVO</code>) employ distinct equity baskets ranging from dividend aristocrats to quant large-caps and tech growth stocks. <strong>SPY and SCHD serve as reference style benchmarks</strong> rather than identical 1:1 underlyings.
@@ -70,6 +71,13 @@ Over the 251 synchronized trading days from December 5, 2025 to December 4, 2026
 3. <strong>Tactical Value (DIVO) vs. Concentrated Growth (QDVO) Dispersion</strong>: `DIVO` matched `SPY` within `-0.09%p` (`+7.24%` vs `+7.33%`) while cutting Hold MDD by `2.84%p` (`-8.51%`). By contrast, `QDVO` paid the highest yield (`+10.71%`), but mega-cap tech pullbacks caused `-7.89%` price erosion and negative reinvestment drag (`-0.13%p`), underscoring that option income cannot insulate concentrated growth beta during sector drawdowns.
 
 ---
+
+
+## Related Internal Research
+
+- [[December 2026] Nasdaq-100 Covered Call Titans Showdown: QYLD vs GPIQ vs QQQI vs JEPQ — 100% ATM vs Dynamic Overwrite vs ELN](/options%20&%20systematic%20income/2026/12/04/us-global_group02-covered-call-options.html)
+- [[December 2026] 0DTE Ultra-Yield Covered Calls Showdown: XDTE vs WDTE vs QDTE vs QQQY — Overnight Beta vs NAV Erosion](/options%20&%20systematic%20income/2026/12/11/us-global_group04-covered-call-options.html)
+
 
 ## References & Primary Sources
 - [SEC EDGAR — Official Fund Prospectuses (`DIVO`, `KNG`, `BALI`, `QDVO`, `SPY`)](https://www.sec.gov/edgar)

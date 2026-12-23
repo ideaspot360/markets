@@ -27,6 +27,7 @@ fact_check_sources:
   - "https://ir.aboutamazon.com/quarterly-results/default.aspx (Amazon.com Inc. Q3 2024 Cash Flow & AWS Capital Investments Disclosures)"
   - "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2210 (FINRA Rule 2210 Communications with the Public: Institutional Equity Research Standards)"
 image: "/assets/images/posts/2026-11-20-hyperscaler-ai-capex-roic-wacc-decompilation.png"
+description: "The secular valuation premium enjoyed by megacap technology over the past decade was underpinned by a distinctive financial model: asset-light software..."
 ---
 
 The secular valuation premium enjoyed by megacap technology over the past decade was underpinned by a distinctive financial model: asset-light software monopolies generating gross margins exceeding 70%, minimal capital intensity, and operating cash flow (CFO) conversion rates into unencumbered free cash flow (FCF) near 80%.
@@ -287,6 +288,13 @@ A sustained reading below 1.2x indicates that capital outlays are outpacing comm
 > This publication is strictly for informational, educational, and research purposes and does not constitute financial, investment, legal, or tax advice. No statement herein should be construed as an offer to sell, a solicitation of an offer to buy, or a recommendation for any security, portfolio, or trading strategy. While market telemetry, distribution metrics, and historical backtest figures are compiled from publicly available sources and regulatory filings, reporting lags, data provider methodologies, or adjustment differences may cause minor numerical variances; readers should independently verify all figures against primary filings. Past performance is no guarantee of future results, and all capital allocation decisions carry substantial risk, including the possible loss of principal.
 
 ---
+
+
+## Related Internal Research
+
+- [Equity Factor Dispersion & Quality-Momentum Rotation: Empirical Performance of VLUE, QUAL, USMV, and MTUM vs SPY (2025–2026)](/equities%20&%20factor%20research/2026/12/02/equity-factor-dispersion-quality-momentum-rotation.html)
+- [De-Concentration Payoff: Equal-Weight (RSP, QQQE) & Small-Cap (IWM) vs Cap-Weighted Concentration (2025–2026)](/equities%20&%20factor%20research/2026/12/07/equal-weight-vs-cap-weight-breadth-rotation.html)
+
 
 <div class="legal-disclaimer post-disclaimer">
   <strong>Legal Notice &amp; Data Disclosures</strong><br>

@@ -11,6 +11,7 @@ verification_date: "2026-12-03"
 sources: ["Board of Governors of the Federal Reserve System (federalreserve.gov)", "Federal Reserve Bank of New York — ACM Term Premium Model (newyorkfed.org)", "ICE BofA US High Yield Index Option-Adjusted Spread (BAMLH0A0HYM2)", "Yahoo Finance Daily Close & Adjusted Total Return Telemetry (2025-12-01 ~ 2026-12-02)"]
 fact_check_sources: ["https://www.federalreserve.gov (Federal Funds Target Range & FOMC Policy)", "https://www.newyorkfed.org (ACM 10-Year Treasury Term Premium Data)", "https://finance.yahoo.com (^TNX, ^IRX, TLT, IEF, SHY, HYG, LQD, SPY Telemetry)"]
 image: "/assets/images/posts/macro_term_premium_yield_curve_202612.png"
+description: "As of early December 2026, U.S. fixed-income markets are operating in a structurally distinct regime from the post-GFC era: bear-steepening combined with..."
 ---
 
 As of early December 2026, U.S. fixed-income markets are operating in a structurally distinct regime from the post-GFC era: **bear-steepening combined with a persistently positive term premium**. Heading into the December 9, 2026 FOMC meeting—where market pricing anticipates a 25 bps hike from the `3.75%–4.00%` target range to `4.00%–4.25%`—the benchmark 10-year U.S. Treasury yield (`^TNX`) has climbed back above the `5.00%` psychological threshold to `5.08%` (after peaking at `5.31%` on October 5, 2026). Yet despite a `+98 bps` surge in 10-year yields over the past 253 trading days, corporate high-yield credit spreads (`ICE BofA HY OAS`) remain compressed near `3.68%–3.77%` (`368–377 bps`), and the S&P 500 (`SPY`) delivered a `+9.78%` total return.
@@ -63,6 +64,13 @@ Notice a counterintuitive empirical result: **long-duration sovereign bonds (`TL
 3. **Asymmetry Monitoring Ahead of December 9 FOMC**: If policy tightening or growth deceleration begins pushing `HY OAS` materially above `450–500 bps`, corporate refinancing costs at `5%+` base Treasury yields would tighten financial conditions rapidly, shifting the regime from benign bear-steepening to credit-driven equity multiple compression.
 
 ---
+
+
+## Related Internal Research
+
+- [The 10-Year Treasury Yield and Equity Valuation: The Mechanical Transmission Channels to S&P 500 Multiples](/macro%20intelligence/2026/11/22/10-year-treasury-yield-and-equity-valuation-transmission.html)
+- [Dollar Surge (DXY 104.84), Anchored Breakevens, and Real-Asset Compression: UUP vs GLD vs TIP vs EEM](/macro%20intelligence/2026/12/08/dollar-strength-gold-and-breakeven-inflation.html)
+
 
 ## References & Primary Sources
 - [Board of Governors of the Federal Reserve System — Monetary Policy & Target Range](https://www.federalreserve.gov)

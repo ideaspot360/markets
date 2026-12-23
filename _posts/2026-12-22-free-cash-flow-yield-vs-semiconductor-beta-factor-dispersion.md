@@ -70,6 +70,13 @@ Three structural findings stand out from the 251-day risk-return distribution:
 
 ---
 
+
+## Related Internal Research
+
+- [De-Concentration Payoff: Equal-Weight (RSP, QQQE) & Small-Cap (IWM) vs Cap-Weighted Concentration (2025–2026)](/equities%20&%20factor%20research/2026/12/07/equal-weight-vs-cap-weight-breadth-rotation.html)
+- [AI Hyperscaler CapEx Intensity, ROIC vs. WACC Spreads, and Balance-Sheet Factor Rotation](/equities%20&%20factor%20research/2026/12/25/ai-hyperscaler-capex-roic-wacc-factor-rotation.html)
+
+
 <div class="legal-disclaimer post-disclaimer">
   <strong>Legal Notice &amp; Data Disclosures</strong><br>
   <em>Market Context 360 is an independent financial research publication providing impersonal macroeconomic, quantitative, and market microstructure analysis for informational and educational purposes only. Nothing contained herein constitutes individualized investment advice, financial planning, or a recommendation or solicitation to buy, sell, or hold any security, derivative, commodity, or financial instrument. Market Context 360 is not a Registered Investment Adviser (RIA), broker-dealer, or fiduciary under the U.S. Investment Advisers Act of 1940 or FINRA regulations. While market telemetry, distribution metrics, and historical backtest figures are compiled from publicly available sources and official regulatory filings, unexpected discrepancies, reporting lags, or computational variances may occur due to data provider methodologies, dividend/split adjustments, or timing differences. Readers should independently verify all figures against primary exchange records, SEC EDGAR filings, and official fund prospectuses prior to executing any capital allocation decisions. Past performance is not indicative of future results, and all capital allocation decisions carry substantial risk, including the potential loss of principal.</em>

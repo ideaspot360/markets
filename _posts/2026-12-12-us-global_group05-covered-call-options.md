@@ -11,6 +11,7 @@ verification_date: "2026-12-07"
 sources: ["REX Shares — FEPI & AIPI Official Prospectuses (rexshares.com)", "YieldMax ETFs — YMAG & YMAX Official Prospectuses (yieldmaxetfs.com)", "Yahoo Finance Daily Close & Distribution Telemetry (2025-12-05 ~ 2026-12-04)"]
 fact_check_sources: ["https://www.sec.gov/edgar (SEC EDGAR Official Fund Prospectuses & N-PORT Filings)", "https://finance.yahoo.com (AIPI, YMAG, YMAX, FEPI, QQQ Daily Telemetry)"]
 image: "/assets/images/posts/global_group05_ai_m7_covered_call_comparison_202612.png"
+description: "Single-stock option-income strategies targeting Artificial Intelligence (AI) and Magnificent 7 equities sit at the aggressive edge of the covered-call..."
 ---
 
 > <strong>[Benchmark Alignment Notice · Heterogeneous Thematic &amp; FoF Baskets]</strong> <code>FEPI</code> (equal-weight FANG+), <code>AIPI</code> (AI infrastructure), <code>YMAG</code> (M7 fund-of-funds), and <code>YMAX</code> (60+ single-stock ETF FoF) hold <strong>fundamentally different portfolios</strong>. <strong>QQQ is included solely as a broad tech reference index</strong> to contextualize risk-adjusted income across these distinct structures.
@@ -70,6 +71,13 @@ Over the 251 synchronized trading days from December 5, 2025 to December 4, 2026
 3. <strong>Fee & Portfolio Concentration Trade-Offs</strong>: `YMAG` achieved the lowest drawdown (`-12.61%` Hold MDD) by diversifying strictly across the seven largest mega-caps, while `YMAX` (`-39.81%` price drop) suffered deepest principal erosion from lower-tier high-volatility YieldMax holdings and `~1.33%` layered fees.
 
 ---
+
+
+## Related Internal Research
+
+- [[December 2026] 0DTE Ultra-Yield Covered Calls Showdown: XDTE vs WDTE vs QDTE vs QQQY — Overnight Beta vs NAV Erosion](/options%20&%20systematic%20income/2026/12/11/us-global_group04-covered-call-options.html)
+- [[December 2026] US Bond BuyWrite Face-Off: TLTW vs LQDW vs BNDI vs HYGW — Separating Duration & Credit Effects from Pure Option Alpha](/options%20&%20systematic%20income/2026/12/13/us-global_group06-covered-call-options.html)
+
 
 ## References & Primary Sources
 - [SEC EDGAR — Official Fund Prospectuses (`AIPI`, `FEPI`, `YMAG`, `YMAX`, `QQQ`)](https://www.sec.gov/edgar)

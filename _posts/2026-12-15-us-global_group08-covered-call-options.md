@@ -10,6 +10,7 @@ slug: us-global_group08-covered-call-options
 fact_check_sources: ["https://finance.yahoo.com (Yahoo Finance — BTCI, MSTY, CONY, YBIT, IBIT, MSTR, COIN 1Y daily close and distribution history)", "https://www.sec.gov/edgar (SEC EDGAR — NEOS and Tidal Trust II / YieldMax official prospectuses)"]
 verification_date: "2026-12-11"
 image: "/assets/images/posts/global_group08_crypto_income_hold_202612.png"
+description: "Crypto-linked option-income ETFs convert extreme digital-asset implied volatility (40% to 85%+ annualized) into massive monthly or weekly cash yields (19%..."
 ---
 
 > <strong>[Benchmark Alignment Notice · Heterogeneous Crypto Underlyings]</strong> This crypto-income roundup spans different underlying exposures: <strong>BTCI and YBIT reference spot Bitcoin (IBIT), MSTY tracks MSTR, and CONY tracks COIN</strong>. Reference curves (<code>IBIT</code>/<code>MSTR</code>) are provided as gauges for crypto beta rather than a uniform 1:1 underlying.
@@ -78,6 +79,13 @@ Over the 251-trading-day crypto drawdown window from **December 11, 2025 to Dece
    Because share prices fell `-60.03% to -82.23%` while upside remains capped by short calls, a sharp Bitcoin rebound will leave all four option ETFs trailing spot `IBIT` or `MSTR` unless investors actively manage cash distributions outside the underlying ticker.
 
 ---
+
+
+## Related Internal Research
+
+- [[December 2026] Mega-Cap Single-Stock Derivatives: NVDY vs TSLY vs AMZY vs FBY — NAV Decay and Reverse Compounding Math](/options%20&%20systematic%20income/2026/12/14/us-global_group07-covered-call-options.html)
+- [[December 2026] Small-Cap High-Income Duel: RYLD vs IWMI vs RDTE vs IWMY — Russell 2000 Volatility Harvest](/options%20&%20systematic%20income/2026/12/16/us-global_group09-covered-call-options.html)
+
 
 ## References & Primary Sources
 - [SEC EDGAR Database](https://www.sec.gov/edgar): Official NEOS and YieldMax ETF prospectuses and filings.

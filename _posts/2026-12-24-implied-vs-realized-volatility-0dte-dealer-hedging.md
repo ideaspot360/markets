@@ -97,6 +97,13 @@ Observing the interplay among 0DTE gamma mechanics, `VRP`, `VIX3M - VIX`, and `^
 
 ---
 
+
+## Related Internal Research
+
+- [Stock-Bond Correlation Breakdown, Equity Dispersion & VIX Regimes: Why Duration Failed While Market Breadth Outperformed](/market%20structure%20&%20technicals/2026/12/21/stock-bond-correlation-breakdown-dispersion-vix-regimes.html)
+- [Cross-Sectional Market Breadth, Equal-Weight Spreads, and Sector Leadership Rotation](/market%20structure%20&%20technicals/2026/12/27/cross-sectional-market-breadth-equal-weight-sector-rotation.html)
+
+
 <div class="legal-disclaimer post-disclaimer">
   <strong>Legal Notice &amp; Data Disclosures</strong><br>
   <em>Market Context 360 is an independent financial research publication providing impersonal macroeconomic, quantitative, and market microstructure analysis for informational and educational purposes only. Nothing contained herein constitutes individualized investment advice, financial planning, or a recommendation or solicitation to buy, sell, or hold any security, derivative, commodity, or financial instrument. Market Context 360 is not a Registered Investment Adviser (RIA), broker-dealer, or fiduciary under the U.S. Investment Advisers Act of 1940 or FINRA regulations. While market telemetry, distribution metrics, and historical backtest figures are compiled from publicly available sources and official regulatory filings, unexpected discrepancies, reporting lags, or computational variances may occur due to data provider methodologies, dividend/split adjustments, or timing differences. Readers should independently verify all figures against primary exchange records, SEC EDGAR filings, and official fund prospectuses prior to executing any capital allocation decisions. Past performance is not indicative of future results, and all capital allocation decisions carry substantial risk, including the potential loss of principal.</em>

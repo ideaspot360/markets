@@ -10,6 +10,7 @@ slug: us-global_group07-covered-call-options
 fact_check_sources: ["https://finance.yahoo.com (Yahoo Finance — NVDY, TSLY, AMZY, FBY, NVDA, TSLA, AMZN, META 1Y daily close and distribution history)", "https://www.sec.gov/edgar (SEC EDGAR — Tidal Trust II / YieldMax official prospectuses)"]
 verification_date: "2026-12-11"
 image: "/assets/images/posts/global_group07_single_stock_hold_202612.png"
+description: "Single-stock synthetic covered call ETFs—popularized by YieldMax—have attracted billions in retail capital with headline distribution yields exceeding 30%..."
 ---
 
 > <strong>[Benchmark Alignment Notice · Distinct Single-Stock Underlyings]</strong> Each ETF in this group writes synthetic covered calls on a <strong>different single stock</strong> (<code>NVDY</code> on NVDA, <code>TSLY</code> on TSLA, <code>AMZY</code> on AMZN, <code>FBY</code> on META). Any benchmark curves shown serve solely as reference points to illustrate how single-stock volatility drives option income and NAV behavior across different mega-cap names.
@@ -78,6 +79,13 @@ Over the 250-trading-day window from **December 11, 2025 to December 9, 2026**, 
    In up-trending or flat regimes (`AMZN +11.84%`, `META +0.09%`), `AMZY` (`-1.72%p` Reinvest) and `FBY` (`-4.61%p` Reinvest) trailed their underlyings due to call capping. Conversely, in steep selloffs (`NVDA -26.17%` Hold, `TSLA -21.90%` Hold), holding cash distributions in **Simple Hold** delivered meaningful downside cushioning (`NVDY +13.43%p` vs `NVDA`, `TSLY +6.12%p` vs `TSLA`). However, mechanically reinvesting those weekly payouts back into the falling shares triggered severe reverse compounding (`-11.01%p` for `NVDY`, `-5.64%p` for `TSLY`), erasing most of that buffer (`+2.55%p` and `+0.48%p` Reinvest spread).
 
 ---
+
+
+## Related Internal Research
+
+- [[December 2026] US Bond BuyWrite Face-Off: TLTW vs LQDW vs BNDI vs HYGW — Separating Duration & Credit Effects from Pure Option Alpha](/options%20&%20systematic%20income/2026/12/13/us-global_group06-covered-call-options.html)
+- [[December 2026] Crypto-Equity & Bitcoin Hyper-Income: BTCI vs MSTY vs CONY vs YBIT — Bear-Market Reverse Compounding Stress Test](/options%20&%20systematic%20income/2026/12/15/us-global_group08-covered-call-options.html)
+
 
 ## References & Primary Sources
 - [SEC EDGAR Database](https://www.sec.gov/edgar): Official YieldMax ETF prospectuses and filings.

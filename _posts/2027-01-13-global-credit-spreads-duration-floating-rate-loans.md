@@ -85,6 +85,13 @@ Because public ETF prices embed both Treasury rates and credit spreads, institut
 - **Floating-Rate Credit Still Carries Default Risk:** Although `BKLN` exhibits near-zero Treasury duration, it retains a `+0.12` equity beta (`0.59` daily correlation to `SPY`). In a sharp recessionary credit crunch—where defaults surge while the **Fed** cuts rates—floating-rate coupons reset *lower* while loan prices gap down, flipping leadership sharply back toward `IEF` and `LQD`.
 - **Sample Window Note:** A single 250-day rising-rate window (`+84.1 bps` Δ10Y) emphasizes duration drag over default-cycle losses; empirical OLS betas to `^TNX` measure daily co-movement with the 10-year benchmark rather than each fund's pure portfolio modified duration.
 
+
+## Related Internal Research
+
+- [US Treasury Yield Curve Slope, Term Premia, and Cross-Asset Duration Sensitivity: SHY, IEF, TLT, TIP, Gold, and the Dollar](/macro%20intelligence/2027/01/10/us-treasury-yield-curve-slope-duration-gold-dollar.html)
+- [Sovereign Debt Divergence: Hard-Currency Duration, Local-Currency FX Risk, and US Fiscal Term Premia](/macro%20intelligence/2027/01/07/em-sovereign-debt-hard-vs-local-currency-duration-dollar.html)
+
+
 ## References
 
 - Federal Reserve Bank of St. Louis (FRED), *ICE BofA US High Yield Index Option-Adjusted Spread (`BAMLH0A0HYM2`)* (`https://fred.stlouisfed.org/series/BAMLH0A0HYM2`)

@@ -11,6 +11,7 @@ verification_date: "2026-12-03"
 sources: ["Cboe Global Markets — VIX & VIX3M Index Specifications (cboe.com)", "Volatility Shares — SVIX Prospectus & Net Expense Ratio Disclosures (volatilityshares.com)", "ProShares — VIXY Prospectus & S&P 500 VIX Short-Term Futures Index (proshares.com)", "Yahoo Finance Daily Close & Adjusted Return Telemetry (2025-12-01 ~ 2026-12-02)"]
 fact_check_sources: ["https://www.cboe.com (Cboe VIX, VIX3M, and VVIX Volatility Index Specifications)", "https://www.sec.gov/edgar (SEC EDGAR S-1 / Prospectus Filings for SVIX and VIXY)", "https://finance.yahoo.com (^VIX, ^VIX3M, ^VVIX, SPY, SVIX, VIXY Telemetry)"]
 image: "/assets/images/posts/tech_vix_term_structure_ratio_202612.png"
+description: "While equity-index charts measure price direction, the Cboe VIX futures complex measures the market's real-time pricing of variance across time horizons."
 ---
 
 While equity-index charts measure price direction, the **Cboe VIX futures complex** measures the market's real-time pricing of variance across time horizons. Comparing the 30-day **Cboe Volatility Index (`^VIX`)** against the 93-day **Cboe 3-Month Volatility Index (`^VIX3M`)** exposes whether institutional hedgers are paying a normal term premium for future uncertainty (**contango**) or scrambling for immediate crash protection (**backwardation**). Over the 253 common trading days from December 1, 2025 to December 2, 2026, this structural distinction governed both the **Volatility Risk Premium (VRP)** and the stark divergence between `SPY` (`+9.78%`), `SVIX` (`+2.62%`), and `VIXY` (`-41.44%`).
@@ -57,6 +58,13 @@ The 1-year paths illustrate why volatility ETPs behave asymmetrically relative t
 3. **Why Neither `SVIX` Nor `VIXY` Is a Buy-and-Hold Asset**: Both `SVIX` (`67.32%` vol) and `VIXY` (`68.53%` vol) are daily-resetting futures tools issued as Schedule K-1 partnerships; structural roll bleed and variance drag dominate multi-quarter holding horizons.
 
 ---
+
+
+## Related Internal Research
+
+- [Cumulative Volume Delta (CVD) & Institutional Order Flow: The Mechanics of Limit Order Absorption and Liquidity Sweeps](/market%20structure%20&%20technicals/2026/11/24/cumulative-volume-delta-and-institutional-order-flow.html)
+- [Stock-Bond Correlation Breakdown, Equity Dispersion & VIX Regimes: Why Duration Failed While Market Breadth Outperformed](/market%20structure%20&%20technicals/2026/12/21/stock-bond-correlation-breakdown-dispersion-vix-regimes.html)
+
 
 ## References & Primary Sources
 - [Cboe Global Markets — VIX, VIX3M, and VVIX Methodologies](https://www.cboe.com)

@@ -11,6 +11,7 @@ verification_date: "2026-12-07"
 sources: ["Roundhill Investments — QDTE & XDTE Official Prospectuses (roundhillinvestments.com)", "Defiance ETFs — QQQY & WDTE Official Prospectuses (defianceetfs.com)", "Yahoo Finance Daily Close & Weekly Distribution Telemetry (2025-12-05 ~ 2026-12-04)"]
 fact_check_sources: ["https://www.sec.gov/edgar (SEC EDGAR Official Fund Prospectuses & N-PORT Filings)", "https://finance.yahoo.com (XDTE, WDTE, QDTE, QQQY, SPY, QQQ Daily Telemetry)"]
 image: "/assets/images/posts/global_group04_0dte_covered_call_comparison_202612.png"
+description: "Zero Days to Expiration (0DTE) option-income ETFs represent one of the highest-frequency income structures in U.S. equity markets. Rather than writing..."
 ---
 
 > <strong>[Benchmark Alignment Notice · Dual Benchmark Pairing (2:2)]</strong> This 0DTE income comparison spans two distinct underlying indices: <strong>QDTE and QQQY track the Nasdaq-100 (QQQ)</strong>, while <strong>XDTE and WDTE track the S&amp;P 500 (SPY)</strong>. Evaluate each pair against its corresponding benchmark rather than treating all four as holding identical equities.
@@ -72,6 +73,13 @@ Over the 251 synchronized trading days from December 5, 2025 to December 4, 2026
 3. <strong>Nasdaq-100 0DTE Path Dependency (QDTE vs QQQY)</strong>: `QDTE` (`+6.15%` Reinvest TR) beat `QQQ` (`+5.11%`) by `+1.04%p` thanks to overnight Nasdaq exposure, whereas `QQQY` (`+4.68%`) suffered `-0.70%p` negative reinvestment drag and lagged `QQQ` by `-0.43%p`. Investors must also weigh `0.96%–1.03%` expense ratios against unhedged index exposure.
 
 ---
+
+
+## Related Internal Research
+
+- [[December 2026] Dividend Growth Covered Calls Showdown: KNG vs BALI vs DIVO vs QDVO — Aristocrats vs Tactical Single-Stock Overwrite](/options%20&%20systematic%20income/2026/12/10/us-global_group03-covered-call-options.html)
+- [[December 2026] Big Tech M7 & AI Income ETFs Showdown: AIPI vs YMAG vs YMAX vs FEPI — Direct Holdings vs Synthetic Fund-of-Funds](/options%20&%20systematic%20income/2026/12/12/us-global_group05-covered-call-options.html)
+
 
 ## References & Primary Sources
 - [SEC EDGAR — Official Fund Prospectuses (`QDTE`, `XDTE`, `QQQY`, `WDTE`, `SPY`, `QQQ`)](https://www.sec.gov/edgar)

@@ -11,6 +11,7 @@ verification_date: "2026-12-03"
 sources: ["Invesco ETFs — RSP Official Fund Disclosures & Equal-Weight Methodology (invesco.com)", "State Street SPDR — SPY Official Fund Disclosures (ssga.com)", "iShares by BlackRock & Direxion — IWM and QQQE Official Fund Disclosures", "Yahoo Finance Adjusted Total Return Telemetry (2025-12-01 ~ 2026-12-02)"]
 fact_check_sources: ["https://www.invesco.com (RSP S&P 500 Equal Weight ETF Prospectus)", "https://www.ssga.com (SPY S&P 500 Cap-Weighted ETF Disclosures)", "https://finance.yahoo.com (SPY, RSP, QQQ, QQQE, IWM Adjusted Close Telemetry)"]
 image: "/assets/images/posts/equities_breadth_total_return_202612.png"
+description: "Entering December 2026, the S&P 500 (SPY) remains historically top-heavy: roughly 37% to 39.8% (~38% average) of its total market capitalization sits in..."
 ---
 
 Entering December 2026, the S&P 500 (`SPY`) remains historically top-heavy: roughly **37% to 39.8%** (`~38%` average) of its total market capitalization sits in just its **top 10 holdings**, with Information Technology and Communication Services driving nearly half of index variance. When index leadership narrows to a handful of mega-caps, cap-weighted benchmarks carry acute idiosyncratic concentration risk. Over the 253 trading days from December 1, 2025 to December 2, 2026, **market breadth rotation** reversed that concentration trade: equal-weight (`RSP`, `QQQE`) and small-cap (`IWM`) indices decisively outperformed both `SPY` and `QQQ` on an absolute and risk-adjusted basis.
@@ -59,6 +60,13 @@ As illustrated in the relative strength panel, the `RSP / SPY` ratio gained **`+
 3. **Turnover & Fee Trade-Offs**: `RSP` (`0.20%` ER) and `QQQE` (`0.35%` ER) charge higher fees and incur higher quarterly turnover than `SPY` (`0.09%`), meaning their net edge depends on continued dispersion away from top-10 concentration.
 
 ---
+
+
+## Related Internal Research
+
+- [Equity Factor Dispersion & Quality-Momentum Rotation: Empirical Performance of VLUE, QUAL, USMV, and MTUM vs SPY (2025–2026)](/equities%20&%20factor%20research/2026/12/02/equity-factor-dispersion-quality-momentum-rotation.html)
+- [Free Cash Flow Yield vs. Semiconductor Beta: Why Cash-Flow Quality Compounded Superior Risk-Adjusted Alpha](/equities%20&%20factor%20research/2026/12/22/free-cash-flow-yield-vs-semiconductor-beta-factor-dispersion.html)
+
 
 ## References & Primary Sources
 - [Invesco — `RSP` S&P 500 Equal Weight ETF Prospectus & Methodology](https://www.invesco.com)

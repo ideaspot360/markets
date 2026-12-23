@@ -11,6 +11,7 @@ verification_date: "2026-12-02"
 sources: ["J.P. Morgan Asset Management Official Disclosures (jpmorgan.com)", "NEOS Investments Official Fund Filings (neosfunds.com)", "Goldman Sachs Asset Management Official Disclosures (gs.com)", "Global X ETFs Official Fund Filings (globalxetfs.com)", "Yahoo Finance Daily Close & Distribution Telemetry (2025-12-01 ~ 2026-12-01)"]
 fact_check_sources: ["https://www.sec.gov/edgar (U.S. SEC EDGAR Official Fund Prospectuses & N-PORT Filings)", "https://www.cboe.com (Cboe Global Markets S&P 500 Option Specifications)", "https://finance.yahoo.com (Market Telemetry & Distribution History)"]
 image: "/assets/images/posts/global_group01_sp500_covered_call_comparison_v2.png"
+description: "As of December 2026, the U.S.-listed S&P 500 option-income ETF landscape exceeds 68 billion in combined assets under management across its four flagship..."
 ---
 
 > <strong>[Benchmark Alignment Notice · Conditional Match]</strong> While <code>SPYI</code>, <code>GPIX</code>, and <code>XYLD</code> track the S&amp;P 500 equity basket directly, <strong>JEPI holds an actively managed, low-volatility equity portfolio paired with ELNs</strong>. When comparing against <code>SPY</code>, note that <code>JEPI</code>'s divergence stems from both its active stock selection and its option overlay.
@@ -84,6 +85,13 @@ Because the S&P 500 experienced a positive net upward trend over the 252-day win
 4. **Inherent Option Overlay Risks**: Covered call ETFs remain exposed to equity downside—option premiums only partially buffer losses—and sacrifice extreme right-tail upside (`Capped Upside`) above written call strikes.
 
 ---
+
+
+## Related Internal Research
+
+- [[November 2026] Dividend Growth Meets Covered Calls: DIVO vs KNG vs BALI vs QDVO — Capital Preservation vs Maximum Yield](/options%20&%20systematic%20income/2026/11/23/us-global_group03-covered-call-options.html)
+- [[December 2026] Nasdaq-100 Covered Call Titans Showdown: QYLD vs GPIQ vs QQQI vs JEPQ — 100% ATM vs Dynamic Overwrite vs ELN](/options%20&%20systematic%20income/2026/12/04/us-global_group02-covered-call-options.html)
+
 
 ## References & Official Data Sources
 

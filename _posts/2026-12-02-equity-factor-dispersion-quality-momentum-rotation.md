@@ -11,6 +11,7 @@ verification_date: "2026-12-02"
 sources: ["BlackRock iShares Official Fund Disclosures (ishares.com)", "MSCI USA Factor Index Methodology Specifications", "Yahoo Finance Adjusted Total Return & Volatility Telemetry (2025-12-01 ~ 2026-12-01)"]
 fact_check_sources: ["https://www.sec.gov/edgar (U.S. SEC EDGAR Official Fund Prospectuses & Holdings)", "https://finance.yahoo.com (Adjusted Total Return & Daily Market Telemetry)"]
 image: "/assets/images/posts/2026-12-02-us-equity-factor-dispersion-vlue-qual-mtum-usmv.png"
+description: "Institutional equity factor allocation relies on the premise that systematic risk premia—Value, Quality, Momentum, and Minimum Volatility—exhibit low..."
 ---
 
 Institutional equity factor allocation relies on the premise that systematic risk premia—**Value**, **Quality**, **Momentum**, and **Minimum Volatility**—exhibit low cross-correlation across macroeconomic regimes. While broad capitalization-weighted benchmarks such as the S&P 500 (**SPY**) concentrate exposure in mega-cap growth leaders, single-factor vehicles isolate distinct balance-sheet, valuation, and price-trend characteristics.
@@ -63,6 +64,13 @@ All figures below are computed across 252 synchronized trading days (`2025-12-01
 Combining uncorrelated factors (such as pairing **VLUE** or **QUAL** with **USMV**) historically dampens single-factor cyclicality compared with concentrated momentum chasing. However, factor premia can experience multi-year underperformance regimes, and backward-looking 252-day dispersion does not guarantee persistence across shifting interest-rate or credit-spread cycles.
 
 ---
+
+
+## Related Internal Research
+
+- [Hyperscaler AI CapEx & The ROIC-WACC Compression: Empirical Decompilation of Megacap FCF Productivity](/equities%20&%20factor%20research/2026/11/20/hyperscaler-ai-capex-fcf-productivity-and-roic-wacc-decompilation.html)
+- [De-Concentration Payoff: Equal-Weight (RSP, QQQE) & Small-Cap (IWM) vs Cap-Weighted Concentration (2025–2026)](/equities%20&%20factor%20research/2026/12/07/equal-weight-vs-cap-weight-breadth-rotation.html)
+
 
 ## References & Official Data Sources
 

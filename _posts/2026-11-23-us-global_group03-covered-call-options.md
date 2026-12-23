@@ -25,6 +25,7 @@ fact_check_sources:
   - "https://www.ishares.com (BlackRock iShares - BALI Active Premium Income Structure & Cboe Index Overwrite)"
   - "https://www.cboe.com (Chicago Board Options Exchange - Cboe BuyWrite & Target Income Index Methodologies)"
 image: "/assets/images/posts/us_group03_dividend_growth_covered_call_comparison.png"
+description: "The search for durable cash flow in equity markets often creates a direct conflict between capital growth and immediate distribution yield. Traditional..."
 ---
 
 > <strong>[Benchmark Alignment Notice · Multi-Strategy Roundup]</strong> These four funds (<code>DIVO</code>, <code>KNG</code>, <code>BALI</code>, <code>QDVO</code>) employ distinct equity baskets ranging from dividend aristocrats to quant large-caps and tech growth stocks. <strong>SPY and SCHD serve as reference style benchmarks</strong> rather than identical 1:1 underlyings.
@@ -178,6 +179,13 @@ Based on empirical evidence across the 2025–2026 cycle:
 > This publication is strictly for informational, educational, and research purposes and does not constitute financial, investment, legal, or tax advice. No statement herein should be construed as an offer to sell, a solicitation of an offer to buy, or a recommendation for any security, portfolio, or trading strategy. While market telemetry, distribution metrics, and historical backtest figures are compiled from publicly available sources and regulatory filings, reporting lags, data provider methodologies, or adjustment differences may cause minor numerical variances; readers should independently verify all figures against primary filings. Past performance is no guarantee of future results, and all capital allocation decisions carry substantial risk, including the possible loss of principal.
 
 ---
+
+
+## Related Internal Research
+
+- [[November 2026] Nasdaq-100 Tech Titans Showdown: JEPQ vs QQQI vs GPIQ vs QYLD](/options%20&%20systematic%20income/2026/11/21/us-global_group02-covered-call-options.html)
+- [[December 2026] S&P 500 Covered Call Flagships Showdown: GPIX vs SPYI vs XYLD vs JEPI — Dynamic Overwrite vs ELN](/options%20&%20systematic%20income/2026/12/03/us-global_group01-covered-call-options.html)
+
 
 <div class="legal-disclaimer post-disclaimer">
   <strong>Legal Notice &amp; Data Disclosures</strong><br>

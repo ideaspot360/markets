@@ -75,6 +75,13 @@ The table below compiles 252-trading-day Total Return (`TR`), price-only return,
 
 ---
 
+
+## Related Internal Research
+
+- [Global Monetary Divergence, Yen Carry Dynamics, and Cross-Border Dollar Funding Liquidity](/macro%20intelligence/2027/01/01/global-monetary-divergence-yen-carry-dollar-liquidity.html)
+- [Sovereign Debt Divergence: Hard-Currency Duration, Local-Currency FX Risk, and US Fiscal Term Premia](/macro%20intelligence/2027/01/07/em-sovereign-debt-hard-vs-local-currency-duration-dollar.html)
+
+
 <div class="legal-disclaimer post-disclaimer">
   <strong>Legal Notice &amp; Data Disclosures</strong><br>
   <em>Market Context 360 is an independent financial research publication providing impersonal macroeconomic, quantitative, and market microstructure analysis for informational and educational purposes only. Nothing contained herein constitutes individualized investment advice, financial planning, or a recommendation or solicitation to buy, sell, or hold any security, derivative, commodity, or financial instrument. Market Context 360 is not a Registered Investment Adviser (RIA), broker-dealer, or fiduciary under the U.S. Investment Advisers Act of 1940 or FINRA regulations. While market telemetry, distribution metrics, and historical backtest figures are compiled from publicly available sources and official regulatory filings, unexpected discrepancies, reporting lags, or computational variances may occur due to data provider methodologies, dividend/split adjustments, or timing differences. Readers should independently verify all figures against primary exchange records, SEC EDGAR filings, and official fund prospectuses prior to executing any capital allocation decisions. Past performance is not indicative of future results, and all capital allocation decisions carry substantial risk, including the potential loss of principal.</em>

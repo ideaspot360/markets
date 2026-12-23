@@ -83,6 +83,13 @@ where $r = r_f + \text{ERP}$ is the required return on equity (risk-free Treasur
 
 - **Single-Year Macro Regime Context:** A 250-day rising-rate, strong-dollar regime penalizes long duration and gold; conversely, in a recessionary easing cycle featuring falling real yields and a weakening dollar, the exact same duration hierarchy reverses sharply.
 
+
+## Related Internal Research
+
+- [Sovereign Debt Divergence: Hard-Currency Duration, Local-Currency FX Risk, and US Fiscal Term Premia](/macro%20intelligence/2027/01/07/em-sovereign-debt-hard-vs-local-currency-duration-dollar.html)
+- [Global Credit Spreads, Floating-Rate Carry, and Duration Risk: BKLN, HYG, JNK, LQD, and EMB Across Rising Rates](/macro%20intelligence/2027/01/13/global-credit-spreads-duration-floating-rate-loans.html)
+
+
 ## References
 
 - Federal Reserve Bank of New York, *Yield Curve as a Leading Indicator FAQ* (`https://www.newyorkfed.org/research/capital_markets/ycfaq`)

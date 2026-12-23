@@ -92,6 +92,13 @@ When `^VVIX` pushed above `110` (`40` sessions, `17.4%`), mean forward S&P 500 V
 - **Overlapping Windows Caution:** Forward 21-trading-day evaluation windows overlap day-to-day, creating serial correlation in daily VRP readings. Effective independent sample size is closer to `~11` non-overlapping monthly cycles across the year rather than `230` independent draws.
 - **Index Choice Matters for Volatility Allocation:** Comparing `^VIX`, `^VXN`, and `^VXD` highlights that *benchmark liquidity and macro hedging demand*—not raw volatility height—drive the structural variance risk premium.
 
+
+## Related Internal Research
+
+- [Equity Market Structure, Order Flow Proxies, and Liquidity Concentration Across Volatility Regimes](/market%20structure%20&%20technicals/2027/01/08/order-flow-liquidity-concentration-volatility-regimes.html)
+- [Cboe Volatility Term Structure Mechanics: VIX9D, VIX, VIX3M, and VIX6M Slope Regimes and Mean-Reversion Payoffs](/market%20structure%20&%20technicals/2027/01/14/vix-term-structure-vix9d-vix3m-vix6m-mean-reversion.html)
+
+
 ## References
 
 - Cboe Global Markets, *Cboe Volatility Index (VIX) White Paper & Methodology* (`https://www.cboe.com/tradable_products/vix/`)

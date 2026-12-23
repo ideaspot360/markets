@@ -10,6 +10,7 @@ slug: us-global_group06-covered-call-options
 fact_check_sources: ["https://finance.yahoo.com (Yahoo Finance — TLTW, LQDW, BNDI, HYGW, TLT, HYG, LQD, AGG 1Y daily close and distribution history)", "https://www.sec.gov/edgar (SEC EDGAR — BlackRock iShares and NEOS official prospectuses)"]
 verification_date: "2026-12-10"
 image: "/assets/images/posts/global_group06_bond_buywrite_hold_202612.png"
+description: "Fixed-income investors navigating sticky long-end Treasury yields face a persistent dilemma: long-duration bonds offer asymmetric upside during..."
 ---
 
 > <strong>[Benchmark Alignment Notice · Cross-Credit Fixed Income Roundup]</strong> These four bond-income ETFs span distinct fixed-income segments: <strong>20+ Year Treasuries (TLTW), Investment-Grade Corporates (LQDW), Core Aggregate + SPX Put Spread (BNDI), and High-Yield Corporates (HYGW)</strong>. <strong>TLT is shown strictly as a long-duration Treasury reference</strong>—not a 1:1 underlying for credit or aggregate bond funds.
@@ -85,6 +86,13 @@ To isolate true option-overlay alpha from duration and credit differences, the t
    If Treasury yields plunge abruptly, 1-month OTM call caps on `TLTW`, `LQDW`, and `HYGW` will restrict upside participation relative to unhedged `TLT`, `LQD`, and `HYG`. Furthermore, given short-term US Treasury yields around `3.5%+` during this window, single-digit total returns (`+0.61% ~ +3.04%`) still trailed risk-free T-bills on a cash-equivalent basis. Investors should therefore treat bond BuyWrite ETFs as range-bound income enhancers rather than pure recession-hedge duration bets.
 
 ---
+
+
+## Related Internal Research
+
+- [[December 2026] Big Tech M7 & AI Income ETFs Showdown: AIPI vs YMAG vs YMAX vs FEPI — Direct Holdings vs Synthetic Fund-of-Funds](/options%20&%20systematic%20income/2026/12/12/us-global_group05-covered-call-options.html)
+- [[December 2026] Mega-Cap Single-Stock Derivatives: NVDY vs TSLY vs AMZY vs FBY — NAV Decay and Reverse Compounding Math](/options%20&%20systematic%20income/2026/12/14/us-global_group07-covered-call-options.html)
+
 
 ## References & Primary Sources
 - [SEC EDGAR Database](https://www.sec.gov/edgar): Official iShares and NEOS ETF prospectuses and filings.

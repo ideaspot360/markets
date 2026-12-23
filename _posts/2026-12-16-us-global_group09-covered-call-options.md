@@ -10,6 +10,7 @@ slug: us-global_group09-covered-call-options
 fact_check_sources: ["https://finance.yahoo.com (Yahoo Finance — RYLD, IWMI, RDTE, IWMY, IWM 1Y daily close and distribution history)", "https://www.sec.gov/edgar (SEC EDGAR — Global X, NEOS, Roundhill, and Defiance official prospectuses)"]
 verification_date: "2026-12-11"
 image: "/assets/images/posts/global_group09_russell_income_hold_202612.png"
+description: "Small-cap equities in the Russell 2000 carry structurally higher implied volatility than large-cap S&P 500 names, generating richer option premiums across..."
 ---
 
 > <strong>[Benchmark Alignment Notice · Full Underlying Match]</strong> All four ETFs analyzed here (<code>RYLD</code>, <code>IWMI</code>, <code>RDTE</code>, <code>IWMY</code>) share the exact same underlying exposure: the <strong>Russell 2000 Index</strong>. Performance differences relative to the benchmark (<code>IWM</code>) directly reflect variations in option tenor (monthly vs. 0DTE/weekly) and overwrite structure rather than portfolio composition.
@@ -72,6 +73,13 @@ Over the 251-trading-day window from **December 11, 2025 to December 10, 2026**,
    Despite a `+27.03%` cash yield, **IWMY** suffered a `-27.55%` price decline and `-1.56%p` reverse compounding drag under full reinvestment (`-0.52%` Hold vs `-2.08%` Reinvest), trailing `IWM` by `-5.58%p` as elevated mid-year share counts amplified late-year pullbacks.
 
 ---
+
+
+## Related Internal Research
+
+- [[December 2026] Crypto-Equity & Bitcoin Hyper-Income: BTCI vs MSTY vs CONY vs YBIT — Bear-Market Reverse Compounding Stress Test](/options%20&%20systematic%20income/2026/12/15/us-global_group08-covered-call-options.html)
+- [[December 2026] 50% Growth vs. Daily Overwrite Covered Calls: ISPY vs QYLG vs XYLG vs DJIA — Dec 30 Distribution Distortion & Risk-Adjusted Total Return](/options%20&%20systematic%20income/2026/12/17/global_group10-us-50pct-growth-daily-overwrite-etfs.html)
+
 
 ## References & Primary Sources
 - [SEC EDGAR Database](https://www.sec.gov/edgar): Official Global X, NEOS, Roundhill, and Defiance ETF prospectuses.

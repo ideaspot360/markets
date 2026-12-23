@@ -25,6 +25,7 @@ fact_check_sources:
   - "https://fred.stlouisfed.org/series/WTREGEN (U.S. Treasury General Account - Weekly Level)"
   - "https://fred.stlouisfed.org/series/RRPONTSYD (Overnight Reverse Repurchase Agreements - Total Securities Sold By Fed)"
   - "https://www.cboe.com/tradable_products/vix (Cboe Volatility Index Methodology & Quantitative Mechanics)"
+description: "In modern financial markets, narrative frequently follows price, yet price invariably follows systemic dollar liquidity and structural capital..."
 ---
 
 # Welcome to Market Context 360

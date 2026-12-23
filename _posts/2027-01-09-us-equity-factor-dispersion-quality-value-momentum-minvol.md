@@ -81,6 +81,13 @@ Two structural correlation relationships explain the portfolio-level efficiency 
 - **Rebalancing Assumptions & Friction:** The `4F-EW` benchmark assumes frictionless daily rebalancing back to `25%` weights across four ETFs. In live taxable accounts or institutional mandates, quarterly or threshold-based rebalancing lowers turnover and tax drag, though it slightly increases realized tracking error.
 - **Structural Implementation Takeaway:** Separating **core quality** (`QUAL`) and **defensive variance reduction** (`USMV`) from **higher-beta cyclical factors** (`VLUE`, `MTUM`) helps prevent unintentional factor crowding—particularly when `MTUM` correlations shift toward recent sector winners following index rebalances.
 
+
+## Related Internal Research
+
+- [The Low-Volatility Anomaly, Covariance Optimization, and Defensive Sector Rate Sensitivity](/equities%20&%20factor%20research/2027/01/06/low-volatility-anomaly-defensive-sectors-beta-dispersion.html)
+- [US Sector Leadership Rotation, Breadth Dispersion, and Rate Sensitivity Across All 11 GICS Sectors](/equities%20&%20factor%20research/2027/01/12/us-sector-leadership-dispersion-breadth-rate-sensitivity.html)
+
+
 ## References
 
 - MSCI, *MSCI Factor Indexes Methodology* (`https://www.msci.com/indexes/factor-indexes`)
