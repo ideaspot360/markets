@@ -15,7 +15,7 @@ description: "An institutional balance-sheet analysis of the 2026 AI hyperscaler
 image: "/assets/img/posts/eq_factor_hyperscaler_dispersion_202612_en.png"
 ---
 
-For more than a decade, Big Tech printed <strong>Free Cash Flow</strong> (FCF) with light physical capital needs. The AI buildout changed that balance sheet almost overnight: combined annual CapEx at <strong>Microsoft</strong> (<code>MSFT</code>), <strong>Amazon</strong> (<code>AMZN</code>), <strong>Alphabet</strong> (<code>GOOGL</code>), and <strong>Meta</strong> (<code>META</code>) pushed toward <strong><code>$730 billion</code></strong> for GPU clusters, custom silicon, data centers, and power [Source: SEC Filings / Industry CapEx Telemetry].
+For more than a decade, Big Tech printed <strong>Free Cash Flow</strong> (FCF) with light physical capital needs. The AI buildout changed that balance sheet almost overnight: combined annual CapEx guidance estimates at <strong>Microsoft</strong> (<code>MSFT</code>), <strong>Amazon</strong> (<code>AMZN</code>), <strong>Alphabet</strong> (<code>GOOGL</code>), and <strong>Meta</strong> (<code>META</code>) pushed toward <strong><code>$730 billion</code></strong> for GPU clusters, custom silicon, data centers, and power [Source: SEC Filings / Industry Consensus Estimates — verify final FY totals against each company's Form 10-K].
 
 In a higher-rate regime, spending like an infrastructure builder puts valuation back on a strict <strong>ROIC vs. WACC</strong> test. Over 251 sessions (December 15, 2025 through December 14, 2026), we compare how style factors (<code>VLUE</code>, <code>QUAL</code>, <code>USMV</code>) stacked up against AI megacaps [Source: Yahoo Finance].
 
@@ -39,6 +39,8 @@ Here, $\text{NOPAT}$ denotes net operating profit after tax, and $\text{EVA}$ re
 | **GOOGL** | 17.30x | 33.3% | 44.3% | -0.04% | -13.27% | 34.68% | -34.03% |
 | **META** | 18.54x | 37.8% | 32.3% | +1.00% | +2.14% | 43.47% | -28.73% |
 | **NVDA** | 7.44x | 66.1% | 117.4% | +2.61% | -29.60% | 53.61% | -48.25% |
+
+*Methodology note: Because firm-level `ROIC` and `WACC` vary materially with operating-lease capitalization and equity-risk-premium assumptions, the table reports directly comparable trailing `Operating Margin`, `ROE`, and `FCF Yield` proxies rather than assuming a single subjective `WACC`.*
 
 Notice the striking fundamental snapshot as of December 2026 [Source: Yahoo Finance]: despite elite operating margins (`47.1%` at `MSFT`, `33.3%` at `GOOGL`, `37.8%` at `META`), aggressive infrastructure deployment compressed trailing Free Cash Flow yields to near zero or negative territory—`+0.09%` for `MSFT`, `-0.04%` for `GOOGL`, and `-1.27%` for `AMZN`. Even `NVDA`, holding a `66.1%` operating margin and `117.4%` ROE, experienced a `-29.60%` 1-year total return alongside `53.61%` annualized volatility and a `-48.25%` drawdown as the market repriced peak-cycle hardware expectations.
 
