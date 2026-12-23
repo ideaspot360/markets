@@ -2,7 +2,7 @@
 layout: post
 title: "[December 2026] Mega-Cap Single-Stock Derivatives: NVDY vs TSLY vs AMZY vs FBY — NAV Decay and Reverse Compounding Math"
 date: "2026-12-14 10:09:37 +09:00"
-status: RESERVED
+status: PUBLISHED
 platform: markets
 category: Options & Systematic Income
 tags: ["YieldMax", "NVDY", "TSLY", "AMZY", "FBY", "NVDA", "TSLA", "Single Stock ETF", "Options"]
@@ -10,7 +10,7 @@ slug: us-global_group07-covered-call-options
 fact_check_sources: ["https://finance.yahoo.com (Yahoo Finance — NVDY, TSLY, AMZY, FBY, NVDA, TSLA, AMZN, META 1Y daily close and distribution history)", "https://www.sec.gov/edgar (SEC EDGAR — Tidal Trust II / YieldMax official prospectuses)"]
 verification_date: "2026-12-11"
 image: "/assets/images/posts/global_group07_single_stock_hold_202612.png"
-description: "Single-stock synthetic covered call ETFs—popularized by YieldMax—have attracted billions in retail capital with headline distribution yields exceeding 30%..."
+description: "Empirical research and quantitative breakdown: [December 2026] Mega-Cap Single-Stock Derivatives: NVDY vs TSLY vs AMZY vs FBY — NAV Decay and Reverse Compoundin"
 ---
 
 > <strong>[Benchmark Alignment Notice · Distinct Single-Stock Underlyings]</strong> Each ETF in this group writes synthetic covered calls on a <strong>different single stock</strong> (<code>NVDY</code> on NVDA, <code>TSLY</code> on TSLA, <code>AMZY</code> on AMZN, <code>FBY</code> on META). Any benchmark curves shown serve solely as reference points to illustrate how single-stock volatility drives option income and NAV behavior across different mega-cap names.
@@ -72,7 +72,7 @@ Across 250 trading days (<strong>December 11, 2025 to December 9, 2026</strong>)
 ## 3. Structural Takeaways & Mathematical Realities
 
 1. **Severe NAV Erosion Across All Four Funds (`-24.78% to -52.78%`)**:
-   Every single-stock ETF suffered steep share-price erosion (`-24.78%` for `AMZY` down to `-52.78%` for `TSLY`), even when `AMZN` (`+11.84%`) and `META` (`-0.24%`) held up well. When weekly payouts exceed the underlying stock's net capital appreciation, distributions mechanically function as a return of principal.
+   Every single-stock ETF suffered steep share-price erosion (`-24.78%` for `AMZY` down to `-52.78%` for `TSLY`), even when `AMZN` (`+11.84%`) and `META` (`+0.09%` TR) held up well. When weekly payouts exceed the underlying stock's net capital appreciation, distributions mechanically function as a return of principal.
 2. **The `-11.01%p` Reverse Compounding Trap in `NVDY`**:
    `NVDY` provides a textbook case of negative sequence-of-returns risk. After rallying alongside `NVDA` through October 2026 (`+28%` Reinvest TR), annualized `36.92%`-yield weekly distributions reinvested at elevated share prices magnified share count right before `NVDA`'s sharp November selloff. As a result, Full Reinvestment (`-23.75%`) underperformed Simple Hold (`-12.74%`) by **`-11.01%p`**, expanding MDD from `-31.97%` to `-44.77%`.
 3. **Simple Hold Cushioning vs Reinvestment Drag in Selloffs (`NVDY` & `TSLY`)**:

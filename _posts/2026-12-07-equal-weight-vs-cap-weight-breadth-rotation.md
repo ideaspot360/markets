@@ -2,7 +2,7 @@
 layout: post
 title: "De-Concentration Payoff: Equal-Weight (RSP, QQQE) & Small-Cap (IWM) vs Cap-Weighted Concentration (2025–2026)"
 date: "2026-12-07 19:05:20 +09:00"
-status: RESERVED
+status: PUBLISHED
 platform: markets
 category: Equities & Factor Research
 tags: ["Market Context 360", "Equities", "Factor Research", "RSP", "IWM", "QQQE", "SPY", "Market Breadth"]
@@ -11,7 +11,7 @@ verification_date: "2026-12-03"
 sources: ["Invesco ETFs — RSP Official Fund Disclosures & Equal-Weight Methodology (invesco.com)", "State Street SPDR — SPY Official Fund Disclosures (ssga.com)", "iShares by BlackRock & Direxion — IWM and QQQE Official Fund Disclosures", "Yahoo Finance Adjusted Total Return Telemetry (2025-12-01 ~ 2026-12-02)"]
 fact_check_sources: ["https://www.invesco.com (RSP S&P 500 Equal Weight ETF Prospectus)", "https://www.ssga.com (SPY S&P 500 Cap-Weighted ETF Disclosures)", "https://finance.yahoo.com (SPY, RSP, QQQ, QQQE, IWM Adjusted Close Telemetry)"]
 image: "/assets/images/posts/equities_breadth_total_return_202612.png"
-description: "Entering December 2026, the S&P 500 (SPY) remains historically top-heavy: roughly 37% to 39.8% (~38% average) of its total market capitalization sits in..."
+description: "Empirical research and quantitative breakdown: De-Concentration Payoff: Equal-Weight (RSP, QQQE) & Small-Cap (IWM) vs Cap-Weighted Concentration (2025–2026)."
 ---
 
 Putting nearly <strong>37% to 39.8%</strong> (<code>~38%</code> average) of an S&amp;P 500 portfolio into just <strong>10 stocks</strong> works wonderfully until leadership turns. Entering December 2026, Information Technology and Communication Services still drove almost half of <code>SPY</code> variance—yet over the 253 trading days from December 1, 2025 to December 2, 2026, <strong>market breadth rotation</strong> flipped the leaderboard: equal-weight (<code>RSP</code>, <code>QQQE</code>) and small-cap (<code>IWM</code>) funds beat both <code>SPY</code> and <code>QQQ</code> on total and risk-adjusted return.

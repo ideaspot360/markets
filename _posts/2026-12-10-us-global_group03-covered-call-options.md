@@ -11,10 +11,10 @@ verification_date: "2026-12-07"
 sources: ["First Trust / Vest Financial — KNG Official Fund Filings (ftportfolios.com)", "BlackRock iShares — BALI Official Fund Disclosures (ishares.com)", "Amplify ETFs / Capital Wealth Planning — DIVO & QDVO Official Filings (amplifyetfs.com)", "Yahoo Finance Daily Close & Distribution Telemetry (2025-12-05 ~ 2026-12-04)"]
 fact_check_sources: ["https://www.sec.gov/edgar (SEC EDGAR Official Fund Prospectuses & N-PORT Filings)", "https://finance.yahoo.com (KNG, BALI, DIVO, QDVO, SPY Daily Telemetry)"]
 image: "/assets/images/posts/global_group03_dividend_growth_comparison_202612.png"
-description: "Unlike 100% at-the-money (ATM) index buy-writes that mechanically cap all equity upside, quality dividend-growth and tactical option-income ETFs seek to..."
+description: "Empirical research and quantitative breakdown: [December 2026] Dividend Growth Covered Calls Showdown: KNG vs BALI vs DIVO vs QDVO — Aristocrats vs Tactical Sin"
 ---
 
-> <strong>[Benchmark Alignment Notice · Multi-Strategy Roundup]</strong> These four funds (<code>DIVO</code>, <code>KNG</code>, <code>BALI</code>, <code>QDVO</code>) employ distinct equity baskets ranging from dividend aristocrats to quant large-caps and tech growth stocks. <strong>SPY and SCHD serve as reference style benchmarks</strong> rather than identical 1:1 underlyings.
+> <strong>[Benchmark Alignment Notice · Multi-Strategy Roundup]</strong> These four funds (<code>DIVO</code>, <code>KNG</code>, <code>BALI</code>, <code>QDVO</code>) employ distinct equity baskets ranging from dividend aristocrats to quant large-caps and tech growth stocks. <strong>SPY serves as the primary reference equity benchmark</strong> rather than identical 1:1 underlyings.
 
 Not every covered-call buyer wants to surrender the entire bull market just to collect a monthly check. That explains why <strong>KNG</strong>, <strong>BALI</strong>, <strong>DIVO</strong>, and <strong>QDVO</strong> together hold over <code>$13 billion</code> in AUM: each pairs selective or partial option writing with a higher-quality equity sleeve instead of mechanically capping 100% of the index ATM.
 

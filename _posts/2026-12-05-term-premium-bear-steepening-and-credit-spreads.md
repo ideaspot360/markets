@@ -2,7 +2,7 @@
 layout: post
 title: "Bear-Steepening, Positive ACM Term Premium, and Credit Spread Resilience: Fixed Income vs Equities"
 date: "2026-12-05 19:15:57 +09:00"
-status: RESERVED
+status: PUBLISHED
 platform: markets
 category: Macro Intelligence
 tags: ["Market Context 360", "Macro Intelligence", "Term Premium", "Yield Curve", "Credit Spreads", "HY OAS", "TLT", "HYG"]
@@ -11,7 +11,7 @@ verification_date: "2026-12-03"
 sources: ["Board of Governors of the Federal Reserve System (federalreserve.gov)", "Federal Reserve Bank of New York — ACM Term Premium Model (newyorkfed.org)", "ICE BofA US High Yield Index Option-Adjusted Spread (BAMLH0A0HYM2)", "Yahoo Finance Daily Close & Adjusted Total Return Telemetry (2025-12-01 ~ 2026-12-02)"]
 fact_check_sources: ["https://www.federalreserve.gov (Federal Funds Target Range & FOMC Policy)", "https://www.newyorkfed.org (ACM 10-Year Treasury Term Premium Data)", "https://finance.yahoo.com (^TNX, ^IRX, TLT, IEF, SHY, HYG, LQD, SPY Telemetry)"]
 image: "/assets/images/posts/macro_term_premium_yield_curve_202612.png"
-description: "As of early December 2026, U.S. fixed-income markets are operating in a structurally distinct regime from the post-GFC era: bear-steepening combined with..."
+description: "Empirical research and quantitative breakdown: Bear-Steepening, Positive ACM Term Premium, and Credit Spread Resilience: Fixed Income vs Equities."
 ---
 
 Long-end Treasury yields climbing faster than short bills is not the bond market investors grew up with after 2008. Heading into the December 9, 2026 FOMC meeting—with markets pricing a 25 bps hike from <code>3.75%–4.00%</code> to <code>4.00%–4.25%</code>—the 10-year yield (<code>^TNX</code>) pushed back above <code>5.00%</code> to <code>5.08%</code> (after peaking at <code>5.31%</code> on October 5, 2026). Even after a <code>+98 bps</code> surge in 253 trading days, high-yield spreads (<code>ICE BofA HY OAS</code>) stayed tight around <code>3.68%–3.77%</code> (<code>368–377 bps</code>), and <code>SPY</code> returned <code>+9.78%</code>.

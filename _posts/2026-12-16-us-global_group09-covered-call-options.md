@@ -2,7 +2,7 @@
 layout: post
 title: "[December 2026] Small-Cap High-Income Duel: RYLD vs IWMI vs RDTE vs IWMY — Russell 2000 Volatility Harvest"
 date: "2026-12-16 09:13:03 +09:00"
-status: RESERVED
+status: PUBLISHED
 platform: markets
 category: Options & Systematic Income
 tags: ["RYLD", "IWMI", "RDTE", "IWMY", "IWM", "Russell 2000", "Small Cap", "0DTE", "Options"]
@@ -10,7 +10,7 @@ slug: us-global_group09-covered-call-options
 fact_check_sources: ["https://finance.yahoo.com (Yahoo Finance — RYLD, IWMI, RDTE, IWMY, IWM 1Y daily close and distribution history)", "https://www.sec.gov/edgar (SEC EDGAR — Global X, NEOS, Roundhill, and Defiance official prospectuses)"]
 verification_date: "2026-12-11"
 image: "/assets/images/posts/global_group09_russell_income_hold_202612.png"
-description: "Small-cap equities in the Russell 2000 carry structurally higher implied volatility than large-cap S&P 500 names, generating richer option premiums across..."
+description: "Empirical research and quantitative breakdown: [December 2026] Small-Cap High-Income Duel: RYLD vs IWMI vs RDTE vs IWMY — Russell 2000 Volatility Harvest."
 ---
 
 > <strong>[Benchmark Alignment Notice · Full Underlying Match]</strong> All four ETFs analyzed here (<code>RYLD</code>, <code>IWMI</code>, <code>RDTE</code>, <code>IWMY</code>) share the exact same underlying exposure: the <strong>Russell 2000 Index</strong>. Performance differences relative to the benchmark (<code>IWM</code>) directly reflect variations in option tenor (monthly vs. 0DTE/weekly) and overwrite structure rather than portfolio composition.

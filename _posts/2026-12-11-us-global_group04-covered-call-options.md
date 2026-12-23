@@ -2,7 +2,7 @@
 layout: post
 title: "[December 2026] 0DTE Ultra-Yield Covered Calls Showdown: XDTE vs WDTE vs QDTE vs QQQY — Overnight Beta vs NAV Erosion"
 date: "2026-12-11 17:58:37 +09:00"
-status: RESERVED
+status: PUBLISHED
 platform: markets
 category: Options & Systematic Income
 tags: ["Market Context 360", "Options & Systematic Income", "0DTE", "Covered Call", "XDTE", "WDTE", "QDTE", "QQQY"]
@@ -11,7 +11,7 @@ verification_date: "2026-12-07"
 sources: ["Roundhill Investments — QDTE & XDTE Official Prospectuses (roundhillinvestments.com)", "Defiance ETFs — QQQY & WDTE Official Prospectuses (defianceetfs.com)", "Yahoo Finance Daily Close & Weekly Distribution Telemetry (2025-12-05 ~ 2026-12-04)"]
 fact_check_sources: ["https://www.sec.gov/edgar (SEC EDGAR Official Fund Prospectuses & N-PORT Filings)", "https://finance.yahoo.com (XDTE, WDTE, QDTE, QQQY, SPY, QQQ Daily Telemetry)"]
 image: "/assets/images/posts/global_group04_0dte_covered_call_comparison_202612.png"
-description: "Zero Days to Expiration (0DTE) option-income ETFs represent one of the highest-frequency income structures in U.S. equity markets. Rather than writing..."
+description: "Empirical research and quantitative breakdown: [December 2026] 0DTE Ultra-Yield Covered Calls Showdown: XDTE vs WDTE vs QDTE vs QQQY — Overnight Beta vs NAV Ero"
 ---
 
 > <strong>[Benchmark Alignment Notice · Dual Benchmark Pairing (2:2)]</strong> This 0DTE income comparison spans two distinct underlying indices: <strong>QDTE and QQQY track the Nasdaq-100 (QQQ)</strong>, while <strong>XDTE and WDTE track the S&amp;P 500 (SPY)</strong>. Evaluate each pair against its corresponding benchmark rather than treating all four as holding identical equities.

@@ -2,7 +2,7 @@
 layout: post
 title: "Cumulative Volume Delta (CVD) & Institutional Order Flow: The Mechanics of Limit Order Absorption and Liquidity Sweeps"
 date: "2026-11-24 17:42:56 +09:00"
-status: RESERVED
+status: PUBLISHED
 platform: markets
 category: Market Structure & Technicals
 categories: ["Market Structure & Technicals"]
@@ -25,7 +25,7 @@ fact_check_sources:
   - "https://www.sec.gov/marketstructure/research.html (SEC Division of Trading and Markets Equity Market Structure Studies)"
   - "https://www.cmegroup.com/trading/equity-index/us-index/e-mini-sandp500.html (CME E-mini S&P 500 ES Contract Specifications)"
 image: "/assets/images/posts/2026-11-22-cvd-order-flow-absorption.png"
-description: "In traditional technical analysis, market participants rely almost exclusively on time-aggregated candlestick charts (OHLCV), treating price action as a..."
+description: "Empirical research and quantitative breakdown: Cumulative Volume Delta (CVD) & Institutional Order Flow: The Mechanics of Limit Order Absorption and Liquidity S"
 ---
 
 Candlestick charts show where price closed, not who actually forced it there. Inside modern electronic matching engines like CME Globex or Nasdaq TotalView, prices only move when aggressive market orders collide with passive limit liquidity.
@@ -246,7 +246,7 @@ Price      Bid Volume    Ask Volume   Diagonal Imbalance Ratio
 5,905.25     9,420    x    1,150       [8.19x Aggressive Sell Imbalance]
 5,905.00    14,250    x      320       [44.5x Aggressive Sell Spike - ABSORPTION]
 ──────────────────────────────────────────────────────────────
-Total Bar Delta: -18,430 Lots | Price Close: 5,906.25 (Rejection Wick!)
+Total Bar Delta: -23,020 Lots | Price Close: 5,906.25 (Rejection Wick!)
 ```
 
 ### Diagonal Imbalance Formulation
@@ -312,7 +312,7 @@ Enter on the close of the absorption confirmation candle or on the immediate ret
 
 Financial market prices are not governed by moving average crossovers or static support lines drawn across historical charts. They are driven by the mechanical supply and demand of the continuous double auction order matching engine.
 
-By incorporating **Cumulative Volume Delta (CVD)**, **Limit Order Book depth analysis**, and **Footprint cluster profiling**, market participants transition from reactive chart reading to proactive order flow decompilation. Recognizing the signatures of passive limit order absorption and programmatic liquidity sweeps allows quantitative traders to operate in alignment with institutional algorithms, capturing high-expectancy asymmetric opportunities across global equity and derivative markets.
+By incorporating **Cumulative Volume Delta (CVD)**, **Limit Order Book depth analysis**, and **Footprint cluster profiling**, market participants transition from reactive chart reading to proactive order flow decomposition. Recognizing the signatures of passive limit order absorption and programmatic liquidity sweeps allows quantitative traders to operate in alignment with institutional algorithms, capturing high-expectancy asymmetric opportunities across global equity and derivative markets.
 
 ---
 
@@ -326,14 +326,6 @@ By incorporating **Cumulative Volume Delta (CVD)**, **Limit Order Book depth ana
 * [U.S. Securities and Exchange Commission (SEC)](https://www.sec.gov): Division of Trading and Markets Literature on Equity Order Routing, Latency Arbitrage, and Market Maker Obligations.
 * [Chicago Board Options Exchange (CBOE)](https://www.cboe.com): Direct Order Flow Imbalances, Volatility Surface Analytics, and Index Options Liquidity.
 
----
-
-## Legal Notice & Data Disclosures
-
-> **Legal Notice & Data Disclosures**:  
-> This publication is strictly for informational, educational, and research purposes and does not constitute financial, investment, legal, or tax advice. No statement herein should be construed as an offer to sell, a solicitation of an offer to buy, or a recommendation for any security, portfolio, or trading strategy. While market telemetry, distribution metrics, and historical backtest figures are compiled from publicly available sources and regulatory filings, reporting lags, data provider methodologies, or adjustment differences may cause minor numerical variances; readers should independently verify all figures against primary filings. Past performance is no guarantee of future results, and all capital allocation decisions carry substantial risk, including the possible loss of principal.
-
----
 
 
 ## Related Internal Research

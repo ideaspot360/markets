@@ -25,7 +25,7 @@ fact_check_sources:
   - "https://fred.stlouisfed.org/series/DFII10 (Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis, Inflation-Indexed)"
   - "https://www.federalreserve.gov/releases/h41 (Federal Reserve Statistical Release H.4.1: Factors Affecting Reserve Balances)"
 image: "/assets/images/posts/2026-11-16-fed-net-liquidity-framework.png"
-description: "In macroeconomic theory, market narrative frequently tracks asset price, but asset price over medium horizons remains anchored to systemic dollar..."
+description: "Empirical research and quantitative breakdown: The Mechanics of Fed Net Liquidity: Why S&P 500 Multiples Face a Structural Ceiling."
 ---
 
 Earnings headlines move stocks day to day, but medium-term valuation multiples usually answer to systemic dollar liquidity and sovereign discount rates. With the S&amp;P 500 sitting above <code>21.8x</code> forward earnings while the Federal Reserve trims its balance sheet, that tension deserves hard numbers rather than slogans. Below, we track bank reserves, the drained ON RRP buffer, and how a tight Equity Risk Premium (ERP) caps forward multiple expansion.
@@ -49,7 +49,7 @@ Headline Federal Reserve assets—reported as Total Assets Less Eliminations fro
 
 $$\text{Net Liquidity} = \text{Fed Total Assets (WALCL)} - \text{Treasury General Account (TGA)} - \text{Overnight Reverse Repo (ON RRP)}$$
 
-### Current Balance Sheet Decompilation (FRED Empirical Data)
+### Current Balance Sheet Decomposition (FRED Empirical Data)
 
 | Metric | Source Identifier | Current Balance (\$B) | Weekly Trend | Structural Market Impact |
 | :--- | :---: | :---: | :---: | :--- |
@@ -153,14 +153,6 @@ Third, capital discipline dictates a shift toward organic Free Cash Flow product
 * [U.S. Securities and Exchange Commission (SEC)](https://www.sec.gov/edgar): EDGAR Corporate Filings and Form 10-K/10-Q Financial Disclosure Guidelines.
 * [S&P Dow Jones Indices](https://www.spglobal.com/spdji): S&P 500 Index Earnings and Valuation Multiples Historical Statistics.
 
----
-
-## Legal Notice & Data Disclosures
-
-> **Legal Notice & Data Disclosures**:  
-> This publication is strictly for informational, educational, and research purposes and does not constitute financial, investment, legal, or tax advice. No statement herein should be construed as an offer to sell, a solicitation of an offer to buy, or a recommendation for any security, portfolio, or trading strategy. While market telemetry, distribution metrics, and historical backtest figures are compiled from publicly available sources and regulatory filings, reporting lags, data provider methodologies, or adjustment differences may cause minor numerical variances; readers should independently verify all figures against primary filings. Past performance is no guarantee of future results, and all capital allocation decisions carry substantial risk, including the possible loss of principal.
-
----
 
 
 ## Related Internal Research

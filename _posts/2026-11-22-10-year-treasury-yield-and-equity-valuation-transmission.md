@@ -2,7 +2,7 @@
 layout: post
 title: "The 10-Year Treasury Yield and Equity Valuation: The Mechanical Transmission Channels to S&P 500 Multiples"
 date: "2026-11-22 10:19:22 +09:00"
-status: RESERVED
+status: PUBLISHED
 platform: markets
 category: Macro Intelligence
 categories: ["Macro Intelligence"]
@@ -25,7 +25,7 @@ fact_check_sources:
   - "https://www.spglobal.com/spdji/en/indices/equity/sp-500 (S&P 500 Index Earnings and Multiple Fundamentals)"
   - "https://www.federalreserve.gov/releases/z1/ (Federal Reserve Financial Accounts of the United States - Z.1 Release)"
 image: "/assets/images/posts/2026-11-21-treasury-yield-equity-transmission.png"
-description: "Across modern capital markets, the 10-Year U.S. Treasury note represents the foundational risk-free discount rate against which all financial assets are..."
+description: "Empirical deconstruction of the 10-Year U.S."
 ---
 
 For four decades, equity investors got used to falling Treasury yields lifting valuation multiples almost effortlessly—culminating in sub-2.0% nominal 10-year yields during the ZIRP era. Between 2024 and 2026, heavier fiscal issuance, resilient nominal GDP, and Fed balance-sheet runoff reset that floor to the <code>4.40%–4.65%</code> band.
@@ -232,14 +232,6 @@ In a macroeconomic regime characterized by 4.40% to 4.75% 10-Year Treasury yield
 * [Federal Reserve Board](https://www.federalreserve.gov): Financial Accounts of the United States (Z.1) and Monetary Policy Report.
 * [U.S. Securities and Exchange Commission (SEC)](https://www.sec.gov/edgar): Corporate Form 10-K/10-Q Disclosures on Weighted Average Cost of Debt and Refinancing Schedules.
 
----
-
-## Legal Notice & Data Disclosures
-
-> **Legal Notice & Data Disclosures**:  
-> This publication is strictly for informational, educational, and research purposes and does not constitute financial, investment, legal, or tax advice. No statement herein should be construed as an offer to sell, a solicitation of an offer to buy, or a recommendation for any security, portfolio, or trading strategy. While market telemetry, distribution metrics, and historical backtest figures are compiled from publicly available sources and regulatory filings, reporting lags, data provider methodologies, or adjustment differences may cause minor numerical variances; readers should independently verify all figures against primary filings. Past performance is no guarantee of future results, and all capital allocation decisions carry substantial risk, including the possible loss of principal.
-
----
 
 
 ## Related Internal Research

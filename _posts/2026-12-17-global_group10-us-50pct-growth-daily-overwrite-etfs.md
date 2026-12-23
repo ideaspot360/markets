@@ -48,7 +48,7 @@ From a fee-drag standpoint, `QYLG` and `XYLG` carry a `0.35%` net expense ratio�
 ![Set 1 50 Percent Growth and Daily Overwrite ETFs 1Y Cash Hold Comparison](/assets/img/posts/global_group10_us_50pct_overwrite_hold_202612_en.png)
 
 * **Measurement Window**: `2025-12-15` to `2026-12-11` (250 trading days, pre-tax USD).
-* **Methodology**: Cumulative share price change plus cumulative cash distributions paid during the window. [출처: ProShares & Global X Official Fact Sheets, Yahoo Finance Historical Close & Dividend Ledger]
+* **Methodology**: Cumulative share price change plus cumulative cash distributions paid during the window. [Source: ProShares & Global X Official Fact Sheets, Yahoo Finance Historical Close & Dividend Ledger]
 
 | Ticker | Start → End Price (USD) | Price Return | Total Distributions (Count / Yield on Start) | Cash Hold Total Return | Max Drawdown (MDD) | Sharpe Ratio |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |

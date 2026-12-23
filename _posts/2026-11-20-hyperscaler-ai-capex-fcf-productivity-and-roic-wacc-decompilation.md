@@ -27,7 +27,7 @@ fact_check_sources:
   - "https://ir.aboutamazon.com/quarterly-results/default.aspx (Amazon.com Inc. Q3 2024 Cash Flow & AWS Capital Investments Disclosures)"
   - "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2210 (FINRA Rule 2210 Communications with the Public: Institutional Equity Research Standards)"
 image: "/assets/images/posts/2026-11-20-hyperscaler-ai-capex-roic-wacc-decompilation.png"
-description: "The secular valuation premium enjoyed by megacap technology over the past decade was underpinned by a distinctive financial model: asset-light software..."
+description: "Empirical research and quantitative breakdown: Hyperscaler AI CapEx & The ROIC-WACC Compression: Empirical Decompilation of Megacap FCF Productivity."
 ---
 
 Megacap tech earned its premium multiple on an asset-light playbook: gross margins above <code>70%</code>, light capital spending, and operating cash flow converting to free cash flow near <code>80%</code>. From FY2015 through FY2021, Alphabet, Microsoft, Meta, and Amazon grew combined revenue by <code>240%</code> while CapEx absorbed under <code>38%</code> of operating cash flow—funding buybacks and keeping ROIC more than <code>2,000 bps</code> above WACC. The AI infrastructure cycle is now testing whether that cash-machine math still holds.
@@ -278,14 +278,6 @@ A sustained reading below 1.2x indicates that capital outlays are outpacing comm
 * [Bloomberg Intelligence](https://www.bloomberg.com/professional/product/bloomberg-intelligence): Megacap Technology CapEx Productivity and AI Cloud Return on Invested Capital Research.
 * [Financial Industry Regulatory Authority (FINRA)](https://www.finra.org): FINRA Rule 2210 Communications with the Public: Institutional Equity Research Standards.
 
----
-
-## Legal Notice & Data Disclosures
-
-> **Legal Notice & Data Disclosures**:  
-> This publication is strictly for informational, educational, and research purposes and does not constitute financial, investment, legal, or tax advice. No statement herein should be construed as an offer to sell, a solicitation of an offer to buy, or a recommendation for any security, portfolio, or trading strategy. While market telemetry, distribution metrics, and historical backtest figures are compiled from publicly available sources and regulatory filings, reporting lags, data provider methodologies, or adjustment differences may cause minor numerical variances; readers should independently verify all figures against primary filings. Past performance is no guarantee of future results, and all capital allocation decisions carry substantial risk, including the possible loss of principal.
-
----
 
 
 ## Related Internal Research

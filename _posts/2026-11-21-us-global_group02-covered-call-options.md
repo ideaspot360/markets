@@ -2,7 +2,7 @@
 layout: post
 title: "[November 2026] Nasdaq-100 Tech Titans Showdown: JEPQ vs QQQI vs GPIQ vs QYLD"
 date: "2026-11-21 18:19:50 +09:00"
-status: RESERVED
+status: PUBLISHED
 platform: markets
 category: Options & Systematic Income
 categories: ["Options & Systematic Income"]
@@ -27,7 +27,7 @@ fact_check_sources:
   - "https://www.sec.gov/edgar/browse/?CIK=0001067839 (Invesco QQQ Trust, Series 1 - QQQ SEC Filings)"
   - "https://www.cboe.com/indices/data/bxn/ (Cboe Nasdaq-100 BuyWrite Index Historical Data & Methodology)"
 image: "/assets/images/posts/us_group02_nasdaq_covered_call_comparison.png"
-description: "The Nasdaq-100 has historically served as Wall Street's premier engine of equity capital appreciation, driven by the structural dominance of megacap..."
+description: "Empirical research and quantitative breakdown: [November 2026] Nasdaq-100 Tech Titans Showdown: JEPQ vs QQQI vs GPIQ vs QYLD."
 ---
 
 > <strong>[Benchmark Alignment Notice · Conditional Match]</strong> <code>QQQI</code>, <code>GPIQ</code>, and <code>QYLD</code> track the Nasdaq-100 directly, whereas <strong>JEPQ utilizes an actively selected Nasdaq-100 equity sleeve combined with ELNs</strong>. Readers should view <code>QQQ</code> as the common benchmark while accounting for <code>JEPQ</code>'s active weighting differences.
@@ -171,14 +171,6 @@ Based on 1-year empirical evidence across varying market states:
 * [Global X ETFs](https://www.globalxetfs.com): Global X Nasdaq 100 Covered Call ETF (QYLD) Summary Prospectus and Cboe BXN Passive Replication Mechanics.
 * [Financial Industry Regulatory Authority (FINRA)](https://www.finra.org): FINRA Rule 2210 Communications with the Public Regarding Options and Structured Derivatives.
 
----
-
-## Legal Notice & Data Disclosures
-
-> **Legal Notice & Data Disclosures**:  
-> This publication is strictly for informational, educational, and research purposes and does not constitute financial, investment, legal, or tax advice. No statement herein should be construed as an offer to sell, a solicitation of an offer to buy, or a recommendation for any security, portfolio, or trading strategy. While market telemetry, distribution metrics, and historical backtest figures are compiled from publicly available sources and regulatory filings, reporting lags, data provider methodologies, or adjustment differences may cause minor numerical variances; readers should independently verify all figures against primary filings. Past performance is no guarantee of future results, and all capital allocation decisions carry substantial risk, including the possible loss of principal.
-
----
 
 
 ## Related Internal Research

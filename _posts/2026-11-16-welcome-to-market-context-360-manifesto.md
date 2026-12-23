@@ -25,7 +25,7 @@ fact_check_sources:
   - "https://fred.stlouisfed.org/series/WTREGEN (U.S. Treasury General Account - Weekly Level)"
   - "https://fred.stlouisfed.org/series/RRPONTSYD (Overnight Reverse Repurchase Agreements - Total Securities Sold By Fed)"
   - "https://www.cboe.com/tradable_products/vix (Cboe Volatility Index Methodology & Quantitative Mechanics)"
-description: "In modern financial markets, narrative frequently follows price, yet price invariably follows systemic dollar liquidity and structural capital..."
+description: "Empirical research and quantitative breakdown: Welcome to Market Context 360: Empirical Macro Intelligence & Systematic Equity Research."
 image: "/assets/images/author.png"
 ---
 
@@ -93,7 +93,7 @@ Our ongoing research publications are organized across four interconnected disci
 * **Cross-Asset Volatility Surfaces**: Decoupling implied volatility surfaces across the VIX curve and dealer positioning to anticipate regime transitions.
 
 ### Pillar 4: Equities & Factor Research
-* **Cash Flow Quality & Capital Allocation**: Rigorous decompilation of enterprise free cash flows, share repurchases, and organic debt servicing capacities.
+* **Cash Flow Quality & Capital Allocation**: Rigorous decomposition of enterprise free cash flows, share repurchases, and organic debt servicing capacities.
 * **Capital Expenditure Efficiency**: Evaluating hyperscaler AI infrastructure investments by tracking incremental ROIC against institutional hurdle rates.
 * **Quantitative Factor Models**: Cross-sectional momentum, balance sheet forensics, and single-stock fundamental valuations.
 
@@ -135,14 +135,7 @@ We welcome global portfolio managers, institutional analysts, quantitative resea
 * [Federal Reserve Board of Governors](https://www.federalreserve.gov): Statistical Release H.4.1 (Factors Affecting Reserve Balances) and Monetary Policy Implementation Frameworks.
 * [Chicago Board Options Exchange (Cboe)](https://www.cboe.com/tradable_products/vix): Cboe Volatility Index (VIX) Methodology, Volatility Surface Analytics, and Systematic Option Overwriting Benchmark Indices.
 
----
 
-## Legal Notice & Data Disclosures
-
-> **Legal Notice & Data Disclosures**:  
-> This publication is strictly for informational, educational, and research purposes and does not constitute financial, investment, legal, or tax advice. No statement herein should be construed as an offer to sell, a solicitation of an offer to buy, or a recommendation for any security, portfolio, or trading strategy. While market telemetry, distribution metrics, and historical backtest figures are compiled from publicly available sources and regulatory filings, reporting lags, data provider methodologies, or adjustment differences may cause minor numerical variances; readers should independently verify all figures against primary filings. Past performance is no guarantee of future results, and all capital allocation decisions carry substantial risk, including the possible loss of principal.
-
----
 
 <div class="legal-disclaimer post-disclaimer">
   <strong>Legal Notice &amp; Data Disclosures</strong><br>

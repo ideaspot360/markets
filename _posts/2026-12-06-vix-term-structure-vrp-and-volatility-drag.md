@@ -2,7 +2,7 @@
 layout: post
 title: "Cboe VIX Term Structure, Contango Roll Bleed, and Volatility Risk Premium: SVIX vs VIXY vs SPY"
 date: "2026-12-06 08:48:20 +09:00"
-status: RESERVED
+status: PUBLISHED
 platform: markets
 category: Market Structure & Technicals
 tags: ["Market Context 360", "Market Structure", "VIX", "VIX3M", "Term Structure", "VRP", "SVIX", "VIXY"]

@@ -2,7 +2,7 @@
 layout: post
 title: "Equity Factor Dispersion & Quality-Momentum Rotation: Empirical Performance of VLUE, QUAL, USMV, and MTUM vs SPY (2025–2026)"
 date: "2026-12-02 16:40:43 +09:00"
-status: RESERVED
+status: PUBLISHED
 platform: markets
 category: Equities & Factor Research
 tags: ["Market Context 360", "Factor Investing", "Value", "Quality", "Momentum", "Low Volatility", "VLUE", "QUAL", "MTUM", "USMV"]
@@ -11,7 +11,7 @@ verification_date: "2026-12-02"
 sources: ["BlackRock iShares Official Fund Disclosures (ishares.com)", "MSCI USA Factor Index Methodology Specifications", "Yahoo Finance Adjusted Total Return & Volatility Telemetry (2025-12-01 ~ 2026-12-01)"]
 fact_check_sources: ["https://www.sec.gov/edgar (U.S. SEC EDGAR Official Fund Prospectuses & Holdings)", "https://finance.yahoo.com (Adjusted Total Return & Daily Market Telemetry)"]
 image: "/assets/images/posts/2026-12-02-us-equity-factor-dispersion-vlue-qual-mtum-usmv.png"
-description: "Institutional equity factor allocation relies on the premise that systematic risk premia—Value, Quality, Momentum, and Minimum Volatility—exhibit low..."
+description: "Empirical research and quantitative breakdown: Equity Factor Dispersion & Quality-Momentum Rotation: Empirical Performance of VLUE, QUAL, USMV, and MTUM vs SPY "
 ---
 
 Factor investors diversify across <strong>Value</strong>, <strong>Quality</strong>, <strong>Momentum</strong>, and <strong>Minimum Volatility</strong> for one simple reason: no single style wins every macro regime. While <strong>SPY</strong> drifts heavily into mega-cap growth, single-factor ETFs isolate valuation, balance-sheet strength, and price trend cleanly.

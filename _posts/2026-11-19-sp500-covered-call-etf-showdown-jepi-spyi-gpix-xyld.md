@@ -26,7 +26,7 @@ fact_check_sources:
   - "https://www.sec.gov/edgar/browse/?CIK=0001432353 (Global X Funds - XYLD SEC Filings)"
   - "https://www.cboe.com/indices/data/bxm/ (Cboe S&P 500 BuyWrite Index Historical Data & Methodology)"
 image: "/assets/images/posts/group01_sp500_covered_call_comparison_v2.png"
-description: "The derivative-enhanced income landscape has experienced an unprecedented structural transformation over the past three years. Within the United States..."
+description: "Empirical research and quantitative breakdown: [November 2026] S&P 500 Covered Call Showdown: JEPI vs SPYI vs GPIX vs XYLD — Did Tactical Overwrite Beat the Ind"
 ---
 
 > <strong>[Benchmark Alignment Notice · Conditional Match]</strong> While <code>SPYI</code>, <code>GPIX</code>, and <code>XYLD</code> track the S&amp;P 500 equity basket directly, <strong>JEPI holds an actively managed, low-volatility equity portfolio paired with ELNs</strong>. When comparing against <code>SPY</code>, note that <code>JEPI</code>'s divergence stems from both its active stock selection and its option overlay.
@@ -225,14 +225,6 @@ For wealth managers, family offices, and individual income allocators, the empir
 * [Global X ETFs](https://www.globalxetfs.com): Global X S&P 500 Covered Call ETF (XYLD) Summary Prospectus and Cboe BXM Passive Replication Mechanics.
 * [Financial Industry Regulatory Authority (FINRA)](https://www.finra.org): FINRA Rule 2210 Communications with the Public Regarding Options and Structured Derivatives.
 
----
-
-## Legal Notice & Data Disclosures
-
-> **Legal Notice & Data Disclosures**:  
-> This publication is strictly for informational, educational, and research purposes and does not constitute financial, investment, legal, or tax advice. No statement herein should be construed as an offer to sell, a solicitation of an offer to buy, or a recommendation for any security, portfolio, or trading strategy. While market telemetry, distribution metrics, and historical backtest figures are compiled from publicly available sources and regulatory filings, reporting lags, data provider methodologies, or adjustment differences may cause minor numerical variances; readers should independently verify all figures against primary filings. Past performance is no guarantee of future results, and all capital allocation decisions carry substantial risk, including the possible loss of principal.
-
----
 
 
 ## Related Internal Research

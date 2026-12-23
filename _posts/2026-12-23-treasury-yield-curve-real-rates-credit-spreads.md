@@ -12,7 +12,7 @@ fact_check_sources:
   - "https://fred.stlouisfed.org/series/T10YIE"
   - "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
   - "https://www.ishares.com/us/products/239454/ishares-20-year-treasury-bond-etf"
-description: "An institutional decompilation of US Treasury term premia, 10Y-3M and 10Y-2Y curve dynamics, TIPS real yield anchoring, breakeven inflation, and high-yield credit spread transmission across fixed-income regimes."
+description: "An institutional decomposition of US Treasury term premia, 10Y-3M and 10Y-2Y curve dynamics, TIPS real yield anchoring, breakeven inflation, and high-yield credit spread transmission across fixed-income regimes."
 image: "/assets/img/posts/macro_yield_curve_spread_202612_en.png"
 ---
 

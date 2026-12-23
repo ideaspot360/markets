@@ -25,7 +25,7 @@ fact_check_sources:
   - "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2210 (FINRA Rule 2210: Communications with the Public Regarding Options & Structured Derivatives)"
   - "https://www.cboe.com/micro/vix/vixwhite.pdf (Cboe Volatility Index Quantitative Whitepaper & Options Mathematical Foundations)"
 image: "/assets/images/posts/2026-11-17-dealer-gamma-exposure-and-zero-gamma-volatility-triggers.png"
-description: "In market microstructure research, intraday price action is frequently attributed to macroeconomic headlines, yet order-level price trajectory over short..."
+description: "Empirical research and quantitative breakdown: Dealer Gamma Exposure & The Zero-Gamma Flip: How Market Maker Hedging Governs S&P 500 Volatility."
 ---
 
 Big intraday swings often get blamed on headlines, yet short-horizon S&amp;P 500 price action is frequently steered by mechanical option-dealer hedging. With trillions in daily gross notional flowing through SPX, SPY, and 0DTE contracts, market makers must constantly buy or sell futures to stay delta-neutral—either dampening volatility or accelerating it depending on whether aggregate gamma is positive or negative.
@@ -171,14 +171,6 @@ Third, execution algorithms (TWAP/VWAP) must calibrate participation rates to de
 * [Financial Industry Regulatory Authority (FINRA)](https://www.finra.org): FINRA Rule 2210 (Communications with the Public Regarding Structured Derivative Strategies and Volatility Products).
 * [SpotGamma Research](https://spotgamma.com): Empirical Dealer Gamma Exposure (GEX) Quantitative Modeling and Volatility Trigger Methodologies.
 
----
-
-## Legal Notice & Data Disclosures
-
-> **Legal Notice & Data Disclosures**:  
-> This publication is strictly for informational, educational, and research purposes and does not constitute financial, investment, legal, or tax advice. No statement herein should be construed as an offer to sell, a solicitation of an offer to buy, or a recommendation for any security, portfolio, or trading strategy. While market telemetry, distribution metrics, and historical backtest figures are compiled from publicly available sources and regulatory filings, reporting lags, data provider methodologies, or adjustment differences may cause minor numerical variances; readers should independently verify all figures against primary filings. Past performance is no guarantee of future results, and all capital allocation decisions carry substantial risk, including the possible loss of principal.
-
----
 
 
 ## Related Internal Research

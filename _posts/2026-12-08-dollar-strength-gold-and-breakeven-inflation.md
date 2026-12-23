@@ -2,7 +2,7 @@
 layout: post
 title: "Dollar Surge (DXY 104.84), Anchored Breakevens, and Real-Asset Compression: UUP vs GLD vs TIP vs EEM"
 date: "2026-12-08 09:15:52 +09:00"
-status: RESERVED
+status: PUBLISHED
 platform: markets
 category: Macro Intelligence
 tags: ["Market Context 360", "Macro Intelligence", "DXY", "UUP", "GLD", "TIP", "Breakeven Inflation", "EEM"]
@@ -11,7 +11,7 @@ verification_date: "2026-12-03"
 sources: ["Federal Reserve Bank of St. Louis (FRED) — 10-Year & 5-Year Breakeven Inflation (T10YIE, T5YIE)", "ICE Futures U.S. — U.S. Dollar Index (DXY) Spot & Futures Specifications", "Yahoo Finance Daily Close & Adjusted Total Return Telemetry (2025-12-01 ~ 2026-12-02)"]
 fact_check_sources: ["https://fred.stlouisfed.org (FRED T10YIE & T5YIE Breakeven Inflation Series)", "https://finance.yahoo.com (DX-Y.NYB, UUP, GLD, TIP, EEM, SPY Telemetry)"]
 image: "/assets/images/posts/macro_dxy_correlation_and_path_202612.png"
-description: "As of early December 2026, the global currency and real-asset complex is governed by a sharp divergence between nominal U.S. dollar strength and anchored..."
+description: "Empirical research and quantitative breakdown: Dollar Surge (DXY 104.84), Anchored Breakevens, and Real-Asset Compression: UUP vs GLD vs TIP vs EEM."
 ---
 
 A surging U.S. dollar usually spells trouble for inflation hedges—unless inflation expectations refuse to budge. Heading into December 2026, resilient U.S. data and hawkish Fed pricing lifted the <strong>U.S. Dollar Index (<code>DXY</code>)</strong> by <code>+5.46%</code> over the past year to <strong><code>104.84</code></strong> (up from its <code>2026-01-27</code> low of <code>96.22</code>), while the <strong>10-Year Breakeven Inflation Rate (<code>T10YIE</code>)</strong> stayed pinned near <strong><code>2.15%</code></strong>. The math hit non-yielding bullion hard: gold (<code>GLD</code>) slipped <code>-13.94%</code> while cash-backed dollar proxy <code>UUP</code> earned <code>+9.87%</code> with a fraction of equity volatility.

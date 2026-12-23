@@ -2,7 +2,7 @@
 layout: post
 title: "[December 2026] US Bond BuyWrite Face-Off: TLTW vs LQDW vs BNDI vs HYGW — Separating Duration & Credit Effects from Pure Option Alpha"
 date: "2026-12-13 18:35:36 +09:00"
-status: RESERVED
+status: PUBLISHED
 platform: markets
 category: Options & Systematic Income
 tags: ["Bond BuyWrite", "TLTW", "LQDW", "BNDI", "HYGW", "TLT", "Fixed Income", "Options Overlay"]
@@ -10,7 +10,7 @@ slug: us-global_group06-covered-call-options
 fact_check_sources: ["https://finance.yahoo.com (Yahoo Finance — TLTW, LQDW, BNDI, HYGW, TLT, HYG, LQD, AGG 1Y daily close and distribution history)", "https://www.sec.gov/edgar (SEC EDGAR — BlackRock iShares and NEOS official prospectuses)"]
 verification_date: "2026-12-10"
 image: "/assets/images/posts/global_group06_bond_buywrite_hold_202612.png"
-description: "Fixed-income investors navigating sticky long-end Treasury yields face a persistent dilemma: long-duration bonds offer asymmetric upside during..."
+description: "Empirical research and quantitative breakdown: [December 2026] US Bond BuyWrite Face-Off: TLTW vs LQDW vs BNDI vs HYGW — Separating Duration & Credit Effects fr"
 ---
 
 > <strong>[Benchmark Alignment Notice · Cross-Credit Fixed Income Roundup]</strong> These four bond-income ETFs span distinct fixed-income segments: <strong>20+ Year Treasuries (TLTW), Investment-Grade Corporates (LQDW), Core Aggregate + SPX Put Spread (BNDI), and High-Yield Corporates (HYGW)</strong>. <strong>TLT is shown strictly as a long-duration Treasury reference</strong>—not a 1:1 underlying for credit or aggregate bond funds.
