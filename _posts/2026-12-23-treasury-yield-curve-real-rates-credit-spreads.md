@@ -16,9 +16,9 @@ description: "An institutional decompilation of US Treasury term premia, 10Y-3M 
 image: "/assets/img/posts/macro_yield_curve_spread_202612_en.png"
 ---
 
-Fixed-income markets serve as the foundational pricing engine for every risk asset. When sovereign term premia shift or short-end policy expectations reprice, the transmission mechanism ripples across equity discount rates, corporate refinancing costs, and systematic volatility regimes. Rather than viewing interest rates through a single headline benchmark, institutional macro allocation decomposes the nominal yield curve into three distinct structural components: short-term monetary policy expectations, real growth-adjusted term premia, and market-implied breakeven inflation.
+When investors ask why equity multiples wobble even without an earnings miss, the answer almost always sits in the bond market. Headline 10-year yields only tell half the story; what actually drives refinancing pressure and cross-asset risk premiums is how that yield breaks down into short-end policy expectations, real growth-adjusted term premia, and market-implied breakeven inflation.
 
-To ground this structural framework in observable market telemetry, we examine one-year empirical performance across five core US fixed-income proxies (`SHY`, `IEF`, `TLT`, `TIP`, and `HYG`) alongside daily US Treasury yield dynamics (`^TNX` and `^IRX`) from December 15, 2025 through December 14, 2026, covering 251 trading days [Source: Yahoo Finance].
+To test how that transmission played out in real portfolios, we tracked five core US fixed-income proxies (<code>SHY</code>, <code>IEF</code>, <code>TLT</code>, <code>TIP</code>, and <code>HYG</code>) alongside daily Treasury benchmarks (<code>^TNX</code> and <code>^IRX</code>) across the 251 trading days from December 15, 2025 through December 14, 2026 [Source: Yahoo Finance].
 
 ---
 

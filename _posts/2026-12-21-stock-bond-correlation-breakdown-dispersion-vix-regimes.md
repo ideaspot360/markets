@@ -13,9 +13,9 @@ description: "Empirical cross-asset microstructure analysis of SPY, RSP, IWM, TL
 image: "/assets/img/posts/tech_cross_asset_dispersion_202612_en.png"
 ---
 
-Traditional institutional multi-asset portfolios rely on two structural assumptions: long-duration Treasuries (`TLT`) act as a negative-correlation shock absorber during equity drawdowns, and market-cap concentration in flagship indices (`SPY`) captures superior risk-adjusted returns. Across the trailing 251 trading days (`2025-12-15` to `2026-12-14`), empirical cross-asset telemetry refuted both assumptions simultaneously.
+For decades, the 60/40 playbook rested on a comforting rule of thumb: when stocks sell off, long-duration Treasuries (<code>TLT</code>) rally to absorb the blow, while cap-weighted indices (<code>SPY</code>) ride the strongest balance sheets higher. Between <code>2025-12-15</code> and <code>2026-12-14</code> (251 trading days), the tape broke both rules at once.
 
-While Cboe's implied volatility architecture recorded sharp regime shifts—with `^VIX` oscillating between a trough of `13.47` and a peak of `35.89` (closing at `24.61`, mean `18.56`)—the 60-day rolling correlation between `SPY` and `TLT` spent most of the year in **positive territory** (peaking at `+0.56`, averaging `+0.31`) [Source: Cboe Volatility & Dispersion Research, Yahoo Finance Cross-Asset Telemetry]. At the same time, intra-index dispersion drove a `+6.74%p` total return spread between equal-weight `RSP` (`+10.30%`) and cap-weighted `SPY` (`+3.56%`).
+Instead of cushioning equity drawdowns, the 60-day rolling correlation between <code>SPY</code> and <code>TLT</code> stayed mostly <strong>positive</strong>—peaking at <code>+0.56</code> and averaging <code>+0.31</code>—even as Cboe <code>^VIX</code> swung from <code>13.47</code> lows to <code>35.89</code> spikes (mean <code>18.56</code>, close <code>24.61</code>) [Source: Cboe Volatility &amp; Dispersion Research, Yahoo Finance Cross-Asset Telemetry]. Meanwhile, broadening leadership handed equal-weight <code>RSP</code> (<code>+10.30%</code>) a <code>+6.74%p</code> advantage over cap-weighted <code>SPY</code> (<code>+3.56%</code>).
 
 ---
 
@@ -42,7 +42,7 @@ The divergence between `RSP` and `SPY` illustrates **dispersion mechanics** in r
 
 ![Stock-Bond Correlation Regime and Cboe VIX Volatility Dynamics](/assets/img/posts/tech_stock_bond_corr_vix_202612_en.png)
 
-As illustrated in the upper panel above, the **60-day rolling return correlation between `SPY` and `TLT`** remained persistently positive from March through October, reaching a maximum of **`+0.56`** (mean `+0.31`). Only in the final weeks of the window did the rolling correlation briefly dip back into negative territory (`-0.18`).
+As illustrated in the upper panel above, the <strong>60-day rolling return correlation between <code>SPY</code> and <code>TLT</code></strong> remained persistently positive from March through October, reaching a maximum of <strong><code>+0.56</code></strong> (mean <code>+0.31</code>). Only in the final weeks of the window did the rolling correlation briefly dip back into negative territory (<code>-0.18</code>).
 
 This structural inversion carries three critical implications for market microstructure and portfolio hedging:
 

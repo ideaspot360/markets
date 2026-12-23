@@ -16,9 +16,9 @@ description: "251-trading-day empirical study comparing Free Cash Flow Yield (CO
 image: "/assets/img/posts/factor_fcf_quality_semis_202612_en.png"
 ---
 
-When capital expenditure cycles accelerate across megacap technology and AI infrastructure, equity investors face a recurring structural choice: pay expanding multiples for cyclical hardware beta, or anchor portfolios in **free cash flow (FCF) yield and balance-sheet durability**. Over the trailing 251 trading days (`2025-12-15` to `2026-12-14`), empirical factor telemetry revealed a decisive divergence between raw sector momentum and risk-adjusted cash-flow compounding.
+Chasing semiconductor beta feels effortless during a runaway AI buildout—until a sharp fourth-quarter drawdown wipes out months of cushion. Over the 251 trading days from <code>2025-12-15</code> to <code>2026-12-14</code>, investors were forced to weigh two very different engines of equity return: cyclical hardware momentum versus disciplined <strong>free cash flow (FCF) yield and balance-sheet durability</strong>.
 
-While semiconductor benchmark `SMH` experienced an `+80%+` mid-year surge followed by a violent Q4 compression to finish at `+17.93%`, fundamental cash-flow screen `SCHD` delivered **`+25.11%`** total return with a **`1.90` Sharpe Ratio**, and FCF-yield flagship `COWZ` returned `+10.15%` (`0.81` Sharpe)—both decisively outperforming `SPY` (`+3.56%`, `0.31` Sharpe) and traditional ROE-quality index `QUAL` (`+4.75%`, `0.40` Sharpe) [Source: Issuer Official Fact Sheets, Yahoo Finance Adjusted Close Telemetry].
+The scoreboard surprised anyone expecting pure tech beta to dominate. While <code>SMH</code> surged over <code>+80%</code> mid-year before giving much of it back to finish at <code>+17.93%</code>, dividend-quality screen <code>SCHD</code> quietly compounded <strong><code>+25.11%</code></strong> with a <strong><code>1.90</code> Sharpe Ratio</strong>, and FCF-yield fund <code>COWZ</code> returned <code>+10.15%</code> (<code>0.81</code> Sharpe)—both clearing <code>SPY</code> (<code>+3.56%</code>, <code>0.31</code> Sharpe) and ROE-based quality benchmark <code>QUAL</code> (<code>+4.75%</code>, <code>0.40</code> Sharpe) [Source: Issuer Official Fact Sheets, Yahoo Finance Adjusted Close Telemetry].
 
 ---
 
@@ -57,7 +57,7 @@ Crucially, **not all "quality" definitions behave identically**:
 
 Three structural findings stand out from the 251-day risk-return distribution:
 
-1. **The Sharpe-Ratio Chasm (`SCHD` `1.90` vs. `SMH` `0.59`)**: Although `SMH` generated `+17.93%` cumulative return, investors endured `48.51%` annualized volatility and a brutal `-40.19%` peak-to-trough drawdown—nearly **six times** `SCHD`'s `-6.87%` drawdown. `SCHD` captured higher cumulative wealth (`+25.11%`) with `12.31%` volatility, delivering `3.2x` the risk-adjusted efficiency of semiconductors.
+1. <strong>The Sharpe-Ratio Chasm (<code>SCHD</code> <code>1.90</code> vs. <code>SMH</code> <code>0.59</code>):</strong> Although <code>SMH</code> generated <code>+17.93%</code> cumulative return, investors endured <code>48.51%</code> annualized volatility and a brutal <code>-40.19%</code> peak-to-trough drawdown—nearly <strong>six times</strong> <code>SCHD</code>'s <code>-6.87%</code> drawdown. <code>SCHD</code> captured higher cumulative wealth (<code>+25.11%</code>) with <code>12.31%</code> volatility, delivering <code>3.2x</code> the risk-adjusted efficiency of semiconductors.
 2. **Valuation Discipline Beat Sector-Neutral Quality (`COWZ` `+10.15%` vs. `QUAL` `+4.75%`)**: Because `COWZ` anchors weights to trailing FCF yield (`0.81` Sharpe, `-8.63%` MDD), it outpaced `QUAL` by `+5.40%p` and `SPY` by `+6.59%p` while maintaining lower volatility (`13.14%` vs. `15.43%`).
 3. **Cap-Weighted Megacap Drag (`SPY` `+3.56%`)**: High-multiple concentration weighed on `SPY` (`0.31` Sharpe) relative to cash-flow-anchored sleeves (`SCHD`, `COWZ`) throughout the Q4 rotation.
 
