@@ -10,6 +10,7 @@ slug: us-global_group05-covered-call-options
 verification_date: "2026-12-07"
 sources: ["REX Shares — FEPI & AIPI Official Prospectuses (rexshares.com)", "YieldMax ETFs — YMAG & YMAX Official Prospectuses (yieldmaxetfs.com)", "Yahoo Finance Daily Close & Distribution Telemetry (2025-12-05 ~ 2026-12-04)"]
 fact_check_sources: ["https://www.sec.gov/edgar (SEC EDGAR Official Fund Prospectuses & N-PORT Filings)", "https://finance.yahoo.com (AIPI, YMAG, YMAX, FEPI, QQQ Daily Telemetry)"]
+image: "/assets/images/posts/global_group05_ai_m7_covered_call_comparison_202612.png"
 ---
 
 > <strong>[Benchmark Alignment Notice · Heterogeneous Thematic &amp; FoF Baskets]</strong> <code>FEPI</code> (equal-weight FANG+), <code>AIPI</code> (AI infrastructure), <code>YMAG</code> (M7 fund-of-funds), and <code>YMAX</code> (60+ single-stock ETF FoF) hold <strong>fundamentally different portfolios</strong>. <strong>QQQ is included solely as a broad tech reference index</strong> to contextualize risk-adjusted income across these distinct structures.

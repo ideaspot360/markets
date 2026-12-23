@@ -24,6 +24,7 @@ fact_check_sources:
   - "https://www.sec.gov/rules/final/34-50103.htm (SEC Regulation SHO: Regulation of Short Sales and Market Maker Bona Fide Hedging Exemptions)"
   - "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2210 (FINRA Rule 2210: Communications with the Public Regarding Options & Structured Derivatives)"
   - "https://www.cboe.com/micro/vix/vixwhite.pdf (Cboe Volatility Index Quantitative Whitepaper & Options Mathematical Foundations)"
+image: "/assets/images/posts/2026-11-17-dealer-gamma-exposure-and-zero-gamma-volatility-triggers.png"
 ---
 
 In market microstructure research, intraday price action is frequently attributed to macroeconomic headlines, yet order-level price trajectory over short horizons remains heavily constrained by the mechanics of derivative hedging.

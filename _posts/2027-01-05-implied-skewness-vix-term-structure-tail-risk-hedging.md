@@ -14,6 +14,7 @@ fact_check_sources:
   - "https://finance.yahoo.com/quote/BTAL/"
   - "https://finance.yahoo.com/quote/SWAN/"
 description: "An empirical microstructure analysis of Cboe SKEW tail-risk pricing, VIX/VIX3M term structure inversions, and the carry-versus-convexity trade-offs across TAIL, BTAL, SWAN, and 90/10 SPY overlays."
+image: "/assets/img/posts/tech_skew_vix_term_structure.png"
 ---
 
 Standard implied-volatility benchmarks such as the Cboe Volatility Index (`^VIX`) measure expected 30-day variance symmetrically, yet equity crash risk is fundamentally asymmetric. Institutional options desks monitor two complementary microstructure gauges to detect crash-protection crowding before and during liquidity shocks: the **Cboe SKEW Index** (`^SKEW`), which prices out-of-the-money (OTM) downside put skew relative to calls, and the **volatility term structure** spanning 9-day (`^VIX9D`), 30-day (`^VIX`), 3-month (`^VIX3M`), and 6-month (`^VIX6M`) horizons.

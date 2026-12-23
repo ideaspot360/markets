@@ -12,6 +12,7 @@ fact_check_sources:
   - "https://www.spglobal.com/spdji/en/indices/equity/sp-500-equal-weight-index/"
   - "https://www.ftserussell.com/products/indices/russell-us"
 description: "An empirical three-year study of cap-weight concentration, equal-weight breadth, and small-cap rate sensitivity across QQQ, SPY, RSP, and IWM using dividend-adjusted daily and weekly returns."
+image: "/assets/img/posts/eq_concentration_cumulative_relative_ratio.png"
 ---
 
 Modern U.S. equities do not behave as a single monolithic asset class. Market-cap weighting concentrates capital in cash-rich mega-cap momentum leaders, equal-weighting systematically rebalances toward the median constituent and mid-cap breadth, and small-cap indices carry heavier domestic cyclicality and refinancing exposure. Understanding how these structural factor tilts behave across dispersion and Treasury yield regimes is essential for institutional equity allocation.

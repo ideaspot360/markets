@@ -24,6 +24,7 @@ fact_check_sources:
   - "https://fred.stlouisfed.org/series/RRPONTSYD (Overnight Reverse Repurchase Agreements - Total Securities Sold By Fed)"
   - "https://fred.stlouisfed.org/series/DFII10 (Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis, Inflation-Indexed)"
   - "https://www.federalreserve.gov/releases/h41 (Federal Reserve Statistical Release H.4.1: Factors Affecting Reserve Balances)"
+image: "/assets/images/posts/2026-11-16-fed-net-liquidity-framework.png"
 ---
 
 In macroeconomic theory, market narrative frequently tracks asset price, but asset price over medium horizons remains anchored to systemic dollar liquidity.

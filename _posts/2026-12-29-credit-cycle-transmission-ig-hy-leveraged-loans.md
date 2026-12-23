@@ -12,6 +12,7 @@ fact_check_sources:
   - "https://www.invesco.com/us/financial-products/etfs/product-detail?audienceType=Investor&ticker=BKLN"
   - "https://finance.yahoo.com/quote/BKLN/"
 description: "An institutional fixed-income macro analysis decomposing corporate duration risk versus credit spread compression across LQD, HYG, JNK, BKLN, IEF, and SHY alongside December 2026 IG/HY OAS and leveraged loan default telemetry."
+image: "/assets/img/posts/macro_credit_cycle_tr_202612_en.png"
 ---
 
 Corporate credit markets sit at the intersection of sovereign interest-rate duration and business-cycle default risk. When investors allocate across **Investment-Grade** (IG) corporate bonds, **High-Yield** (HY) debt, and **Senior Floating-Rate Leveraged Loans**, they are taking distinct exposures to rate sensitivity ($D_{\text{rate}}$) and Option-Adjusted Spread duration ($D_{\text{spread}}$). Under a higher-for-longer Treasury regime where 10-year yields climbed through 2026 while corporate credit spreads remained compressed, decomposing rate risk from pure credit carry proved decisive for total return.

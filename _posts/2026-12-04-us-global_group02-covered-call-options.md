@@ -10,6 +10,7 @@ slug: us-global_group02-covered-call-options
 verification_date: "2026-12-03"
 sources: ["J.P. Morgan Asset Management Official Disclosures (jpmorgan.com)", "NEOS Investments Official Fund Filings (neosfunds.com)", "Goldman Sachs Asset Management Official Disclosures (gs.com)", "Global X ETFs Official Fund Filings (globalxetfs.com)", "Yahoo Finance Daily Close & Distribution Telemetry (2025-12-02 ~ 2026-12-02)"]
 fact_check_sources: ["https://www.sec.gov/edgar (U.S. SEC EDGAR Official Fund Prospectuses & N-PORT Filings)", "https://www.cboe.com (Cboe Global Markets NDX Option Specifications)", "https://finance.yahoo.com (Market Telemetry & Distribution History)"]
+image: "/assets/images/posts/global_group02_nasdaq100_covered_call_comparison_v2.png"
 ---
 
 > <strong>[Benchmark Alignment Notice · Conditional Match]</strong> <code>QQQI</code>, <code>GPIQ</code>, and <code>QYLD</code> track the Nasdaq-100 directly, whereas <strong>JEPQ utilizes an actively selected Nasdaq-100 equity sleeve combined with ELNs</strong>. Readers should view <code>QQQ</code> as the common benchmark while accounting for <code>JEPQ</code>'s active weighting differences.

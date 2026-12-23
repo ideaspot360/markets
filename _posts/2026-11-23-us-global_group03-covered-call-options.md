@@ -24,6 +24,7 @@ fact_check_sources:
   - "https://www.ftportfolios.com (First Trust - KNG S&P 500 Dividend Aristocrats Target Income Specifications)"
   - "https://www.ishares.com (BlackRock iShares - BALI Active Premium Income Structure & Cboe Index Overwrite)"
   - "https://www.cboe.com (Chicago Board Options Exchange - Cboe BuyWrite & Target Income Index Methodologies)"
+image: "/assets/images/posts/us_group03_dividend_growth_covered_call_comparison.png"
 ---
 
 > <strong>[Benchmark Alignment Notice · Multi-Strategy Roundup]</strong> These four funds (<code>DIVO</code>, <code>KNG</code>, <code>BALI</code>, <code>QDVO</code>) employ distinct equity baskets ranging from dividend aristocrats to quant large-caps and tech growth stocks. <strong>SPY and SCHD serve as reference style benchmarks</strong> rather than identical 1:1 underlyings.

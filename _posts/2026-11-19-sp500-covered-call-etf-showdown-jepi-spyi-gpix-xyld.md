@@ -25,6 +25,7 @@ fact_check_sources:
   - "https://www.sec.gov/edgar/browse/?CIK=0001479010 (Goldman Sachs ETF Trust - GPIX SEC Filings)"
   - "https://www.sec.gov/edgar/browse/?CIK=0001432353 (Global X Funds - XYLD SEC Filings)"
   - "https://www.cboe.com/indices/data/bxm/ (Cboe S&P 500 BuyWrite Index Historical Data & Methodology)"
+image: "/assets/images/posts/group01_sp500_covered_call_comparison_v2.png"
 ---
 
 > <strong>[Benchmark Alignment Notice · Conditional Match]</strong> While <code>SPYI</code>, <code>GPIX</code>, and <code>XYLD</code> track the S&amp;P 500 equity basket directly, <strong>JEPI holds an actively managed, low-volatility equity portfolio paired with ELNs</strong>. When comparing against <code>SPY</code>, note that <code>JEPI</code>'s divergence stems from both its active stock selection and its option overlay.

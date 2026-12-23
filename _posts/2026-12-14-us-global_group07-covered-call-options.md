@@ -9,6 +9,7 @@ tags: ["YieldMax", "NVDY", "TSLY", "AMZY", "FBY", "NVDA", "TSLA", "Single Stock 
 slug: us-global_group07-covered-call-options
 fact_check_sources: ["https://finance.yahoo.com (Yahoo Finance — NVDY, TSLY, AMZY, FBY, NVDA, TSLA, AMZN, META 1Y daily close and distribution history)", "https://www.sec.gov/edgar (SEC EDGAR — Tidal Trust II / YieldMax official prospectuses)"]
 verification_date: "2026-12-11"
+image: "/assets/images/posts/global_group07_single_stock_hold_202612.png"
 ---
 
 > <strong>[Benchmark Alignment Notice · Distinct Single-Stock Underlyings]</strong> Each ETF in this group writes synthetic covered calls on a <strong>different single stock</strong> (<code>NVDY</code> on NVDA, <code>TSLY</code> on TSLA, <code>AMZY</code> on AMZN, <code>FBY</code> on META). Any benchmark curves shown serve solely as reference points to illustrate how single-stock volatility drives option income and NAV behavior across different mega-cap names.

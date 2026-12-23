@@ -14,6 +14,7 @@ fact_check_sources:
   - "https://finance.yahoo.com/quote/%5EIRX/"
   - "https://finance.yahoo.com/quote/GLD/"
 description: "An empirical analysis of G7 central bank policy divergence, yen carry-to-risk compression, US Treasury yield regimes, and cross-asset funding transmission across UUP, FXY, FXE, SHY, IEF, TLT, GLD, and SPY."
+image: "/assets/img/posts/macro_carry_fx_divergence_1y.png"
 ---
 
 Even when major central banks move in the same directional cycle, cross-border capital flows respond to **relative rate differentials** and **dollar funding scarcity**, not synchronized headlines. In late 2026, despite the European Central Bank lifting its deposit facility rate to `2.75%` and the Bank of Japan normalizing policy toward `1.50%`, the Federal Reserve's `4.00%–4.25%` target range kept U.S. short-end yields structurally anchored above G7 peers.

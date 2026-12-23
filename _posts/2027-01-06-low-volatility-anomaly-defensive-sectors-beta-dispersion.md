@@ -14,6 +14,7 @@ fact_check_sources:
   - "https://finance.yahoo.com/quote/XLP/"
   - "https://finance.yahoo.com/quote/XLU/"
 description: "An empirical factor study of the low-volatility anomaly across USMV, SPLV, SPHB, XLV, XLP, XLU, QQQ, and SPY over 252 trading days, isolating covariance optimization from bond-proxy rate sensitivity."
+image: "/assets/img/posts/equities_low_vol_anomaly_1y_tr.png"
 ---
 
 Standard Capital Asset Pricing Model (CAPM) theory posits a linear positive relationship between systematic market beta ($\beta_i$) and expected excess returns. Yet five decades of empirical equity factor research have documented the **low-volatility anomaly**: low-beta, low-volatility portfolios consistently compound higher risk-adjusted Sharpe ratios than high-beta benchmarks, largely because institutional leverage constraints and retail lottery-demand overprice high-beta upside convexity.

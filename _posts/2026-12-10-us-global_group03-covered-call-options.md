@@ -10,6 +10,7 @@ slug: us-global_group03-covered-call-options
 verification_date: "2026-12-07"
 sources: ["First Trust / Vest Financial — KNG Official Fund Filings (ftportfolios.com)", "BlackRock iShares — BALI Official Fund Disclosures (ishares.com)", "Amplify ETFs / Capital Wealth Planning — DIVO & QDVO Official Filings (amplifyetfs.com)", "Yahoo Finance Daily Close & Distribution Telemetry (2025-12-05 ~ 2026-12-04)"]
 fact_check_sources: ["https://www.sec.gov/edgar (SEC EDGAR Official Fund Prospectuses & N-PORT Filings)", "https://finance.yahoo.com (KNG, BALI, DIVO, QDVO, SPY Daily Telemetry)"]
+image: "/assets/images/posts/global_group03_dividend_growth_comparison_202612.png"
 ---
 
 > <strong>[Benchmark Alignment Notice · Multi-Strategy Roundup]</strong> These four funds (<code>DIVO</code>, <code>KNG</code>, <code>BALI</code>, <code>QDVO</code>) employ distinct equity baskets ranging from dividend aristocrats to quant large-caps and tech growth stocks. <strong>SPY and SCHD serve as reference style benchmarks</strong> rather than identical 1:1 underlyings.

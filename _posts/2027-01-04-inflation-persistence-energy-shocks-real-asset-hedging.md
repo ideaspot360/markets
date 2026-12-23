@@ -14,6 +14,7 @@ fact_check_sources:
   - "https://finance.yahoo.com/quote/GLD/"
   - "https://www.bls.gov/cpi/"
 description: "An empirical macro analysis of supply-shock CPI inflation (3.7%), elevated 10Y TIPS real yields (~2.80%), anchored breakeven expectations (~2.14%), and real-asset performance across USO, XLE, DBC, STIP, TIP, GLD, and SLV."
+image: "/assets/img/posts/macro_inflation_real_assets_1y_tr.png"
 ---
 
 Not all inflation regimes reward the same real-asset hedges. When inflation is driven by **monetary debasement and collapsing real interest rates**, non-yielding precious metals and long-duration Treasury Inflation-Protected Securities (TIPS) typically lead. Conversely, when inflation stems from **geopolitical energy supply shocks** met by restrictive central-bank policy—leaving headline U.S. CPI at `3.7%` and core CPI at `2.9%` while pushing 10-year TIPS real yields near `2.80%` and anchoring 10-year breakeven inflation around `2.13%–2.14%`—real assets fracture along commodity-carry and real-rate-duration fault lines.

@@ -13,6 +13,7 @@ fact_check_sources:
   - "https://finance.yahoo.com/quote/QQQ/"
   - "https://finance.yahoo.com/quote/MTUM/"
 description: "An empirical microstructure study of realized volatility clustering, VIX/VVIX regimes, CTA inverse-volatility scaling, and a 252-trading-day backtest of 15% volatility-managed portfolios across SPY, QQQ, and MTUM."
+image: "/assets/img/posts/tech_vol_managed_vix_weights_1y.png"
 ---
 
 Modern equity market microstructure is increasingly shaped by systematic risk-budgeting engines. Volatility-control funds, risk-parity books, and trend-following Commodity Trading Advisors (CTAs) allocate capital not on discretionary valuation views, but on **realized volatility clustering**—the well-documented empirical regularity that variance shocks persist over short horizons even when expected returns remain noisy.

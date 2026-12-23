@@ -12,6 +12,7 @@ fact_check_sources:
   - "https://investor.vanguard.com/investment-products/etfs/profile/vig"
   - "https://finance.yahoo.com/quote/SCHD/"
 description: "An empirical factor analysis of momentum crowding and Daniel-Moskowitz crash mechanics versus dividend-growth quality across MTUM, SPMO, SCHD, VIG, DGRO, and SPY over 250 trading days."
+image: "/assets/img/posts/eq_factor_momentum_divgrowth_202612_en.png"
 ---
 
 Cross-sectional equity **momentum**—buying trailing 3-to-12-month winners—has historically ranked among the highest-returning style factors. Yet as Kent Daniel and Tobias Moskowitz formalized in their landmark study *"Momentum Crashes"*, momentum exhibits severe negative skewness: it compounds steadily during low-volatility expansions before suffering abrupt, violent reversals when crowded leadership unwinds or beaten-down laggards stage sharp rebounds [Source: Daniel & Moskowitz / Quantitative Factor Research].

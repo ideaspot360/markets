@@ -13,6 +13,7 @@ fact_check_sources:
   - "https://finance.yahoo.com/quote/RSP/"
   - "https://finance.yahoo.com/quote/%5ETNX/"
 description: "An empirical evaluation of all 11 U.S. GICS Select Sector SPDR ETFs versus cap-weighted SPY and equal-weight RSP over 250 daily return sessions, quantifying cross-sector dispersion, risk-adjusted returns, and realized sensitivity to rising 10-year Treasury yields."
+image: "/assets/img/posts/eq_sector_rotation_tr_mdd.png"
 ---
 
 Headline index returns often mask dramatic cross-sectional rotation beneath the surface of U.S. **equities**. When **cap-weight** benchmarks (`SPY`) concentrate heavily in mega-cap growth franchises, a modest single-digit index gain can coexist with massive **dispersion** across cyclical, defensive, and commodity-linked sectors—fundamentally altering portfolio outcomes depending on whether capital tracks market-cap weights or **equal-weight** **breadth** (`RSP`).

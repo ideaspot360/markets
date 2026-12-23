@@ -26,6 +26,7 @@ fact_check_sources:
   - "https://www.sec.gov/edgar/browse/?CIK=0001432353 (Global X Funds - QYLD SEC Filings)"
   - "https://www.sec.gov/edgar/browse/?CIK=0001067839 (Invesco QQQ Trust, Series 1 - QQQ SEC Filings)"
   - "https://www.cboe.com/indices/data/bxn/ (Cboe Nasdaq-100 BuyWrite Index Historical Data & Methodology)"
+image: "/assets/images/posts/us_group02_nasdaq_covered_call_comparison.png"
 ---
 
 > <strong>[Benchmark Alignment Notice · Conditional Match]</strong> <code>QQQI</code>, <code>GPIQ</code>, and <code>QYLD</code> track the Nasdaq-100 directly, whereas <strong>JEPQ utilizes an actively selected Nasdaq-100 equity sleeve combined with ELNs</strong>. Readers should view <code>QQQ</code> as the common benchmark while accounting for <code>JEPQ</code>'s active weighting differences.

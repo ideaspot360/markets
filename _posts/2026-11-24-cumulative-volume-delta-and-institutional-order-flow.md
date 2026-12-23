@@ -24,6 +24,7 @@ fact_check_sources:
   - "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm (CFTC Commitment of Traders Financial Futures)"
   - "https://www.sec.gov/marketstructure/research.html (SEC Division of Trading and Markets Equity Market Structure Studies)"
   - "https://www.cmegroup.com/trading/equity-index/us-index/e-mini-sandp500.html (CME E-mini S&P 500 ES Contract Specifications)"
+image: "/assets/images/posts/2026-11-22-cvd-order-flow-absorption.png"
 ---
 
 In traditional technical analysis, market participants rely almost exclusively on time-aggregated candlestick charts (OHLCV), treating price action as a continuous series of geometric patterns. However, modern financial electronic markets do not operate on geometry. At the exchange matching engine level—such as CME Globex or Nasdaq TotalView—asset prices move strictly through the dynamic interaction between aggressive market orders and passive limit orders.

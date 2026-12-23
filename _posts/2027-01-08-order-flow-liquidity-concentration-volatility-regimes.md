@@ -13,6 +13,7 @@ fact_check_sources:
   - "https://finance.yahoo.com/quote/QQQ/"
   - "https://finance.yahoo.com/quote/IWM/"
 description: "An empirical examination of U.S. equity market structure, dollar-volume liquidity concentration, Close-Location-Value (CLV) order flow proxies, and Cboe VIX/VIX3M volatility regimes across SPY, QQQ, and IWM."
+image: "/assets/img/posts/ms_order_flow_clv_dollar_vol.png"
 ---
 
 Equity prices do not clear in a frictionless textbook continuum. Between an institutional decision to reallocate risk and the final consolidated tape print sits a multi-layered **market structure** spanning lit exchanges, multilateral Alternative Trading Systems (ATSs), and bilateral non-ATS dealer internalization desks. According to FINRA transparency disclosures and Cboe/Nasdaq market structure research, off-exchange venues have repeatedly captured near or above half of U.S. consolidated equity share volume in recent years, driven primarily by wholesale internalizers handling retail-segmented flow rather than multilateral dark pools alone.

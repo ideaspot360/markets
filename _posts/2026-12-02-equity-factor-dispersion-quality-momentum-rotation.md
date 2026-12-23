@@ -10,6 +10,7 @@ slug: equity-factor-dispersion-quality-momentum-rotation
 verification_date: "2026-12-02"
 sources: ["BlackRock iShares Official Fund Disclosures (ishares.com)", "MSCI USA Factor Index Methodology Specifications", "Yahoo Finance Adjusted Total Return & Volatility Telemetry (2025-12-01 ~ 2026-12-01)"]
 fact_check_sources: ["https://www.sec.gov/edgar (U.S. SEC EDGAR Official Fund Prospectuses & Holdings)", "https://finance.yahoo.com (Adjusted Total Return & Daily Market Telemetry)"]
+image: "/assets/images/posts/2026-12-02-us-equity-factor-dispersion-vlue-qual-mtum-usmv.png"
 ---
 
 Institutional equity factor allocation relies on the premise that systematic risk premia—**Value**, **Quality**, **Momentum**, and **Minimum Volatility**—exhibit low cross-correlation across macroeconomic regimes. While broad capitalization-weighted benchmarks such as the S&P 500 (**SPY**) concentrate exposure in mega-cap growth leaders, single-factor vehicles isolate distinct balance-sheet, valuation, and price-trend characteristics.

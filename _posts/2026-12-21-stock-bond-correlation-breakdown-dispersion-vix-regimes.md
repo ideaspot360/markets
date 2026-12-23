@@ -10,6 +10,7 @@ fact_check_sources:
   - "https://www.cboe.com (Cboe VIX, Dispersion DSPX & Implied Correlation COR1M Research)"
   - "Yahoo Finance Adjusted Close Telemetry: SPY, RSP, IWM, TLT, ^VIX (2025-12-15 ~ 2026-12-14)"
 description: "Empirical cross-asset microstructure analysis of SPY, RSP, IWM, TLT, and Cboe VIX across 251 trading days, examining positive stock-bond correlation (+0.56 peak) and equal-weight breadth outperformance."
+image: "/assets/img/posts/tech_cross_asset_dispersion_202612_en.png"
 ---
 
 Traditional institutional multi-asset portfolios rely on two structural assumptions: long-duration Treasuries (`TLT`) act as a negative-correlation shock absorber during equity drawdowns, and market-cap concentration in flagship indices (`SPY`) captures superior risk-adjusted returns. Across the trailing 251 trading days (`2025-12-15` to `2026-12-14`), empirical cross-asset telemetry refuted both assumptions simultaneously.

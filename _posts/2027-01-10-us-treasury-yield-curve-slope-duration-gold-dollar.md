@@ -13,6 +13,7 @@ fact_check_sources:
   - "https://finance.yahoo.com/quote/%5ETNX/"
   - "https://finance.yahoo.com/quote/%5ETYX/"
 description: "An empirical analysis of the U.S. Treasury yield curve (10Y-3M and 30Y-5Y slopes), bear-flattening dynamics, and realized duration sensitivity across SHY, IEF, TLT, TIP, GLD, and UUP over 250 daily return sessions."
+image: "/assets/img/posts/macro_yield_curve_slope_10y3m.png"
 ---
 
 Few **macro** variables reprice global asset classes as decisively as the level and slope of the U.S. **Treasury** **yield** curve. Short-end bills (`3M`) anchor directly to the **Fed** policy rate and **FOMC** expectations, the intermediate belly (`5Y` to `10Y`) prices growth and **inflation** persistence, and the ultra-long end (`30Y`) absorbs fiscal supply and structural **term premium** compensation.

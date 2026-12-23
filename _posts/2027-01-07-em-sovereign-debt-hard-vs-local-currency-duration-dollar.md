@@ -14,6 +14,7 @@ fact_check_sources:
   - "https://finance.yahoo.com/quote/TLT/"
   - "https://finance.yahoo.com/quote/UUP/"
 description: "An empirical macro decomposition of emerging-market sovereign debt (EMB hard currency vs. EMLC local currency) against US Treasury duration (TLT), corporate credit (LQD, HYG), and dollar liquidity (UUP) over 252 trading days."
+image: "/assets/img/posts/macro_em_debt_1y_tr.png"
 ---
 
 Global fixed-income investors often treat Emerging Market Debt (EMD) as a monolithic high-yield risk sleeve. In reality, **hard-currency sovereign debt** (`EMB`, denominated in U.S. dollars) and **local-currency sovereign debt** (`EMLC`, denominated in domestic EM currencies) carry fundamentally different macroeconomic factor exposures. During a cycle defined by persistent U.S. fiscal deficits, elevated Treasury term premia, and sustained U.S. dollar strength (`UUP` `+12.69%` Total Return, Sharpe `2.10`), separating **U.S. duration sensitivity** from **foreign-exchange carry sensitivity** becomes essential.

@@ -25,23 +25,37 @@ layout: with_sidebar
     {{ content }}
   </div>
 
-  <!-- In-Post Research Note / Disclaimer Box -->
-  <div class="post-disclaimer-box">
-    <h4>📊 Research Disclosure &amp; Data Methodology</h4>
-    <p>
-      This publication is compiled from public empirical datasets including FRED (Federal Reserve Bank of St. Louis), 
-      the Federal Reserve Board, the U.S. Department of the Treasury, SEC EDGAR corporate filings, and publicly available market telemetry. 
-      All charts and flow diagrams feature full support for our <strong>Ultra-Precision Pan &amp; Zoom Engine</strong> (click any image to inspect up to 600% magnification). 
-      While compiled from reliable primary sources, reporting lags, data provider methodologies, or corporate action adjustments may result in minor numerical variances. Readers should independently verify figures against official filings before making capital allocation decisions.
-    </p>
-  </div>
+  <!-- Related Research (Internal Linking / Topic Cluster) -->
+  {% assign related_count = 0 %}
+  {% capture related_items %}
+    {% for rp in site.posts %}
+      {% if rp.url != page.url and rp.category == page.category and related_count < 4 %}
+        <li style="margin-bottom: 8px;">
+          <a href="{{ rp.url | relative_url }}" style="color: var(--link-color); text-decoration: none;">{{ rp.title }}</a>
+          <span style="color: var(--text-muted); font-size: 0.82rem; margin-left: 6px;">({{ rp.date | date: "%Y-%m-%d" }})</span>
+        </li>
+        {% assign related_count = related_count | plus: 1 %}
+      {% endif %}
+    {% endfor %}
+  {% endcapture %}
+  {% if related_count > 0 %}
+  <section class="related-posts" style="margin-top: 36px; padding: 20px 24px; border: 1px solid var(--border-color); background: var(--card-bg); border-radius: 8px;">
+    <h3 style="margin: 0 0 12px 0; font-size: 1.05rem;">Related {{ page.category | default: "Research" }}</h3>
+    <ul style="margin: 0; padding-left: 18px;">
+      {{ related_items }}
+    </ul>
+  </section>
+  {% endif %}
 
-  <!-- Author E-E-A-T Box -->
-  <div class="author-eeat-box">
-    <h4>About {{ site.author.name }}</h4>
-    <p>
-      {{ site.author.bio }}
-    </p>
+  <!-- Author E-E-A-T Box (no duplicate legal disclaimer) -->
+  <div class="author-eeat-box" style="display: flex; align-items: center; gap: 16px; margin-top: 24px;">
+    <img src="{{ '/assets/images/author.png' | relative_url }}" alt="{{ site.author.name }}" width="52" height="52" style="border-radius: 50%; flex-shrink: 0;">
+    <div>
+      <h4 style="margin: 0 0 4px 0;">{{ page.author | default: site.author.name }}</h4>
+      <p style="margin: 0; font-size: 0.92rem; color: var(--text-muted);">
+        {{ site.author.bio }} <a href="{{ '/contact' | relative_url }}" style="color: var(--link-color);">Contact &amp; Corrections</a>
+      </p>
+    </div>
   </div>
 
   {% if page.tags %}

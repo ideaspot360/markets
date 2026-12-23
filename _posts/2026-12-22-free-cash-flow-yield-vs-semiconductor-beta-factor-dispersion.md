@@ -13,6 +13,7 @@ fact_check_sources:
   - "https://www.vaneck.com/us/en/investments/semiconductor-etf-smh/ (VanEck Semiconductor ETF SMH)"
   - "Yahoo Finance Adjusted Close Telemetry (2025-12-15 ~ 2026-12-14)"
 description: "251-trading-day empirical study comparing Free Cash Flow Yield (COWZ), Dividend Quality (SCHD), Balance-Sheet Quality (QUAL), and Semiconductor Beta (SMH) against SPY."
+image: "/assets/img/posts/factor_fcf_quality_semis_202612_en.png"
 ---
 
 When capital expenditure cycles accelerate across megacap technology and AI infrastructure, equity investors face a recurring structural choice: pay expanding multiples for cyclical hardware beta, or anchor portfolios in **free cash flow (FCF) yield and balance-sheet durability**. Over the trailing 251 trading days (`2025-12-15` to `2026-12-14`), empirical factor telemetry revealed a decisive divergence between raw sector momentum and risk-adjusted cash-flow compounding.

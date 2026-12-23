@@ -15,6 +15,7 @@ fact_check_sources:
   - "https://finance.yahoo.com/quote/%5EVIX3M/"
   - "https://finance.yahoo.com/quote/%5EVIX6M/"
 description: "An empirical analysis of the four-tenor Cboe volatility term structure (VIX9D, VIX, VIX3M, VIX6M), forward implied volatility extraction, inversion frequencies, and conditional forward S&P 500 returns across contango and backwardation regimes."
+image: "/assets/img/posts/ms_vix_term_structure_4tenor_curve.png"
 ---
 
 Reading headline `^VIX` in isolation tells institutional desks very little about *how* options markets are pricing risk across time. A `VIX` print of `22` during a smooth upward-sloping **contango** curve represents a fundamentally different **market structure** regime than a `VIX` print of `22` during an acute front-end **backwardation** spike driven by **dealer positioning** and short-**gamma** hedging demand.

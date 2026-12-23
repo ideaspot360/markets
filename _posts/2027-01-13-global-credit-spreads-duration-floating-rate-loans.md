@@ -14,6 +14,7 @@ fact_check_sources:
   - "https://finance.yahoo.com/quote/LQD/"
   - "https://finance.yahoo.com/quote/EMB/"
 description: "An empirical analysis of U.S. high-yield (HYG, JNK), investment-grade (LQD), floating-rate senior loans (BKLN), and emerging-market USD sovereign debt (EMB) versus Treasuries (SHY, IEF) during a +84.1 bps rise in the 10-year Treasury yield."
+image: "/assets/img/posts/macro_credit_spectrum_tr_duration.png"
 ---
 
 Fixed-income investors rarely face a single monolithic **macro** risk factor. Every corporate and sovereign bond return reflects the interaction of at least two distinct engines: **sovereign-rate duration** (sensitivity to U.S. **Treasury** **yield** shifts and **term premium** repricing) and **credit spread** risk (compensation for default probability, downgrade migration, and market **liquidity** shocks).

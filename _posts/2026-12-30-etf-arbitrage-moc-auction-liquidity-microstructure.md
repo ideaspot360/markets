@@ -12,6 +12,7 @@ fact_check_sources:
   - "https://www.ici.org/"
   - "https://finance.yahoo.com/quote/SPY/"
 description: "An institutional market microstructure analysis of Authorized Participant (AP) ETF arbitrage, 4:00 PM ET Market-on-Close (MOC) auction liquidity concentration, Amihud illiquidity ratios, and Close-to-Close versus Parkinson intraday volatility across SPY, QQQ, IWM, HYG, and LQD."
+image: "/assets/img/posts/mkt_struct_etf_liquidity_vol_202612_en.png"
 ---
 
 Modern US equity liquidity is increasingly bifurcated between continuous intraday trading and the single-price **4:00 PM ET Closing Auction**. As global ETF assets expanded toward the `$16–$19 trillion` tier across 2025–2026, passive index vehicles and **Authorized Participants** (APs) became structurally bound to official exchange closing prints to minimize benchmark tracking error [Source: ICI / NYSE / Nasdaq]. Consequently, closing auctions on primary exchanges routinely capture roughly `10%` or more of total consolidated daily volume through **Market-on-Close** (MOC), Limit-on-Close (LOC), and D-Order liquidity pools.

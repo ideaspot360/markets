@@ -15,6 +15,7 @@ fact_check_sources:
   - "https://finance.yahoo.com/quote/%5EVXD/"
   - "https://finance.yahoo.com/quote/%5EVVIX/"
 description: "An empirical analysis of the forward 21-day Volatility Risk Premium (VRP) and variance spread across S&P 500 (^VIX), Nasdaq-100 (^VXN), and Dow Jones (^VXD), conditioned on Cboe VVIX volatility-of-volatility regimes."
+image: "/assets/img/posts/ms_cross_index_vrp_vix_vxn_vxd.png"
 ---
 
 Implied **volatility** indices such as Cboe's `^VIX`, `^VXN`, and `^VXD` are routinely quoted as headline "fear gauges," yet in institutional **market structure** they serve a more precise economic function: they represent the model-free market price of 30-day forward variance. When asset managers hedge equity portfolios against systemic drawdowns, persistent demand for out-of-the-money (OTM) protective options pushes implied variance structurally above the realized variance that subsequently occurs.

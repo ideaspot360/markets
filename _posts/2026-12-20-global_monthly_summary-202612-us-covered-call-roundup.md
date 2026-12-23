@@ -13,6 +13,7 @@ fact_check_sources:
   - "https://www.yieldmaxetfs.com (AMZY, YBIT, AMDY Official Disclosures)"
   - "Yahoo Finance Historical Close & Dividend Ledger (2025-12-15 ~ 2026-12-14)"
 description: "December 2026 comprehensive summary of all 12 US covered call groups (48 tickers), comparing group champions across Cash Hold, Reinvest TR, distribution yield, and drawdown."
+image: "/assets/img/posts/global_monthly_summary_202612_returns_en.png"
 ---
 
 <div class="notice-box" style="background: rgba(56, 189, 248, 0.12); border-left: 4px solid #38BDF8; padding: 16px 20px; border-radius: 8px; margin-bottom: 24px;">

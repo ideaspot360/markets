@@ -10,6 +10,7 @@ slug: dollar-strength-gold-and-breakeven-inflation
 verification_date: "2026-12-03"
 sources: ["Federal Reserve Bank of St. Louis (FRED) — 10-Year & 5-Year Breakeven Inflation (T10YIE, T5YIE)", "ICE Futures U.S. — U.S. Dollar Index (DXY) Spot & Futures Specifications", "Yahoo Finance Daily Close & Adjusted Total Return Telemetry (2025-12-01 ~ 2026-12-02)"]
 fact_check_sources: ["https://fred.stlouisfed.org (FRED T10YIE & T5YIE Breakeven Inflation Series)", "https://finance.yahoo.com (DX-Y.NYB, UUP, GLD, TIP, EEM, SPY Telemetry)"]
+image: "/assets/images/posts/macro_dxy_correlation_and_path_202612.png"
 ---
 
 As of early December 2026, the global currency and real-asset complex is governed by a sharp divergence between **nominal U.S. dollar strength** and **anchored long-term inflation expectations**. Driven by resilient U.S. labor and manufacturing indicators alongside hawkish Federal Reserve pricing ahead of the December FOMC meeting, the **U.S. Dollar Index (`DXY`)** has climbed `+5.46%` over the past year to **`104.84`**—up from its `2026-01-27` trough of `96.22`. Crucially, however, the **10-Year Breakeven Inflation Rate (`T10YIE`)** remains anchored near **`2.15%`**, compressing physical gold (`GLD`, `-13.94%`) while propelling cash-backed dollar exposure (`UUP`, `+9.87%`) to equity-like returns with a fraction of equity volatility.

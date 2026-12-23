@@ -14,6 +14,7 @@ fact_check_sources:
   - "https://finance.yahoo.com/quote/XLE/"
   - "https://finance.yahoo.com/quote/XLK/"
 description: "An empirical analysis of total shareholder yield (dividends, net share buybacks, and debt reduction) and free cash flow yield across SYLD, COWZ, PKW, SCHD, SPY, XLE, XLI, and XLK over 252 trading days."
+image: "/assets/img/posts/equities_shareholder_yield_1y_tr.png"
 ---
 
 While trailing 12-month S&P 500 share repurchases have exceeded `$1.1 trillion`—representing roughly `60%` of total corporate cash returned to shareholders alongside a `1.1%–1.2%` baseline dividend yield—gross buyback headlines often mask a critical capital-allocation distinction. Not all repurchases create value: buybacks funded by balance-sheet leverage or offset by heavy stock-based compensation dilute organic equity returns, whereas repurchases anchored by **high free cash flow (FCF) yield** and **net debt paydown** compound per-share intrinsic value.

@@ -10,6 +10,7 @@ slug: equal-weight-vs-cap-weight-breadth-rotation
 verification_date: "2026-12-03"
 sources: ["Invesco ETFs — RSP Official Fund Disclosures & Equal-Weight Methodology (invesco.com)", "State Street SPDR — SPY Official Fund Disclosures (ssga.com)", "iShares by BlackRock & Direxion — IWM and QQQE Official Fund Disclosures", "Yahoo Finance Adjusted Total Return Telemetry (2025-12-01 ~ 2026-12-02)"]
 fact_check_sources: ["https://www.invesco.com (RSP S&P 500 Equal Weight ETF Prospectus)", "https://www.ssga.com (SPY S&P 500 Cap-Weighted ETF Disclosures)", "https://finance.yahoo.com (SPY, RSP, QQQ, QQQE, IWM Adjusted Close Telemetry)"]
+image: "/assets/images/posts/equities_breadth_total_return_202612.png"
 ---
 
 Entering December 2026, the S&P 500 (`SPY`) remains historically top-heavy: roughly **37% to 39.8%** (`~38%` average) of its total market capitalization sits in just its **top 10 holdings**, with Information Technology and Communication Services driving nearly half of index variance. When index leadership narrows to a handful of mega-caps, cap-weighted benchmarks carry acute idiosyncratic concentration risk. Over the 253 trading days from December 1, 2025 to December 2, 2026, **market breadth rotation** reversed that concentration trade: equal-weight (`RSP`, `QQQE`) and small-cap (`IWM`) indices decisively outperformed both `SPY` and `QQQ` on an absolute and risk-adjusted basis.

@@ -9,6 +9,7 @@ tags: ["BTCI", "MSTY", "CONY", "YBIT", "Bitcoin", "MSTR", "COIN", "Crypto ETF", 
 slug: us-global_group08-covered-call-options
 fact_check_sources: ["https://finance.yahoo.com (Yahoo Finance — BTCI, MSTY, CONY, YBIT, IBIT, MSTR, COIN 1Y daily close and distribution history)", "https://www.sec.gov/edgar (SEC EDGAR — NEOS and Tidal Trust II / YieldMax official prospectuses)"]
 verification_date: "2026-12-11"
+image: "/assets/images/posts/global_group08_crypto_income_hold_202612.png"
 ---
 
 > <strong>[Benchmark Alignment Notice · Heterogeneous Crypto Underlyings]</strong> This crypto-income roundup spans different underlying exposures: <strong>BTCI and YBIT reference spot Bitcoin (IBIT), MSTY tracks MSTR, and CONY tracks COIN</strong>. Reference curves (<code>IBIT</code>/<code>MSTR</code>) are provided as gauges for crypto beta rather than a uniform 1:1 underlying.

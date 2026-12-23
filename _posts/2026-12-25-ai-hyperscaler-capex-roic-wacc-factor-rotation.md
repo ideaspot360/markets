@@ -12,6 +12,7 @@ fact_check_sources:
   - "https://finance.yahoo.com/quote/MSFT/"
   - "https://finance.yahoo.com/quote/VLUE/"
 description: "An institutional balance-sheet analysis of the 2026 AI hyperscaler CapEx cycle, ROIC-versus-WACC economic spread compression, depreciation lags, and 1-year factor dispersion across MSFT, AMZN, GOOGL, META, NVDA, VLUE, QUAL, USMV, and SPY."
+image: "/assets/img/posts/eq_factor_hyperscaler_dispersion_202612_en.png"
 ---
 
 For over a decade, the largest US technology platforms operated as asset-light compounding engines, converting high-margin software and digital advertising revenues into abundant **Free Cash Flow** (FCF) with minimal physical capital intensity. Over the 2025–2026 cycle, however, the race to deploy large-scale artificial intelligence compute clusters has structurally transformed those balance sheets. Combined annual cash capital expenditures across the Big Four hyperscalers—**Microsoft** (`MSFT`), **Amazon** (`AMZN`), **Alphabet** (`GOOGL`), and **Meta Platforms** (`META`)—have approached **`$730 billion`** as firms fund GPU clusters, custom silicon, data center real estate, and dedicated power infrastructure [Source: SEC Filings / Industry CapEx Telemetry].

@@ -26,6 +26,7 @@ fact_check_sources:
   - "https://investor.atmeta.com/investor-news/press-release-details/2024/Meta-Reports-Third-Quarter-2024-Results/ (Meta Platforms FY2024/FY2025 Infrastructure Capital Outlay Guidance)"
   - "https://ir.aboutamazon.com/quarterly-results/default.aspx (Amazon.com Inc. Q3 2024 Cash Flow & AWS Capital Investments Disclosures)"
   - "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2210 (FINRA Rule 2210 Communications with the Public: Institutional Equity Research Standards)"
+image: "/assets/images/posts/2026-11-20-hyperscaler-ai-capex-roic-wacc-decompilation.png"
 ---
 
 The secular valuation premium enjoyed by megacap technology over the past decade was underpinned by a distinctive financial model: asset-light software monopolies generating gross margins exceeding 70%, minimal capital intensity, and operating cash flow (CFO) conversion rates into unencumbered free cash flow (FCF) near 80%.

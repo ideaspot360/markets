@@ -12,6 +12,7 @@ fact_check_sources:
   - "https://finance.yahoo.com/quote/%5EVIX/"
   - "https://finance.yahoo.com/quote/SPY/"
 description: "An institutional microstructure analysis of Cboe SPX 0DTE option dominance, Black-Scholes gamma singularity, dealer delta-hedging feedback loops, and empirical implied-versus-realized volatility regimes across SPY, QQQ, VIX, VIX3M, and VVIX."
+image: "/assets/img/posts/mkt_struct_iv_rv_vrp_202612_en.png"
 ---
 
 Modern US equity index price discovery is no longer governed solely by fundamental cash-flow discounting or passive ETF inflows. Across intraday and multi-week horizons, options market makers—commonly referred to as dealers—exert mechanical influence over realized volatility through continuous delta-hedging. As zero-days-to-expiration (`0DTE`) contracts expanded from a tactical institutional hedge into the dominant share of S&P 500 derivatives volume, the feedback loop between **implied volatility** (IV), **realized volatility** (RV), and **dealer gamma exposure** (GEX) has become a primary determinant of market microstructure.

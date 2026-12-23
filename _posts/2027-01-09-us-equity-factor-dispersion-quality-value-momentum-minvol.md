@@ -14,6 +14,7 @@ fact_check_sources:
   - "https://finance.yahoo.com/quote/USMV/"
   - "https://finance.yahoo.com/quote/SIZE/"
 description: "An empirical analysis of U.S. equity factor dispersion across MSCI USA single-factor ETFs (QUAL, MTUM, VLUE, USMV, SIZE) versus cap-weighted SPY and equal-weight RSP over 250 daily return sessions."
+image: "/assets/img/posts/eq_factor_dispersion_cumulative_tr.png"
 ---
 
 Broad cap-weighted benchmarks compress dozens of competing corporate fundamentals, balance-sheet profiles, and **valuation** cycles into a single headline number. When macro **dispersion** widens, however, individual **equities** style **factor** exposures can diverge dramatically from the parent index—rewarding diversified multi-factor construction while punishing concentrated single-factor bets.

@@ -10,6 +10,7 @@ fact_check_sources:
   - "https://www.yieldmaxetfs.com (AMDY, GOOY, APLY, MSFO Official Fund Disclosures)"
   - "Yahoo Finance Historical Close & Dividend Ledger (2025-12-15 ~ 2026-12-14)"
 description: "251-trading-day evaluation of YieldMax single-stock synthetic covered call ETFs (AMDY, GOOY, APLY, MSFO) against QQQ following their transition to 52x weekly distributions."
+image: "/assets/img/posts/global_group12_singlestock_hold_202612_en.png"
 ---
 
 <div class="notice-box" style="background: rgba(56, 189, 248, 0.12); border-left: 4px solid #38BDF8; padding: 16px 20px; border-radius: 8px; margin-bottom: 24px;">

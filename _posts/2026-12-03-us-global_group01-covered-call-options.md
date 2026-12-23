@@ -10,6 +10,7 @@ slug: us-global_group01-covered-call-options
 verification_date: "2026-12-02"
 sources: ["J.P. Morgan Asset Management Official Disclosures (jpmorgan.com)", "NEOS Investments Official Fund Filings (neosfunds.com)", "Goldman Sachs Asset Management Official Disclosures (gs.com)", "Global X ETFs Official Fund Filings (globalxetfs.com)", "Yahoo Finance Daily Close & Distribution Telemetry (2025-12-01 ~ 2026-12-01)"]
 fact_check_sources: ["https://www.sec.gov/edgar (U.S. SEC EDGAR Official Fund Prospectuses & N-PORT Filings)", "https://www.cboe.com (Cboe Global Markets S&P 500 Option Specifications)", "https://finance.yahoo.com (Market Telemetry & Distribution History)"]
+image: "/assets/images/posts/global_group01_sp500_covered_call_comparison_v2.png"
 ---
 
 > <strong>[Benchmark Alignment Notice · Conditional Match]</strong> While <code>SPYI</code>, <code>GPIX</code>, and <code>XYLD</code> track the S&amp;P 500 equity basket directly, <strong>JEPI holds an actively managed, low-volatility equity portfolio paired with ELNs</strong>. When comparing against <code>SPY</code>, note that <code>JEPI</code>'s divergence stems from both its active stock selection and its option overlay.

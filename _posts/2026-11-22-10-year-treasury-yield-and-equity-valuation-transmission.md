@@ -24,6 +24,7 @@ fact_check_sources:
   - "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve (U.S. Treasury Daily Yield Curve Rates)"
   - "https://www.spglobal.com/spdji/en/indices/equity/sp-500 (S&P 500 Index Earnings and Multiple Fundamentals)"
   - "https://www.federalreserve.gov/releases/z1/ (Federal Reserve Financial Accounts of the United States - Z.1 Release)"
+image: "/assets/images/posts/2026-11-21-treasury-yield-equity-transmission.png"
 ---
 
 Across modern capital markets, the 10-Year U.S. Treasury note represents the foundational risk-free discount rate against which all financial assets are priced. Over the past four decades, institutional allocators grew accustomed to a structural secular decline in sovereign bond yields, which culminated in the Zero Interest Rate Policy (ZIRP) era. During that multi-year regime, nominal 10-year yields below 2.0% justified equity valuation multiples expanding well beyond historical norms.

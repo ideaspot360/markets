@@ -13,6 +13,7 @@ fact_check_sources:
   - "https://www.globalxetfs.com/funds/djia/"
   - "Yahoo Finance Historical Close & Dividend Ledger (2025-12-15 ~ 2026-12-11)"
 description: "Empirical 250-trading-day comparison of ISPY, QYLG, XYLG, and DJIA against SPY, examining year-end distribution mechanics, cash-hold vs. reinvested total return, and Sharpe efficiency."
+image: "/assets/img/posts/global_group10_us_50pct_overwrite_hold_202612_en.png"
 ---
 
 <div class="notice-box" style="background: rgba(56, 189, 248, 0.12); border-left: 4px solid #38BDF8; padding: 16px 20px; border-radius: 8px; margin-bottom: 24px;">

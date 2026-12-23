@@ -9,6 +9,7 @@ tags: ["RYLD", "IWMI", "RDTE", "IWMY", "IWM", "Russell 2000", "Small Cap", "0DTE
 slug: us-global_group09-covered-call-options
 fact_check_sources: ["https://finance.yahoo.com (Yahoo Finance — RYLD, IWMI, RDTE, IWMY, IWM 1Y daily close and distribution history)", "https://www.sec.gov/edgar (SEC EDGAR — Global X, NEOS, Roundhill, and Defiance official prospectuses)"]
 verification_date: "2026-12-11"
+image: "/assets/images/posts/global_group09_russell_income_hold_202612.png"
 ---
 
 > <strong>[Benchmark Alignment Notice · Full Underlying Match]</strong> All four ETFs analyzed here (<code>RYLD</code>, <code>IWMI</code>, <code>RDTE</code>, <code>IWMY</code>) share the exact same underlying exposure: the <strong>Russell 2000 Index</strong>. Performance differences relative to the benchmark (<code>IWM</code>) directly reflect variations in option tenor (monthly vs. 0DTE/weekly) and overwrite structure rather than portfolio composition.

@@ -10,6 +10,7 @@ slug: vix-term-structure-vrp-and-volatility-drag
 verification_date: "2026-12-03"
 sources: ["Cboe Global Markets — VIX & VIX3M Index Specifications (cboe.com)", "Volatility Shares — SVIX Prospectus & Net Expense Ratio Disclosures (volatilityshares.com)", "ProShares — VIXY Prospectus & S&P 500 VIX Short-Term Futures Index (proshares.com)", "Yahoo Finance Daily Close & Adjusted Return Telemetry (2025-12-01 ~ 2026-12-02)"]
 fact_check_sources: ["https://www.cboe.com (Cboe VIX, VIX3M, and VVIX Volatility Index Specifications)", "https://www.sec.gov/edgar (SEC EDGAR S-1 / Prospectus Filings for SVIX and VIXY)", "https://finance.yahoo.com (^VIX, ^VIX3M, ^VVIX, SPY, SVIX, VIXY Telemetry)"]
+image: "/assets/images/posts/tech_vix_term_structure_ratio_202612.png"
 ---
 
 While equity-index charts measure price direction, the **Cboe VIX futures complex** measures the market's real-time pricing of variance across time horizons. Comparing the 30-day **Cboe Volatility Index (`^VIX`)** against the 93-day **Cboe 3-Month Volatility Index (`^VIX3M`)** exposes whether institutional hedgers are paying a normal term premium for future uncertainty (**contango**) or scrambling for immediate crash protection (**backwardation**). Over the 253 common trading days from December 1, 2025 to December 2, 2026, this structural distinction governed both the **Volatility Risk Premium (VRP)** and the stark divergence between `SPY` (`+9.78%`), `SVIX` (`+2.62%`), and `VIXY` (`-41.44%`).

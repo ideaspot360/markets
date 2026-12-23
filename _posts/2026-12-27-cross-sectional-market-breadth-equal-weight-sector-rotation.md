@@ -12,6 +12,7 @@ fact_check_sources:
   - "https://finance.yahoo.com/quote/RSP/"
   - "https://finance.yahoo.com/quote/SPY/"
 description: "An institutional market structure analysis of S&P 500 top-10 concentration, Herfindahl-Hirschman Index (HHI) weighting mechanics, RSP/SPY and QQQE/QQQ breadth ratios, and 1-year US sector leadership rotation."
+image: "/assets/img/posts/mkt_struct_breadth_ratios_202612_en.png"
 ---
 
 Headline equity indices frequently mask internal market fragility or broadening participation beneath the surface. Because standard benchmarks such as the S&P 500 (`SPY`) and Nasdaq-100 (`QQQ`) weight constituents by float-adjusted market capitalization, their daily trajectory is heavily governed by a narrow tier of mega-cap leaders—with the top 10 holdings in the S&P 500 accounting for roughly **`36% to 38%`** of total index weight [Source: S&P Dow Jones Indices / Market Structure Telemetry]. By contrast, equal-weight benchmarks (`RSP` and `QQQE`) reset every constituent to a uniform baseline weight (`~0.2%` per stock in `RSP`, `<3%` across the top 10) at quarterly rebalances.

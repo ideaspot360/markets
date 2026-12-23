@@ -13,6 +13,7 @@ fact_check_sources:
   - "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
   - "https://www.ishares.com/us/products/239454/ishares-20-year-treasury-bond-etf"
 description: "An institutional decompilation of US Treasury term premia, 10Y-3M and 10Y-2Y curve dynamics, TIPS real yield anchoring, breakeven inflation, and high-yield credit spread transmission across fixed-income regimes."
+image: "/assets/img/posts/macro_yield_curve_spread_202612_en.png"
 ---
 
 Fixed-income markets serve as the foundational pricing engine for every risk asset. When sovereign term premia shift or short-end policy expectations reprice, the transmission mechanism ripples across equity discount rates, corporate refinancing costs, and systematic volatility regimes. Rather than viewing interest rates through a single headline benchmark, institutional macro allocation decomposes the nominal yield curve into three distinct structural components: short-term monetary policy expectations, real growth-adjusted term premia, and market-implied breakeven inflation.

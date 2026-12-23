@@ -11,6 +11,7 @@ fact_check_sources:
   - "https://kraneshares.com/klip/ (KraneShares KLIP Fact Sheet)"
   - "Yahoo Finance Historical Close & Dividend Ledger (2025-12-15 ~ 2026-12-14)"
 description: "251-trading-day empirical study of GLDI, SLVO, USOI, and KLIP vs. GLD, analyzing UBS ETN credit structure, oil volatility capture (+43.45% TR), and silver's -12.29%p reverse compounding drag."
+image: "/assets/img/posts/global_group11_commodities_hold_202612_en.png"
 ---
 
 <div class="notice-box" style="background: rgba(56, 189, 248, 0.12); border-left: 4px solid #38BDF8; padding: 16px 20px; border-radius: 8px; margin-bottom: 24px;">
