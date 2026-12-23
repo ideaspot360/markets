@@ -19,9 +19,9 @@ image: "/assets/img/posts/global_group11_commodities_hold_202612_en.png"
   This roundup groups four unrelated asset classes—<strong>Gold (<code>GLDI</code>), Silver (<code>SLVO</code>), Crude Oil (<code>USOI</code>), and China Internet (<code>KLIP</code>)</strong>. <code>GLD</code> appears strictly as a commodity reference marker; the goal is to compare volatility-harvesting mechanics across non-equity and alternative sleeves rather than 1:1 benchmark tracking.
 </div>
 
-Monetizing implied volatility on non-yielding physical commodities and high-beta offshore equities represents one of the highest-yielding corners of the listed option-income market. Unlike standard equity buy-write ETFs, however, the three commodity products in this cohort—`GLDI`, `SLVO`, and `USOI`—are structured as **UBS ETRACS Exchange-Traded Notes (ETNs)** rather than 1940-Act ETFs, introducing issuer credit exposure alongside severe path-dependent NAV erosion when underlying volatility turns negative.
+Selling calls on gold, silver, oil, or volatile China internet stocks sounds like an easy income hack—until you look under the hood. Unlike plain-vanilla equity buy-write ETFs, <code>GLDI</code>, <code>SLVO</code>, and <code>USOI</code> are <strong>UBS ETRACS Exchange-Traded Notes (ETNs)</strong>, not 1940-Act ETFs. That means you take on issuer credit risk on top of steep path-dependent NAV erosion when the underlying stalls or falls.
 
-Across the trailing 251 trading days (`2025-12-15` to `2026-12-14`), this cohort produced one of the sharpest performance divergences in our 2026 coverage universe: a `+43.45%` reinvested total return in `USOI` contrasted with a `-22.72%` reinvested loss in `SLVO`.
+Between <code>2025-12-15</code> and <code>2026-12-14</code> (251 trading days), the spread inside this single cohort was dramatic: <code>USOI</code> climbed <code>+43.45%</code> on a reinvested total-return basis, while <code>SLVO</code> dropped <code>-22.72%</code>.
 
 ---
 

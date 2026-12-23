@@ -18,9 +18,9 @@ image: "/assets/img/posts/global_group12_singlestock_hold_202612_en.png"
   These four funds track distinct single equities (<strong>AMD, GOOGL, AAPL, MSFT</strong>). <strong><code>QQQ</code> is displayed strictly as a broad tech reference benchmark</strong>, not a 1:1 underlying asset; individual ETF outcomes heavily depend on each underlying stock's idiosyncratic price path.
 </div>
 
-Single-stock synthetic covered call ETFs collateralize U.S. Treasury bills to establish synthetic long exposure via FLEX options while writing short-dated OTM calls on individual megacap names. Throughout 2026, YieldMax transitioned `AMDY`, `GOOY`, `APLY`, and `MSFO` onto a **52-week distribution cadence**, accelerating both cash-flow velocity and path-dependent compounding effects.
+YieldMax's single-stock covered call ETFs skip owning the underlying shares altogether: they hold Treasury bills as collateral, build a synthetic long position with FLEX options, and sell short-dated OTM calls on top. Once <code>AMDY</code>, <code>GOOY</code>, <code>APLY</code>, and <code>MSFO</code> moved to a <strong>52-week payout cadence</strong> in 2026, distributions arrived far more often—and path dependency began biting faster too.
 
-Over the trailing 251 trading days (`2025-12-15` to `2026-12-14`), these four funds demonstrated how dramatically single-stock idiosyncratic volatility governs option-income survival—from `+70.85%` reinvested total return in `AMDY` to `-11.36%` in `GOOY`.
+Across the 251 trading days from <code>2025-12-15</code> to <code>2026-12-14</code>, the gap between winners and laggards was impossible to ignore: <code>AMDY</code> delivered <code>+70.85%</code> reinvested total return while <code>GOOY</code> finished at <code>-11.36%</code>.
 
 ---
 
