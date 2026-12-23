@@ -90,8 +90,8 @@ To isolate true option-overlay alpha from duration and credit differences, the t
 
 ## Related Internal Research
 
-- [[December 2026] Big Tech M7 & AI Income ETFs Showdown: AIPI vs YMAG vs YMAX vs FEPI — Direct Holdings vs Synthetic Fund-of-Funds](/options%20&%20systematic%20income/2026/12/12/us-global_group05-covered-call-options.html)
-- [[December 2026] Mega-Cap Single-Stock Derivatives: NVDY vs TSLY vs AMZY vs FBY — NAV Decay and Reverse Compounding Math](/options%20&%20systematic%20income/2026/12/14/us-global_group07-covered-call-options.html)
+- [December 2026 Big Tech M7 & AI Income ETFs Showdown: AIPI vs YMAG vs YMAX vs FEPI — Direct Holdings vs Synthetic Fund-of-Funds](/options%20&%20systematic%20income/2026/12/12/us-global_group05-covered-call-options.html)
+- [December 2026 Mega-Cap Single-Stock Derivatives: NVDY vs TSLY vs AMZY vs FBY — NAV Decay and Reverse Compounding Math](/options%20&%20systematic%20income/2026/12/14/us-global_group07-covered-call-options.html)
 
 
 ## References & Primary Sources

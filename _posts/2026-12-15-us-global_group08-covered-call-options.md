@@ -83,8 +83,8 @@ Over the 251-trading-day crypto drawdown window from **December 11, 2025 to Dece
 
 ## Related Internal Research
 
-- [[December 2026] Mega-Cap Single-Stock Derivatives: NVDY vs TSLY vs AMZY vs FBY — NAV Decay and Reverse Compounding Math](/options%20&%20systematic%20income/2026/12/14/us-global_group07-covered-call-options.html)
-- [[December 2026] Small-Cap High-Income Duel: RYLD vs IWMI vs RDTE vs IWMY — Russell 2000 Volatility Harvest](/options%20&%20systematic%20income/2026/12/16/us-global_group09-covered-call-options.html)
+- [December 2026 Mega-Cap Single-Stock Derivatives: NVDY vs TSLY vs AMZY vs FBY — NAV Decay and Reverse Compounding Math](/options%20&%20systematic%20income/2026/12/14/us-global_group07-covered-call-options.html)
+- [December 2026 Small-Cap High-Income Duel: RYLD vs IWMI vs RDTE vs IWMY — Russell 2000 Volatility Harvest](/options%20&%20systematic%20income/2026/12/16/us-global_group09-covered-call-options.html)
 
 
 ## References & Primary Sources

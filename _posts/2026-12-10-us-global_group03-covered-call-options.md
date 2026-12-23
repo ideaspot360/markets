@@ -75,8 +75,8 @@ Over the 251 synchronized trading days from December 5, 2025 to December 4, 2026
 
 ## Related Internal Research
 
-- [[December 2026] Nasdaq-100 Covered Call Titans Showdown: QYLD vs GPIQ vs QQQI vs JEPQ — 100% ATM vs Dynamic Overwrite vs ELN](/options%20&%20systematic%20income/2026/12/04/us-global_group02-covered-call-options.html)
-- [[December 2026] 0DTE Ultra-Yield Covered Calls Showdown: XDTE vs WDTE vs QDTE vs QQQY — Overnight Beta vs NAV Erosion](/options%20&%20systematic%20income/2026/12/11/us-global_group04-covered-call-options.html)
+- [December 2026 Nasdaq-100 Covered Call Titans Showdown: QYLD vs GPIQ vs QQQI vs JEPQ — 100% ATM vs Dynamic Overwrite vs ELN](/options%20&%20systematic%20income/2026/12/04/us-global_group02-covered-call-options.html)
+- [December 2026 0DTE Ultra-Yield Covered Calls Showdown: XDTE vs WDTE vs QDTE vs QQQY — Overnight Beta vs NAV Erosion](/options%20&%20systematic%20income/2026/12/11/us-global_group04-covered-call-options.html)
 
 
 ## References & Primary Sources

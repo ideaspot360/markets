@@ -82,8 +82,8 @@ Under 100% ex-dividend reinvestment, all four covered call ETFs posted a minor n
 
 ## Related Internal Research
 
-- [[December 2026] S&P 500 Covered Call Flagships Showdown: GPIX vs SPYI vs XYLD vs JEPI — Dynamic Overwrite vs ELN](/options%20&%20systematic%20income/2026/12/03/us-global_group01-covered-call-options.html)
-- [[December 2026] Dividend Growth Covered Calls Showdown: KNG vs BALI vs DIVO vs QDVO — Aristocrats vs Tactical Single-Stock Overwrite](/options%20&%20systematic%20income/2026/12/10/us-global_group03-covered-call-options.html)
+- [December 2026 S&P 500 Covered Call Flagships Showdown: GPIX vs SPYI vs XYLD vs JEPI — Dynamic Overwrite vs ELN](/options%20&%20systematic%20income/2026/12/03/us-global_group01-covered-call-options.html)
+- [December 2026 Dividend Growth Covered Calls Showdown: KNG vs BALI vs DIVO vs QDVO — Aristocrats vs Tactical Single-Stock Overwrite](/options%20&%20systematic%20income/2026/12/10/us-global_group03-covered-call-options.html)
 
 
 ## References & Official Data Sources

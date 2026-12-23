@@ -83,8 +83,8 @@ Over the 250-trading-day window from **December 11, 2025 to December 9, 2026**, 
 
 ## Related Internal Research
 
-- [[December 2026] US Bond BuyWrite Face-Off: TLTW vs LQDW vs BNDI vs HYGW — Separating Duration & Credit Effects from Pure Option Alpha](/options%20&%20systematic%20income/2026/12/13/us-global_group06-covered-call-options.html)
-- [[December 2026] Crypto-Equity & Bitcoin Hyper-Income: BTCI vs MSTY vs CONY vs YBIT — Bear-Market Reverse Compounding Stress Test](/options%20&%20systematic%20income/2026/12/15/us-global_group08-covered-call-options.html)
+- [December 2026 US Bond BuyWrite Face-Off: TLTW vs LQDW vs BNDI vs HYGW — Separating Duration & Credit Effects from Pure Option Alpha](/options%20&%20systematic%20income/2026/12/13/us-global_group06-covered-call-options.html)
+- [December 2026 Crypto-Equity & Bitcoin Hyper-Income: BTCI vs MSTY vs CONY vs YBIT — Bear-Market Reverse Compounding Stress Test](/options%20&%20systematic%20income/2026/12/15/us-global_group08-covered-call-options.html)
 
 
 ## References & Primary Sources

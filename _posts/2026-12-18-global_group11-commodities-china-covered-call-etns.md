@@ -90,8 +90,8 @@ Reinvesting ultra-high distributions into a falling NAV proved catastrophic for 
 
 ## Related Internal Research
 
-- [[December 2026] 50% Growth vs. Daily Overwrite Covered Calls: ISPY vs QYLG vs XYLG vs DJIA — Dec 30 Distribution Distortion & Risk-Adjusted Total Return](/options%20&%20systematic%20income/2026/12/17/global_group10-us-50pct-growth-daily-overwrite-etfs.html)
-- [[December 2026] Single-Stock Synthetic Covered Calls: AMDY vs GOOY vs APLY vs MSFO — Weekly Payouts, Volatility Capture & Reverse Compounding](/options%20&%20systematic%20income/2026/12/19/global_group12-singlestock-covered-call-etfs.html)
+- [December 2026 50% Growth vs. Daily Overwrite Covered Calls: ISPY vs QYLG vs XYLG vs DJIA — Dec 30 Distribution Distortion & Risk-Adjusted Total Return](/options%20&%20systematic%20income/2026/12/17/global_group10-us-50pct-growth-daily-overwrite-etfs.html)
+- [December 2026 Single-Stock Synthetic Covered Calls: AMDY vs GOOY vs APLY vs MSFO — Weekly Payouts, Volatility Capture & Reverse Compounding](/options%20&%20systematic%20income/2026/12/19/global_group12-singlestock-covered-call-etfs.html)
 
 
 <div class="legal-disclaimer post-disclaimer">

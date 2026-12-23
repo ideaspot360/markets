@@ -67,8 +67,8 @@ Concluding our December 2026 series across `global_group01` through `global_grou
 
 ## Related Internal Research
 
-- [[December 2026] Single-Stock Synthetic Covered Calls: AMDY vs GOOY vs APLY vs MSFO — Weekly Payouts, Volatility Capture & Reverse Compounding](/options%20&%20systematic%20income/2026/12/19/global_group12-singlestock-covered-call-etfs.html)
-- [[December 2026] Real Assets & China Covered Call Showdown: GLDI vs SLVO vs USOI vs KLIP — ETN Credit Risk & Reverse Compounding Drag](/options%20&%20systematic%20income/2026/12/18/global_group11-commodities-china-covered-call-etns.html)
+- [December 2026 Single-Stock Synthetic Covered Calls: AMDY vs GOOY vs APLY vs MSFO — Weekly Payouts, Volatility Capture & Reverse Compounding](/options%20&%20systematic%20income/2026/12/19/global_group12-singlestock-covered-call-etfs.html)
+- [December 2026 Real Assets & China Covered Call Showdown: GLDI vs SLVO vs USOI vs KLIP — ETN Credit Risk & Reverse Compounding Drag](/options%20&%20systematic%20income/2026/12/18/global_group11-commodities-china-covered-call-etns.html)
 
 
 <div class="legal-disclaimer post-disclaimer">

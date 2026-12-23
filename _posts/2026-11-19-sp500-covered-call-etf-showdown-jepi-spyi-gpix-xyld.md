@@ -237,8 +237,8 @@ For wealth managers, family offices, and individual income allocators, the empir
 
 ## Related Internal Research
 
-- [[November 2026] Nasdaq-100 Tech Titans Showdown: JEPQ vs QQQI vs GPIQ vs QYLD](/options%20&%20systematic%20income/2026/11/21/us-global_group02-covered-call-options.html)
-- [[November 2026] Dividend Growth Meets Covered Calls: DIVO vs KNG vs BALI vs QDVO — Capital Preservation vs Maximum Yield](/options%20&%20systematic%20income/2026/11/23/us-global_group03-covered-call-options.html)
+- [November 2026 Nasdaq-100 Tech Titans Showdown: JEPQ vs QQQI vs GPIQ vs QYLD](/options%20&%20systematic%20income/2026/11/21/us-global_group02-covered-call-options.html)
+- [November 2026 Dividend Growth Meets Covered Calls: DIVO vs KNG vs BALI vs QDVO — Capital Preservation vs Maximum Yield](/options%20&%20systematic%20income/2026/11/23/us-global_group03-covered-call-options.html)
 
 
 <div class="legal-disclaimer post-disclaimer">

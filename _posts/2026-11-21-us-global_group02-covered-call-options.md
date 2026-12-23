@@ -183,8 +183,8 @@ Based on 1-year empirical evidence across varying market states:
 
 ## Related Internal Research
 
-- [[November 2026] S&P 500 Covered Call Showdown: JEPI vs SPYI vs GPIX vs XYLD — Did Tactical Overwrite Beat the Index?](/options%20&%20systematic%20income/2026/11/19/sp500-covered-call-etf-showdown-jepi-spyi-gpix-xyld.html)
-- [[November 2026] Dividend Growth Meets Covered Calls: DIVO vs KNG vs BALI vs QDVO — Capital Preservation vs Maximum Yield](/options%20&%20systematic%20income/2026/11/23/us-global_group03-covered-call-options.html)
+- [November 2026 S&P 500 Covered Call Showdown: JEPI vs SPYI vs GPIX vs XYLD — Did Tactical Overwrite Beat the Index?](/options%20&%20systematic%20income/2026/11/19/sp500-covered-call-etf-showdown-jepi-spyi-gpix-xyld.html)
+- [November 2026 Dividend Growth Meets Covered Calls: DIVO vs KNG vs BALI vs QDVO — Capital Preservation vs Maximum Yield](/options%20&%20systematic%20income/2026/11/23/us-global_group03-covered-call-options.html)
 
 
 <div class="legal-disclaimer post-disclaimer">

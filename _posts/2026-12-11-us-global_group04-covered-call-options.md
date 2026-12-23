@@ -77,8 +77,8 @@ Over the 251 synchronized trading days from December 5, 2025 to December 4, 2026
 
 ## Related Internal Research
 
-- [[December 2026] Dividend Growth Covered Calls Showdown: KNG vs BALI vs DIVO vs QDVO — Aristocrats vs Tactical Single-Stock Overwrite](/options%20&%20systematic%20income/2026/12/10/us-global_group03-covered-call-options.html)
-- [[December 2026] Big Tech M7 & AI Income ETFs Showdown: AIPI vs YMAG vs YMAX vs FEPI — Direct Holdings vs Synthetic Fund-of-Funds](/options%20&%20systematic%20income/2026/12/12/us-global_group05-covered-call-options.html)
+- [December 2026 Dividend Growth Covered Calls Showdown: KNG vs BALI vs DIVO vs QDVO — Aristocrats vs Tactical Single-Stock Overwrite](/options%20&%20systematic%20income/2026/12/10/us-global_group03-covered-call-options.html)
+- [December 2026 Big Tech M7 & AI Income ETFs Showdown: AIPI vs YMAG vs YMAX vs FEPI — Direct Holdings vs Synthetic Fund-of-Funds](/options%20&%20systematic%20income/2026/12/12/us-global_group05-covered-call-options.html)
 
 
 ## References & Primary Sources

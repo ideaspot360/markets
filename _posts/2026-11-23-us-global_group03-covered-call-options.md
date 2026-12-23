@@ -183,8 +183,8 @@ Based on empirical evidence across the 2025–2026 cycle:
 
 ## Related Internal Research
 
-- [[November 2026] Nasdaq-100 Tech Titans Showdown: JEPQ vs QQQI vs GPIQ vs QYLD](/options%20&%20systematic%20income/2026/11/21/us-global_group02-covered-call-options.html)
-- [[December 2026] S&P 500 Covered Call Flagships Showdown: GPIX vs SPYI vs XYLD vs JEPI — Dynamic Overwrite vs ELN](/options%20&%20systematic%20income/2026/12/03/us-global_group01-covered-call-options.html)
+- [November 2026 Nasdaq-100 Tech Titans Showdown: JEPQ vs QQQI vs GPIQ vs QYLD](/options%20&%20systematic%20income/2026/11/21/us-global_group02-covered-call-options.html)
+- [December 2026 S&P 500 Covered Call Flagships Showdown: GPIX vs SPYI vs XYLD vs JEPI — Dynamic Overwrite vs ELN](/options%20&%20systematic%20income/2026/12/03/us-global_group01-covered-call-options.html)
 
 
 <div class="legal-disclaimer post-disclaimer">

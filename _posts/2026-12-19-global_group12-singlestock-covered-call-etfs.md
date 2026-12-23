@@ -90,8 +90,8 @@ Weekly reinvestment amplified divergence across the four names:
 
 ## Related Internal Research
 
-- [[December 2026] Real Assets & China Covered Call Showdown: GLDI vs SLVO vs USOI vs KLIP — ETN Credit Risk & Reverse Compounding Drag](/options%20&%20systematic%20income/2026/12/18/global_group11-commodities-china-covered-call-etns.html)
-- [[December 2026 Monthly Roundup] All 12 US Covered Call Groups (48 ETFs/ETNs) Ranked: Yield, Drawdown & Total Return](/options%20&%20systematic%20income/2026/12/20/global_monthly_summary-202612-us-covered-call-roundup.html)
+- [December 2026 Real Assets & China Covered Call Showdown: GLDI vs SLVO vs USOI vs KLIP — ETN Credit Risk & Reverse Compounding Drag](/options%20&%20systematic%20income/2026/12/18/global_group11-commodities-china-covered-call-etns.html)
+- [December 2026 Monthly Roundup All 12 US Covered Call Groups (48 ETFs/ETNs) Ranked: Yield, Drawdown & Total Return](/options%20&%20systematic%20income/2026/12/20/global_monthly_summary-202612-us-covered-call-roundup.html)
 
 
 <div class="legal-disclaimer post-disclaimer">

@@ -89,8 +89,8 @@ Because the S&P 500 experienced a positive net upward trend over the 252-day win
 
 ## Related Internal Research
 
-- [[November 2026] Dividend Growth Meets Covered Calls: DIVO vs KNG vs BALI vs QDVO — Capital Preservation vs Maximum Yield](/options%20&%20systematic%20income/2026/11/23/us-global_group03-covered-call-options.html)
-- [[December 2026] Nasdaq-100 Covered Call Titans Showdown: QYLD vs GPIQ vs QQQI vs JEPQ — 100% ATM vs Dynamic Overwrite vs ELN](/options%20&%20systematic%20income/2026/12/04/us-global_group02-covered-call-options.html)
+- [November 2026 Dividend Growth Meets Covered Calls: DIVO vs KNG vs BALI vs QDVO — Capital Preservation vs Maximum Yield](/options%20&%20systematic%20income/2026/11/23/us-global_group03-covered-call-options.html)
+- [December 2026 Nasdaq-100 Covered Call Titans Showdown: QYLD vs GPIQ vs QQQI vs JEPQ — 100% ATM vs Dynamic Overwrite vs ELN](/options%20&%20systematic%20income/2026/12/04/us-global_group02-covered-call-options.html)
 
 
 ## References & Official Data Sources

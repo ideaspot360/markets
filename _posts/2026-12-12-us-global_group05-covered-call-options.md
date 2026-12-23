@@ -75,8 +75,8 @@ Over the 251 synchronized trading days from December 5, 2025 to December 4, 2026
 
 ## Related Internal Research
 
-- [[December 2026] 0DTE Ultra-Yield Covered Calls Showdown: XDTE vs WDTE vs QDTE vs QQQY — Overnight Beta vs NAV Erosion](/options%20&%20systematic%20income/2026/12/11/us-global_group04-covered-call-options.html)
-- [[December 2026] US Bond BuyWrite Face-Off: TLTW vs LQDW vs BNDI vs HYGW — Separating Duration & Credit Effects from Pure Option Alpha](/options%20&%20systematic%20income/2026/12/13/us-global_group06-covered-call-options.html)
+- [December 2026 0DTE Ultra-Yield Covered Calls Showdown: XDTE vs WDTE vs QDTE vs QQQY — Overnight Beta vs NAV Erosion](/options%20&%20systematic%20income/2026/12/11/us-global_group04-covered-call-options.html)
+- [December 2026 US Bond BuyWrite Face-Off: TLTW vs LQDW vs BNDI vs HYGW — Separating Duration & Credit Effects from Pure Option Alpha](/options%20&%20systematic%20income/2026/12/13/us-global_group06-covered-call-options.html)
 
 
 ## References & Primary Sources
