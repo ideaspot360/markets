@@ -15,9 +15,9 @@ description: "An institutional microstructure analysis of Cboe SPX 0DTE option d
 image: "/assets/img/posts/mkt_struct_iv_rv_vrp_202612_en.png"
 ---
 
-Modern US equity index price discovery is no longer governed solely by fundamental cash-flow discounting or passive ETF inflows. Across intraday and multi-week horizons, options market makers—commonly referred to as dealers—exert mechanical influence over realized volatility through continuous delta-hedging. As zero-days-to-expiration (`0DTE`) contracts expanded from a tactical institutional hedge into the dominant share of S&P 500 derivatives volume, the feedback loop between **implied volatility** (IV), **realized volatility** (RV), and **dealer gamma exposure** (GEX) has become a primary determinant of market microstructure.
+Zero-days-to-expiration (<code>0DTE</code>) options didn't just add volume—they reshaped how the S&amp;P 500 trades intraday. Whenever dealers continuously delta-hedge massive short-dated books, <strong>implied volatility</strong> (IV), <strong>realized volatility</strong> (RV), and <strong>dealer gamma exposure</strong> (GEX) lock into a feedback loop.
 
-To quantify how these structural forces manifest in observable market regimes, we examine 251 trading days of aligned daily telemetry across US equity benchmarks (`SPY`, `QQQ`, `IWM`) and Cboe volatility indices (`^VIX`, `^VIX3M`, `^VVIX`) from December 15, 2025 through December 14, 2026 [Source: Yahoo Finance], alongside official Cboe 0DTE volume share disclosures.
+Using 251 aligned sessions (December 15, 2025 through December 14, 2026) across <code>SPY</code>, <code>QQQ</code>, <code>IWM</code>, <code>^VIX</code>, <code>^VIX3M</code>, and <code>^VVIX</code> [Source: Yahoo Finance] alongside official Cboe 0DTE volume disclosures, we map where that loop calms prices down and where it snaps back.
 
 ---
 

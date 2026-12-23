@@ -15,9 +15,9 @@ description: "An institutional fixed-income macro analysis decomposing corporate
 image: "/assets/img/posts/macro_credit_cycle_tr_202612_en.png"
 ---
 
-Corporate credit markets sit at the intersection of sovereign interest-rate duration and business-cycle default risk. When investors allocate across **Investment-Grade** (IG) corporate bonds, **High-Yield** (HY) debt, and **Senior Floating-Rate Leveraged Loans**, they are taking distinct exposures to rate sensitivity ($D_{\text{rate}}$) and Option-Adjusted Spread duration ($D_{\text{spread}}$). Under a higher-for-longer Treasury regime where 10-year yields climbed through 2026 while corporate credit spreads remained compressed, decomposing rate risk from pure credit carry proved decisive for total return.
+Buying <strong>Investment-Grade</strong> (IG), <strong>High-Yield</strong> (HY), or <strong>Senior Floating-Rate Loans</strong> means placing very different bets on rate duration ($D_{\text{rate}}$) versus spread duration ($D_{\text{spread}}$). Through 2026, that split decided everything: 10-year yields climbed while spreads stayed tight.
 
-As of December 2026, the **ICE BofA US Corporate IG OAS** hovered near **`95 to 99 bp`** (`0.95%–0.99%`), while the **High Yield OAS** traded in a **`376 to 385 bp`** (`3.76%–3.85%`) corridor alongside trailing 12-month US leveraged loan default rates around **`3.0% to 4.5%`** [Source: ICE BofA / Fitch / J.P. Morgan]. Below, we evaluate how those spread dynamics transmitted across six fixed-income ETF benchmarks (`BKLN`, `SHY`, `JNK`, `HYG`, `IEF`, `LQD`) over the 251 trading days from December 16, 2025 through December 15, 2026 [Source: Yahoo Finance].
+As of December 2026, <strong>ICE BofA US Corporate IG OAS</strong> hovered near <strong><code>95 to 99 bp</code></strong> (<code>0.95%–0.99%</code>) and <strong>High Yield OAS</strong> sat around <strong><code>376 to 385 bp</code></strong> (<code>3.76%–3.85%</code>), alongside trailing 12-month leveraged loan defaults near <strong><code>3.0% to 4.5%</code></strong> [Source: ICE BofA / Fitch / J.P. Morgan]. Below, we track how that played out across <code>BKLN</code>, <code>SHY</code>, <code>JNK</code>, <code>HYG</code>, <code>IEF</code>, and <code>LQD</code> over 251 sessions (December 16, 2025 through December 15, 2026) [Source: Yahoo Finance].
 
 ---
 

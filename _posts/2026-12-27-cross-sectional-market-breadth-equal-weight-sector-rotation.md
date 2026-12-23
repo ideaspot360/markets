@@ -15,9 +15,9 @@ description: "An institutional market structure analysis of S&P 500 top-10 conce
 image: "/assets/img/posts/mkt_struct_breadth_ratios_202612_en.png"
 ---
 
-Headline equity indices frequently mask internal market fragility or broadening participation beneath the surface. Because standard benchmarks such as the S&P 500 (`SPY`) and Nasdaq-100 (`QQQ`) weight constituents by float-adjusted market capitalization, their daily trajectory is heavily governed by a narrow tier of mega-cap leaders—with the top 10 holdings in the S&P 500 accounting for roughly **`36% to 38%`** of total index weight [Source: S&P Dow Jones Indices / Market Structure Telemetry]. By contrast, equal-weight benchmarks (`RSP` and `QQQE`) reset every constituent to a uniform baseline weight (`~0.2%` per stock in `RSP`, `<3%` across the top 10) at quarterly rebalances.
+With roughly <strong><code>36% to 38%</code></strong> of the S&amp;P 500 parked in its top 10 stocks [Source: S&amp;P Dow Jones Indices / Market Structure Telemetry], the headline index moves more like a mega-cap basket than a 500-company market. Equal-weight peers (<code>RSP</code>, <code>QQQE</code>) reset every stock quarterly—keeping <code>RSP</code> near <code>~0.2%</code> per name and under <code>3%</code> across the top 10.
 
-Tracking the relative ratio between equal-weight and cap-weight indices provides an objective, continuous measure of **cross-sectional market breadth**. Below, we formalize index concentration math and examine 251 trading days of empirical data from December 15, 2025 through December 14, 2026 across `RSP`, `SPY`, `QQQE`, `QQQ`, and five core US sector ETFs (`XLE`, `XLF`, `XLU`, `XLK`, `XLV`) [Source: Yahoo Finance].
+Tracking the equal-weight-to-cap-weight ratio turns <strong>market breadth</strong> into a hard number. Here are 251 sessions (December 15, 2025 through December 14, 2026) across <code>RSP</code>, <code>SPY</code>, <code>QQQE</code>, <code>QQQ</code>, and five core sectors (<code>XLE</code>, <code>XLF</code>, <code>XLU</code>, <code>XLK</code>, <code>XLV</code>) [Source: Yahoo Finance].
 
 ---
 

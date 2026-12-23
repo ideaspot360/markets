@@ -15,9 +15,9 @@ description: "An institutional macro analysis of US Dollar Index (DXY) strength 
 image: "/assets/img/posts/macro_fx_dxy_usdjpy_202612_en.png"
 ---
 
-The US dollar functions as the primary funding and settlement currency of the global financial system. When the **US Dollar Index** (`DXY`) breaks higher on diverging central bank policy expectations, dollar-denominated liquidity tightens instantaneously across sovereign debt markets, emerging-market balance sheets, and physical commodity pricing. Over the 2025–2026 macro cycle, persistent US inflation near `3.7%` year-on-year and a Federal Funds target range of `4.00%–4.25%` have reinforced wide sovereign rate differentials, propelling `DXY` from `98.15` to **`106.03`** (`+8.03%`) by mid-December 2026 [Source: Yahoo Finance / Macro Policy Telemetry].
+When the <strong>US Dollar Index</strong> (<code>DXY</code>) breaks higher, global liquidity tightens almost immediately—hitting emerging-market balance sheets, foreign currencies, and commodity prices in sequence. With U.S. inflation near <code>3.7%</code> YoY and the Fed range at <code>4.00%–4.25%</code>, <code>DXY</code> climbed from <code>98.15</code> to <strong><code>106.03</code></strong> (<code>+8.03%</code>) by mid-December 2026 [Source: Yahoo Finance / Macro Policy Telemetry].
 
-To isolate how dollar liquidity regimes transmit across global currencies, commodities, and international equities, we examine 251 trading days of empirical market data from December 15, 2025 through December 14, 2026 across six macro ETF proxies (`UUP`, `GLD`, `USO`, `EEM`, `FXE`, `FXY`) alongside daily spot FX benchmarks (`DX-Y.NYB`, `USDJPY=X`, `EURUSD=X`) [Source: Yahoo Finance].
+Below, we trace that dollar shock across 251 sessions (December 15, 2025 through December 14, 2026) using <code>UUP</code>, <code>GLD</code>, <code>USO</code>, <code>EEM</code>, <code>FXE</code>, <code>FXY</code>, and spot FX benchmarks (<code>DX-Y.NYB</code>, <code>USDJPY=X</code>, <code>EURUSD=X</code>) [Source: Yahoo Finance].
 
 ---
 

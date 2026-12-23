@@ -16,9 +16,9 @@ description: "An empirical microstructure study of realized volatility clusterin
 image: "/assets/img/posts/tech_vol_managed_vix_weights_1y.png"
 ---
 
-Modern equity market microstructure is increasingly shaped by systematic risk-budgeting engines. Volatility-control funds, risk-parity books, and trend-following Commodity Trading Advisors (CTAs) allocate capital not on discretionary valuation views, but on **realized volatility clustering**—the well-documented empirical regularity that variance shocks persist over short horizons even when expected returns remain noisy.
+Volatility-control funds, risk-parity sleeves, and CTAs do not buy or sell because a P/E ratio looks cheap. They resize automatically around <strong>realized volatility clustering</strong>—because turbulent weeks tend to breed more turbulent weeks.
 
-Across the 252-trading-day empirical window from **2025-12-17 to 2026-12-17**, implied equity volatility (`^VIX`) ranged from `13.47` to `35.89` (mean `18.65`), while volatility-of-volatility (`^VVIX`) surged as high as `140.44` (mean `99.21`) during sharp deleveraging waves in March–April and November 2026. Evaluating a canonical `15%` target-volatility rule across `SPY`, `QQQ`, and the MSCI USA Momentum Factor (`MTUM`) reveals both the dramatic left-tail drawdown compression of systematic de-risking (`MTUM` MDD cut from `-30.03%` to `-15.91%`) and the hidden **leverage whipsaw drag** when upside caps are lifted to `150%`.
+Between <strong>2025-12-17 and 2026-12-17</strong> (252 sessions), <code>^VIX</code> swung from <code>13.47</code> to <code>35.89</code> (mean <code>18.65</code>) and <code>^VVIX</code> hit <code>140.44</code> (mean <code>99.21</code>). Running a standard <code>15%</code> target-vol rule across <code>SPY</code>, <code>QQQ</code>, and <code>MTUM</code> slashed <code>MTUM</code>'s drawdown from <code>-30.03%</code> to <code>-15.91%</code>—while exposing the hidden <strong>leverage whipsaw drag</strong> whenever upside exposure pushes up to <code>150%</code>.
 
 ---
 

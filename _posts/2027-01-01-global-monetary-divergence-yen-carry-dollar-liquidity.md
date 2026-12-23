@@ -17,9 +17,9 @@ description: "An empirical analysis of G7 central bank policy divergence, yen ca
 image: "/assets/img/posts/macro_carry_fx_divergence_1y.png"
 ---
 
-Even when major central banks move in the same directional cycle, cross-border capital flows respond to **relative rate differentials** and **dollar funding scarcity**, not synchronized headlines. In late 2026, despite the European Central Bank lifting its deposit facility rate to `2.75%` and the Bank of Japan normalizing policy toward `1.50%`, the Federal Reserve's `4.00%–4.25%` target range kept U.S. short-end yields structurally anchored above G7 peers.
+Global capital chases <strong>rate spreads and dollar funding scarcity</strong>, not central-bank press conferences. Even after the ECB lifted its deposit rate to <code>2.75%</code> and the BOJ pushed toward <code>1.50%</code>, a Fed range of <code>4.00%–4.25%</code> kept U.S. short yields firmly on top.
 
-Across the 1-year empirical window from **2025-12-17 to 2026-12-16**, that policy-rate spread propelled the Invesco DB US Dollar Index Bullish Fund (`UUP`) to a **`+12.81%` Total Return** (`+9.08%` spot price appreciation plus `+3.73` percentage points of embedded dollar carry interest) with just `5.75%` annualized volatility and a `2.14` Sharpe ratio. Meanwhile, yen (`FXY`, `-4.35%`) and euro (`FXE`, `-8.33%`) exposures suffered sustained depreciation, while non-yielding real assets such as gold (`GLD`, `-16.08%`) absorbed severe duration and opportunity-cost compression.
+Over the year from <strong>2025-12-17 to 2026-12-16</strong>, that gap drove <code>UUP</code> to <strong><code>+12.81%</code> Total Return</strong> (<code>+9.08%</code> spot plus <code>+3.73 pp</code> carry) with only <code>5.75%</code> volatility (Sharpe <code>2.14</code>). Meanwhile, yen (<code>FXY</code>, <code>-4.35%</code>), euro (<code>FXE</code>, <code>-8.33%</code>), and gold (<code>GLD</code>, <code>-16.08%</code>) all felt the squeeze.
 
 ---
 

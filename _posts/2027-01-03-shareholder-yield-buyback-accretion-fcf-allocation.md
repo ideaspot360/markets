@@ -17,9 +17,9 @@ description: "An empirical analysis of total shareholder yield (dividends, net s
 image: "/assets/img/posts/equities_shareholder_yield_1y_tr.png"
 ---
 
-While trailing 12-month S&P 500 share repurchases have exceeded `$1.1 trillion`—representing roughly `60%` of total corporate cash returned to shareholders alongside a `1.1%–1.2%` baseline dividend yield—gross buyback headlines often mask a critical capital-allocation distinction. Not all repurchases create value: buybacks funded by balance-sheet leverage or offset by heavy stock-based compensation dilute organic equity returns, whereas repurchases anchored by **high free cash flow (FCF) yield** and **net debt paydown** compound per-share intrinsic value.
+S&amp;P 500 share buybacks topped <code>$1.1 trillion</code> over the trailing 12 months—roughly <code>60%</code> of total cash returned alongside a <code>1.1%–1.2%</code> dividend yield—yet headline buyback totals hide a huge trap. Repurchases funded with debt or swallowed by stock-based compensation barely move the needle, while buybacks backed by <strong>free cash flow (FCF) yield</strong> and <strong>net debt reduction</strong> actually compound per-share value.
 
-Across the 252-trading-day empirical window from **2025-12-17 to 2026-12-17**, U.S. factor and sector sleeves demonstrated why **cash-flow quality** outperformed naive buyback screens. While the S&P 500 (`SPY`) delivered `+8.27%` Total Return (`TR`), holistic cash-return strategies—`SCHD` (`+26.06%` TR, Sharpe `1.93`), `SYLD` (`+13.34%` TR, Sharpe `0.94`), and `COWZ` (`+11.01%` TR, Sharpe `0.85`)—all outperformed `SPY` with lower or comparable volatility, even as pure net-share-reduction tracker `PKW` lagged at `+4.10%` TR.
+From <strong>2025-12-17 to 2026-12-17</strong> (252 sessions), cash-flow discipline beat pure buyback screens handily: <code>SCHD</code> (<code>+26.06%</code> TR, Sharpe <code>1.93</code>), <code>SYLD</code> (<code>+13.34%</code>, Sharpe <code>0.94</code>), and <code>COWZ</code> (<code>+11.01%</code>, Sharpe <code>0.85</code>) all cleared <code>SPY</code> (<code>+8.27%</code> TR), while share-count tracker <code>PKW</code> trailed at <code>+4.10%</code>.
 
 ---
 

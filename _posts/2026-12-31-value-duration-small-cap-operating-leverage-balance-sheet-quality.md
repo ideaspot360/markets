@@ -17,9 +17,9 @@ description: "An empirical decompilation of equity duration, small-cap floating-
 image: "/assets/img/posts/equities_factor_value_growth_1y_tr.png"
 ---
 
-Headline equity indices frequently obscure violent factor rotations occurring beneath the surface. When real discount rates remain elevated or oscillate around inflation expectations, the market reprices two structural dimensions simultaneously: **equity duration** (the sensitivity of terminal cash flows to discount-rate changes) and **balance-sheet refinancing risk** (the degree to which corporate operating leverage collides with floating-rate debt).
+When real discount rates stay sticky, stocks get sorted on two blunt tests: <strong>equity duration</strong> (how far into the future cash flows sit) and <strong>refinancing risk</strong> (how hard floating-rate debt hits operating leverage).
 
-Across the 251-trading-day empirical window from **2025-12-17 to 2026-12-16**, U.S. equity factors exhibited a **+25.58 percentage-point dispersion** between large-cap value (`IWD`, `+18.04%` total return) and large-cap growth (`IWF`, `-7.54%` total return), even as the broad S&P 500 (`SPY`) posted a modest `+4.80%` total return. Understanding why value duration, profitability-screened small-cap value (`AVUV`), and balance-sheet quality (`QUAL`) diverged so sharply from long-duration growth requires examining cash-flow timing, valuation spreads, and debt-service mechanics.
+Between <strong>2025-12-17 and 2026-12-16</strong> (251 sessions), those two forces opened a <strong><code>+25.58</code> percentage-point chasm</strong> between large-cap value (<code>IWD</code>, <code>+18.04%</code> TR) and large-cap growth (<code>IWF</code>, <code>-7.54%</code> TR), even while <code>SPY</code> edged up <code>+4.80%</code>. Below, we compare cash-flow timing and quality screens across <code>IWD</code>, <code>VTV</code>, <code>AVUV</code>, <code>QUAL</code>, <code>IWM</code>, <code>QQQ</code>, <code>SPY</code>, and <code>IWF</code>.
 
 ---
 

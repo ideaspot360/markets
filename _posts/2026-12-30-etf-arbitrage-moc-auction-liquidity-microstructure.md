@@ -15,9 +15,9 @@ description: "An institutional market microstructure analysis of Authorized Part
 image: "/assets/img/posts/mkt_struct_etf_liquidity_vol_202612_en.png"
 ---
 
-Modern US equity liquidity is increasingly bifurcated between continuous intraday trading and the single-price **4:00 PM ET Closing Auction**. As global ETF assets expanded toward the `$16–$19 trillion` tier across 2025–2026, passive index vehicles and **Authorized Participants** (APs) became structurally bound to official exchange closing prints to minimize benchmark tracking error [Source: ICI / NYSE / Nasdaq]. Consequently, closing auctions on primary exchanges routinely capture roughly `10%` or more of total consolidated daily volume through **Market-on-Close** (MOC), Limit-on-Close (LOC), and D-Order liquidity pools.
+Watch the tape at <code>3:55 PM ET</code> and you can see where modern equity liquidity actually lives. With global ETF assets climbing toward <code>$16–$19 trillion</code> across 2025–2026, passive funds and <strong>Authorized Participants</strong> (APs) funnel huge order flow into the <strong>4:00 PM ET Closing Auction</strong>—routinely clearing roughly <code>10%</code> or more of consolidated daily volume via MOC, LOC, and D-Order pools [Source: ICI / NYSE / Nasdaq].
 
-To quantify how secondary-market liquidity depth varies across equity and fixed-income ETFs—and how overnight/close-auction variance compares with intraday continuous trading—we evaluate 251 trading days of empirical market data from December 17, 2025 through December 16, 2026 across `SPY`, `QQQ`, `IWM`, `HYG`, and `LQD` [Source: Yahoo Finance].
+Across 251 trading days (December 17, 2025 through December 16, 2026), we measure secondary-market liquidity depth and close-versus-intraday volatility across <code>SPY</code>, <code>QQQ</code>, <code>IWM</code>, <code>HYG</code>, and <code>LQD</code> [Source: Yahoo Finance].
 
 ---
 

@@ -15,9 +15,9 @@ description: "An empirical factor analysis of momentum crowding and Daniel-Mosko
 image: "/assets/img/posts/eq_factor_momentum_divgrowth_202612_en.png"
 ---
 
-Cross-sectional equity **momentum**—buying trailing 3-to-12-month winners—has historically ranked among the highest-returning style factors. Yet as Kent Daniel and Tobias Moskowitz formalized in their landmark study *"Momentum Crashes"*, momentum exhibits severe negative skewness: it compounds steadily during low-volatility expansions before suffering abrupt, violent reversals when crowded leadership unwinds or beaten-down laggards stage sharp rebounds [Source: Daniel & Moskowitz / Quantitative Factor Research].
+Buying the past year's winners works remarkably well—right up until a crowded momentum trade snaps violently the other way. As Kent Daniel and Tobias Moskowitz documented in <em>"Momentum Crashes"</em>, trailing <strong>momentum</strong> carries sharp negative skewness when leadership flips [Source: Daniel &amp; Moskowitz / Quantitative Factor Research].
 
-In institutional portfolio construction, the natural counterweight to high-beta momentum crowding is **dividend-growth and cash-flow quality** (`SCHD`, `DGRO`, `VIG`). To quantify this structural trade-off under late-2026 market conditions, we examine 250 trading days of empirical performance from December 16, 2025 through December 14, 2026 across two momentum ETFs (`MTUM`, `SPMO`), three dividend-growth ETFs (`SCHD`, `VIG`, `DGRO`), and `SPY` [Source: Yahoo Finance].
+<strong>Dividend-growth and cash-flow quality</strong> (<code>SCHD</code>, <code>DGRO</code>, <code>VIG</code>) often serve as the portfolio stabilizer against that crowding. Below, we compare 250 trading days (December 16, 2025 through December 14, 2026) across <code>MTUM</code>, <code>SPMO</code>, <code>SCHD</code>, <code>VIG</code>, <code>DGRO</code>, and <code>SPY</code> [Source: Yahoo Finance].
 
 ---
 
