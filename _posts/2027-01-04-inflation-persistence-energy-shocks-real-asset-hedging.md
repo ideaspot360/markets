@@ -59,19 +59,11 @@ The table below compiles 252-trading-day Total Return (`TR`), price-only return,
 
 ---
 
-## 3. Three Macro Regime Lessons for Inflation-Hedge Allocators
+## 3. Macro Regime Lessons & Portfolio Takeaways
 
-1. **Direct Supply-Shock Exposure Outperformed Financial Proxies:** Energy futures (`USO` `+100.09%`), diversified commodities (`DBC` `+32.05%`, Sharpe `1.40`), and producer equities (`XLE` `+34.80%`, Sharpe `1.37`) directly captured physical scarcity and refined-product crack-spread pass-throughs, whereas `TIP` (`-0.81%`) and `GLD` (`-15.05%`) failed to offset rising real discount rates.
-2. **Short-End TIPS Dominated Broad TIPS on Risk-Adjusted Carry:** `STIP` delivered `+2.65` percentage points of outperformance over `TIP` (`+1.84%` vs. `-0.81%`) with less than half the annualized volatility (`1.73%` vs. `3.76%`) and a negligible `-1.39%` drawdown.
-3. **Commodity Volatility Requires Explicit Position Sizing:** While `USO` topped returns, its `51.96%` volatility and `-32.49%` drawdown highlight why broad baskets (`DBC` `21.67%` volatility, `-16.72%` MDD) or cash-generative energy equities (`XLE` `23.94%` volatility) provide far more scalable institutional hedge ratios.
-
----
-
-## 4. Portfolio Construction Takeaways
-
-1. **Match the Hedge to the Inflation Driver:** Use energy and broad commodity baskets (`DBC`, `XLE`) for supply-shock inflation, reserving long-duration precious metals (`GLD`) for regimes where real interest rates are actively falling.
-2. **Keep Inflation-Linked Bond Duration Short (`STIP`):** When central banks hold policy restrictive and `10Y` real yields sit near `2.80%`, `0–5` year TIPS capture CPI accrual without absorbing intermediate real-rate duration losses.
-3. **Monitor the Breakeven-to-Real-Yield Spread:** Anchored breakevens (`~2.14%`) alongside rising real yields signal monetary credibility rather than runaway debasement—a critical distinction before sizing zero-yield metals.
+1. **Match the Hedge to the Supply Shock:** Energy futures (`USO` `+100.09%`), diversified commodities (`DBC` `+32.05%`, Sharpe `1.40`), and producer equities (`XLE` `+34.80%`, Sharpe `1.37`) directly captured physical scarcity and crack-spread pass-throughs, whereas `TIP` (`-0.81%`) and `GLD` (`-15.05%`) failed to offset rising real discount rates. Reserve long-duration precious metals (`GLD`) for regimes where real interest rates are actively falling.
+2. **Keep Inflation-Linked Bond Duration Short (`STIP`):** `STIP` outperformed `TIP` by `+2.65` percentage points (`+1.84%` vs. `-0.81%`) with less than half the volatility (`1.73%` vs. `3.76%`) and a `-1.39%` drawdown. When `10Y` real yields sit near `2.80%`, `0–5` year TIPS capture CPI accrual without intermediate real-rate duration losses.
+3. **Size Commodity Volatility Explicitly & Watch Breakevens:** While `USO` topped returns, its `51.96%` volatility and `-32.49%` drawdown favor broad baskets (`DBC` `21.67%` volatility, `-16.72%` MDD) or cash-generative energy equities (`XLE` `23.94%` volatility). Anchored breakevens (`~2.14%`) alongside rising real yields signal monetary credibility rather than runaway debasement—a critical distinction before sizing zero-yield metals.
 
 ---
 

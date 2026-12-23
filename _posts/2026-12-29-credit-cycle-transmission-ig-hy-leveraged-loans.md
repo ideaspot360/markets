@@ -62,7 +62,7 @@ Three empirical insights emerge from the relative credit ratios and underwater d
 
 1. **Separate Rate Risk From Default Risk**: With IG OAS near `95–99 bp`, `LQD` (`+0.90` correlation to `IEF`) behaves primarily as a long-duration rate proxy rather than a pure credit diversifier.
 2. **Respect Default-Rate Thresholds in Floating Loans**: While `BKLN` (`+3.93%`, `+0.03` correlation to `IEF`) thrives when short-term rates stay elevated, trailing leveraged loan default rates (`3.0%–4.5%`) mean senior secured loans remain vulnerable if corporate EBITDA coverage deteriorates sharply.
-3. **Monitor High-Yield OAS Expansion** (`376–385 bp`): Tight high-yield spreads cushioned `HYG` and `JNK` through 2026, yet any macro shock widening HY OAS toward `500+ bp` would hit spread duration ($D_{\text{spread}}$) directly.
+3. **Monitor High-Yield OAS Expansion** (`376–385 bp`): Stable spreads paired with shorter duration and elevated coupon carry cushioned `HYG` and `JNK` through 2026, yet any macro shock widening HY OAS toward `500+ bp` would hit spread duration ($D_{\text{spread}}$) directly.
 
 ---
 

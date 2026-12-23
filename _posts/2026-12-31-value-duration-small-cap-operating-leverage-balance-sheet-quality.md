@@ -13,7 +13,7 @@ fact_check_sources:
   - "https://finance.yahoo.com/quote/AVUV/"
   - "https://finance.yahoo.com/quote/QUAL/"
   - "https://finance.yahoo.com/quote/VTV/"
-description: "An empirical decompilation of equity duration, small-cap floating-rate sensitivity, and profitability screening across IWD, VTV, QQQ, QUAL, IWM, AVUV, SPY, and IWF over a 251-trading-day window."
+description: "An empirical decomposition of equity duration, small-cap floating-rate sensitivity, and profitability screening across IWD, VTV, QQQ, QUAL, IWM, AVUV, SPY, and IWF over a 251-trading-day window."
 image: "/assets/img/posts/equities_factor_value_growth_1y_tr.png"
 ---
 

@@ -19,7 +19,7 @@ image: "/assets/img/posts/tech_skew_vix_term_structure.png"
 
 <code>^VIX</code> measures variance symmetrically, yet stock crashes never happen symmetrically. To spot crowded crash insurance before the selloff hits, options desks watch two companion gauges: the <strong>Cboe SKEW Index</strong> (<code>^SKEW</code>) for deep OTM put skew, and the <strong>volatility term structure</strong> from 9 days (<code>^VIX9D</code>) out to 6 months (<code>^VIX6M</code>).
 
-Across 252 sessions (<strong>2025-12-17 to 2026-12-17</strong>), <code>^SKEW</code> averaged <code>145.31</code> (peaking at <code>168.59</code>), and <code>^VIX / ^VIX3M</code> inverted on <code>20</code> days (<code>7.9%</code>, peak <code>1.160</code> as <code>^VIX9D</code> hit <code>40.72</code> vs. <code>^VIX6M</code> at <code>29.78</code>). Comparing <code>TAIL</code>, <code>BTAL</code>, <code>SWAN</code>, and <code>90/10</code> <code>SPY</code> overlays shows the classic tail-hedge price tag: <strong>negative carry bleed</strong> versus <strong>drawdown compression</strong>.
+Across 252 sessions (<strong>2025-12-17 to 2026-12-17</strong>), <code>^SKEW</code> averaged <code>145.31</code> (peaking at <code>168.59</code>), and <code>^VIX / ^VIX3M</code> inverted on <code>20</code> days (<code>7.9%</code>, peak <code>1.160</code> on <code>2026-11-20</code> as <code>^VIX9D</code> hit <code>40.72</code> vs. <code>^VIX6M</code> at <code>29.54</code>; annual <code>^VIX6M</code> peak was <code>29.78</code> on <code>2026-03-27</code>). Comparing <code>TAIL</code>, <code>BTAL</code>, <code>SWAN</code>, and <code>90/10</code> <code>SPY</code> overlays shows the classic tail-hedge price tag: <strong>negative carry bleed</strong> versus <strong>drawdown compression</strong>.
 
 ---
 
@@ -29,13 +29,13 @@ While `^VIX` approximates the risk-neutral second moment (variance), `^SKEW` cap
 
 $$\text{SKEW} = 100 - 10 \cdot \mathbb{E}\left[\left(\frac{R - \mu}{\sigma}\right)^3\right]$$
 
-Readings above `130–140` indicate that institutional hedgers are paying a steep premium for two-standard-deviation crash protection. In normal contango regimes, short-term uncertainty sits below long-term uncertainty (`^VIX9D` mean `17.27` < `^VIX` `18.64` < `^VIX3M` `20.70` < `^VIX6M` `22.53`). During acute deleveraging shocks, however, front-end hedging demand flips the curve into **backwardation** (`^VIX9D` peak `40.72` > `^VIX` `35.89` > `^VIX3M` `30.94` > `^VIX6M` `29.78`), marking forced dealer and CTA de-risking.
+Readings above `130–140` indicate that institutional hedgers are paying a steep premium for two-standard-deviation crash protection. In normal contango regimes, short-term uncertainty sits below long-term uncertainty (`^VIX9D` mean `17.27` < `^VIX` `18.64` < `^VIX3M` `20.70` < `^VIX6M` `22.53`). During acute deleveraging shocks, however, front-end hedging demand flips the curve into **backwardation** (`^VIX9D` peak `40.72` > `^VIX` `35.89` > `^VIX3M` `30.94` > `^VIX6M` `29.54` on `2026-11-20`), marking forced dealer and CTA de-risking.
 
 ![Volatility Term Structure Inversion (VIX/VIX3M) & Cboe SKEW Tail-Risk Pricing](/assets/img/posts/tech_skew_vix_term_structure.png)
 
 ---
 
-## 2. Empirical Tail-Risk Hedge Telemetry (2025-12-17 to 2026-12-17)
+## 2. Empirical Tail-Risk Hedge Telemetry (2025-12-17 to 2026-12-16)
 
 The table below compiles 1-year Total Return (`TR`), annualized volatility, maximum drawdown (`MDD`), Sharpe ratio ($R_f = 0\%$), and daily return correlation to `SPY` across standalone hedge ETFs (`TAIL`, `BTAL`, `SWAN`) and `90% SPY + 10% Hedge` portfolio overlays.
 

@@ -55,7 +55,7 @@ The table below reports 1-year Total Return (`TR`), annualized volatility, maxim
 | `MTUM_BH` | Buy & Hold (`100%` Fixed) | `+7.43%` | `31.79%` | `-30.03%` | `0.38` | `100.0%` |
 | `MTUM_VM100` | `15%` Target Vol (`100%` Cap) | `+5.26%` | `16.85%` | `-15.91%` | `0.39` | `58.1%` |
 
-> Source: [Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/) (`yfinance` dividend-adjusted close series across 252 trading days from `2025-12-17` to `2026-12-17`, plus `^VIX`, `^VVIX`, and `^SKEW` daily closes).
+> Source: [Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/) (`yfinance` dividend-adjusted close series across 252 trading days from `2025-12-17` to `2026-12-17` using an alternate close snapshot prior to the final `2026-12-17` dividend/close restatement, plus `^VIX`, `^VVIX`, and `^SKEW` daily closes). Note: Under the updated `yfinance` `2025-12-17`–`2026-12-17` snapshot, `SPY` Buy-and-Hold records `+8.27%` TR (`15.80%` vol, `0.58` Sharpe); the relative drag from `150%` leverage whipsaw remains unchanged.
 
 ![Buy-and-Hold vs. 15% Volatility-Managed Portfolios: Return, MDD & Leverage Whipsaw](/assets/img/posts/tech_vol_managed_payoff_mdd.png)
 

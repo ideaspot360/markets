@@ -61,7 +61,7 @@ The table below compiles 252-trading-day Total Return (`TR`), price-only return,
 ## 3. Three Structural Takeaways on Defensive Factor Allocation
 
 1. **Pricing Power Beat Bond-Proxy Yield (`XLV`/`XLP` vs. `XLU`):** In a higher-rate environment, Utilities (`XLU`, `-0.09%` price return, `+2.76%` TR, `-16.05%` MDD) behaved like long-duration fixed income, lagging `SPY` by `-5.51` percentage points. Meanwhile, defensive sectors with inelastic earnings and pricing power—Healthcare (`XLV` `+17.54%` TR, Sharpe `1.02`) and Staples (`XLP` `+13.54%` TR, Sharpe `0.88`, near-zero beta `-0.01`)—compounded substantial alpha with minimal market correlation.
-2. **Covariance-Controlled Min-Vol Preserved Capital Without Return Drag:** `USMV` (`+8.35%` TR) matched `SPY`'s raw return (`+8.27%`) while cutting volatility from `15.80%` to `10.24%` and halving maximum drawdown from `-11.62%` to `-6.46%`.
+2. **Covariance-Controlled Min-Vol Preserved Capital Without Return Drag:** `USMV` (`+8.35%` TR) matched `SPY`'s raw return (`+8.27%`) while cutting volatility from `15.80%` to `10.24%` and cutting maximum drawdown by 44.4% from `-11.62%` to `-6.46%`.
 3. **High-Beta Returns Were Inefficient Per Unit of Volatility:** `SPHB` (`+18.77%` TR) required `3.38x` the annualized volatility of `USMV` (`34.65%` vs. `10.24%`) and suffered `4.03x` the drawdown (`-26.06%` vs. `-6.46%`), confirming that unscreened beta expansion underperforms low-beta quality on a Sharpe basis (`0.67` vs. `0.84` for `USMV` and `1.02` for `XLV`).
 
 ---
