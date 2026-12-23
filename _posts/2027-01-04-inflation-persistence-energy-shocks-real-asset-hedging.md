@@ -17,9 +17,9 @@ description: "An empirical macro analysis of supply-shock CPI inflation (3.7%), 
 image: "/assets/img/posts/macro_inflation_real_assets_1y_tr.png"
 ---
 
-Not all inflation regimes reward the same real-asset hedges. When inflation is driven by **monetary debasement and collapsing real interest rates**, non-yielding precious metals and long-duration Treasury Inflation-Protected Securities (TIPS) typically lead. Conversely, when inflation stems from **geopolitical energy supply shocks** met by restrictive central-bank policy—leaving headline U.S. CPI at `3.7%` and core CPI at `2.9%` while pushing 10-year TIPS real yields near `2.80%` and anchoring 10-year breakeven inflation around `2.13%–2.14%`—real assets fracture along commodity-carry and real-rate-duration fault lines.
+Buying gold whenever CPI ticks up sounds intuitive—until real yields rise right alongside it. Supply-shock inflation behaves completely differently from monetary debasement. With headline CPI at <code>3.7%</code> and core at <code>2.9%</code>, restrictive Fed policy pushed 10-year TIPS real yields near <code>2.80%</code> while breakevens stayed anchored near <code>2.13%–2.14%</code>.
 
-Across the 252-trading-day empirical window from **2025-12-17 to 2026-12-17**, real-asset benchmarks posted a **`+134.89` percentage-point dispersion**: crude oil futures (`USO`) surged `+100.09%` Total Return (`TR`), broad commodities (`DBC`) gained `+32.05%` TR, and energy equities (`XLE`) rose `+34.80%` TR, whereas gold (`GLD`, `-15.05%`) and silver (`SLV`, `-34.80%`) suffered acute drawdowns under rising real yields.
+That split blew real-asset returns apart across 252 sessions (<strong>2025-12-17 to 2026-12-17</strong>), opening a <strong><code>+134.89</code> percentage-point gap</strong>: crude oil futures (<code>USO</code>) jumped <code>+100.09%</code> TR, energy stocks (<code>XLE</code>) <code>+34.80%</code>, and broad commodities (<code>DBC</code>) <code>+32.05%</code>—while gold (<code>GLD</code>, <code>-15.05%</code>) and silver (<code>SLV</code>, <code>-34.80%</code>) slid sharply.
 
 ---
 

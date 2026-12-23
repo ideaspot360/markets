@@ -17,11 +17,9 @@ description: "An empirical analysis of U.S. high-yield (HYG, JNK), investment-gr
 image: "/assets/img/posts/macro_credit_spectrum_tr_duration.png"
 ---
 
-Fixed-income investors rarely face a single monolithic **macro** risk factor. Every corporate and sovereign bond return reflects the interaction of at least two distinct engines: **sovereign-rate duration** (sensitivity to U.S. **Treasury** **yield** shifts and **term premium** repricing) and **credit spread** risk (compensation for default probability, downgrade migration, and market **liquidity** shocks).
+Corporate bond investors often blame credit risk for losses that actually came from Treasury duration. Every non-government bond return mixes at least two drivers: <strong>sovereign-rate duration</strong> (sensitivity to <strong>Treasury</strong> <strong>yield</strong> and <strong>term premium</strong> moves) and <strong>credit spread</strong> risk (defaults, downgrades, and <strong>liquidity</strong> shocks).
 
-When benchmark **rates** climb, duration can dominate even when corporate balance sheets remain healthy. As of December 2026, the ICE BofA US High Yield Index Option-Adjusted Spread (`BAMLH0A0HYM2`) hovered near **3.71%–3.76%** (`371–376 bps`), reflecting contained default stress rather than systemic credit panic. Yet over the trailing 250 daily return sessions (`2025-12-22` through `2026-12-21`), the 10-year Treasury yield (`^TNX`) surged <strong>+84.1 bps</strong> (`4.17%` to `5.01%`, unrounded source yields)—producing a stark return divergence across the global credit spectrum.
-
-This research note evaluates seven liquid fixed-income ETFs—`BKLN` (senior floating-rate loans), `HYG` and `JNK` (U.S. high yield), `LQD` (U.S. investment grade), `EMB` (emerging-market USD sovereigns), and Treasury benchmarks `SHY` (1–3Y) and `IEF` (7–10Y)—alongside `SPY` and `^VIX` to separate true credit performance from interest-rate drag.
+That distinction mattered badly over the 250 daily return sessions from <code>2025-12-22</code> through <code>2026-12-21</code>. While the ICE BofA High Yield OAS (<code>BAMLH0A0HYM2</code>) stayed calm near <strong>3.71%–3.76%</strong> (<code>371–376 bps</code>), the 10-year Treasury yield (<code>^TNX</code>) jumped <strong>+84.1 bps</strong> (<code>4.17%</code> to <code>5.01%</code>, unrounded). Below, we line up <code>BKLN</code>, <code>HYG</code>, <code>JNK</code>, <code>LQD</code>, and <code>EMB</code> against <code>SHY</code> and <code>IEF</code> to separate true credit return from rate drag.
 
 > Source: [FRED / ICE BofA US High Yield OAS (`BAMLH0A0HYM2`)](https://fred.stlouisfed.org/series/BAMLH0A0HYM2) and Yahoo Finance `Adjusted Close` daily total-return series (`2025-12-22` to `2026-12-21`).
 

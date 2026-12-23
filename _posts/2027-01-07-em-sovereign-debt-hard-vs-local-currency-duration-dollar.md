@@ -17,9 +17,9 @@ description: "An empirical macro decomposition of emerging-market sovereign debt
 image: "/assets/img/posts/macro_em_debt_1y_tr.png"
 ---
 
-Global fixed-income investors often treat Emerging Market Debt (EMD) as a monolithic high-yield risk sleeve. In reality, **hard-currency sovereign debt** (`EMB`, denominated in U.S. dollars) and **local-currency sovereign debt** (`EMLC`, denominated in domestic EM currencies) carry fundamentally different macroeconomic factor exposures. During a cycle defined by persistent U.S. fiscal deficits, elevated Treasury term premia, and sustained U.S. dollar strength (`UUP` `+12.69%` Total Return, Sharpe `2.10`), separating **U.S. duration sensitivity** from **foreign-exchange carry sensitivity** becomes essential.
+Lumping all emerging-market bonds into one "EMD" bucket is a classic portfolio mistake. <strong>Hard-currency debt</strong> (<code>EMB</code>, USD-denominated) trades like a U.S. duration + credit bet, while <strong>local-currency debt</strong> (<code>EMLC</code>) trades like an FX bet against a strong dollar (<code>UUP</code> <code>+12.69%</code> TR, Sharpe <code>2.10</code>).
 
-Across the 252-trading-day empirical window from **2025-12-18 to 2026-12-18**, daily return correlations revealed a textbook mirror-image split: `EMB` tracked U.S. 20+ year Treasuries (`TLT`) with a **`+0.69` correlation** (versus `-0.40` to `UUP`), whereas `EMLC` moved inversely to the U.S. dollar index (`UUP`) with a **`-0.69` correlation** (versus `+0.38` to `TLT`). Despite dollar headwinds, elevated trailing dividend yields (`5.41%` on `EMB`, `6.13%` on `EMLC`) cushioned both EMD sleeves against the steeper drawdown absorbed by long-duration U.S. Treasuries (`TLT` `-4.22%` TR, `-12.47%` MDD).
+Over the 252 sessions from <strong>2025-12-18 to 2026-12-18</strong>, the data painted a clean mirror image: <code>EMB</code> correlated <strong><code>+0.69</code></strong> with <code>TLT</code> (vs. <code>-0.40</code> with <code>UUP</code>), while <code>EMLC</code> correlated <strong><code>-0.69</code></strong> with <code>UUP</code> (vs. <code>+0.38</code> with <code>TLT</code>). Rich trailing yields (<code>5.41%</code> on <code>EMB</code>, <code>6.13%</code> on <code>EMLC</code>) still cushioned both funds well ahead of <code>TLT</code> (<code>-4.22%</code> TR, <code>-12.47%</code> MDD).
 
 ---
 

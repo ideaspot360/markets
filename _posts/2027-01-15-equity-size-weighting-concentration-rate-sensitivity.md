@@ -15,9 +15,9 @@ description: "An empirical three-year study of cap-weight concentration, equal-w
 image: "/assets/img/posts/eq_concentration_cumulative_relative_ratio.png"
 ---
 
-Modern U.S. equities do not behave as a single monolithic asset class. Market-cap weighting concentrates capital in cash-rich mega-cap momentum leaders, equal-weighting systematically rebalances toward the median constituent and mid-cap breadth, and small-cap indices carry heavier domestic cyclicality and refinancing exposure. Understanding how these structural factor tilts behave across dispersion and Treasury yield regimes is essential for institutional equity allocation.
+Owning <code>QQQ</code>, <code>SPY</code>, <code>RSP</code>, and <code>IWM</code> feels like owning four slices of the same stock market—until rates jump or leadership rotates. Cap-weighting piles capital into cash-rich mega-caps, equal-weighting keeps pulling dollars back toward the median stock, and small-caps carry far heavier refinancing sensitivity.
 
-Using dividend-adjusted daily and weekly Friday-close data from Yahoo Finance spanning `2023-12-29` through `2026-12-22` (`750` trading days, `2.98` years), this note benchmarks four core equity weighting exposures: <strong><code>QQQ</code></strong> (Nasdaq-100 cap-weighted growth), <strong><code>SPY</code></strong> (S&P 500 cap-weighted core), <strong><code>RSP</code></strong> (S&P 500 equal-weight), and <strong><code>IWM</code></strong> (Russell 2000 small-cap).
+Using dividend-adjusted daily and weekly Friday-close data from Yahoo Finance (<code>2023-12-29</code> through <code>2026-12-22</code>, <code>750</code> trading days, <code>2.98</code> years), we compare those four weighting regimes directly: <strong><code>QQQ</code></strong>, <strong><code>SPY</code></strong>, <strong><code>RSP</code></strong>, and <strong><code>IWM</code></strong>.
 
 ---
 

@@ -17,9 +17,9 @@ description: "An empirical analysis of U.S. equity factor dispersion across MSCI
 image: "/assets/img/posts/eq_factor_dispersion_cumulative_tr.png"
 ---
 
-Broad cap-weighted benchmarks compress dozens of competing corporate fundamentals, balance-sheet profiles, and **valuation** cycles into a single headline number. When macro **dispersion** widens, however, individual **equities** style **factor** exposures can diverge dramatically from the parent index—rewarding diversified multi-factor construction while punishing concentrated single-factor bets.
+One headline S&amp;P 500 number hides wild disagreements underneath between cheap cyclicals, momentum winners, and defensive balance sheets. When <strong>dispersion</strong> widens, single-factor bets can swing hard—which is why pairing styles often beats guessing the winner.
 
-This research note evaluates five flagship iShares MSCI USA single-factor ETFs—**Quality** (`QUAL`), **Momentum** (`MTUM`), **Enhanced Value** (`VLUE`), **Minimum Volatility** (`USMV`), and **Low Size** (`SIZE`)—against both cap-weighted `SPY` and equal-weight `RSP` over 250 daily return observations (`2025-12-19` through `2026-12-18`, dividend-reinvested `Adjusted Close` total return). We also test a naive equal-weight 4-factor blend (`4F-EW`: 25% each in `QUAL`, `MTUM`, `VLUE`, and `USMV`, daily rebalanced) to quantify the empirical diversification payoff when single-factor volatility spikes.
+We tested five MSCI USA single-factor ETFs—<strong>Quality</strong> (<code>QUAL</code>), <strong>Momentum</strong> (<code>MTUM</code>), <strong>Enhanced Value</strong> (<code>VLUE</code>), <strong>Minimum Volatility</strong> (<code>USMV</code>), and <strong>Low Size</strong> (<code>SIZE</code>)—plus a daily-rebalanced 4-factor blend (<code>4F-EW</code>) against <code>SPY</code> and <code>RSP</code> across 250 return sessions (<code>2025-12-19</code> through <code>2026-12-18</code>, <code>Adjusted Close</code>).
 
 > Source: [MSCI Factor Indexes Methodology](https://www.msci.com/indexes/factor-indexes) and Yahoo Finance `Adjusted Close` daily total-return series (`2025-12-19` to `2026-12-18`, 251 price observations / 250 return days).
 

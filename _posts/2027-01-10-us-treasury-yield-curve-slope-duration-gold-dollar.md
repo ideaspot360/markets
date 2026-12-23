@@ -16,9 +16,9 @@ description: "An empirical analysis of the U.S. Treasury yield curve (10Y-3M and
 image: "/assets/img/posts/macro_yield_curve_slope_10y3m.png"
 ---
 
-Few **macro** variables reprice global asset classes as decisively as the level and slope of the U.S. **Treasury** **yield** curve. Short-end bills (`3M`) anchor directly to the **Fed** policy rate and **FOMC** expectations, the intermediate belly (`5Y` to `10Y`) prices growth and **inflation** persistence, and the ultra-long end (`30Y`) absorbs fiscal supply and structural **term premium** compensation.
+Short bills (<code>3M</code>) answer to the Fed, the belly (<code>5Y–10Y</code>) prices growth and sticky <strong>inflation</strong>, and the 30-year bond absorbs fiscal supply and <strong>term premium</strong>. Watch all four points together and cross-asset repricing stops looking random.
 
-This research note examines 251 aligned daily sessions (`2025-12-19` through `2026-12-18`, 250 return days) across four benchmark U.S. Treasury yield proxies (`^IRX`, `^FVX`, `^TNX`, `^TYX`) and six major duration/real-asset ETFs: `SHY` (1–3Y), `IEF` (7–10Y), `TLT` (20+Y), `TIP` (TIPS inflation-protected Treasuries), `GLD` (**gold**), and `UUP` (U.S. **dollar** index proxy). Using ordinary least squares (OLS) regressions on daily `10Y` yield changes, we measure *realized empirical duration* alongside total return, volatility, and drawdown resilience.
+Across 251 aligned sessions (<code>2025-12-19</code> through <code>2026-12-18</code>, 250 return days), we line up <code>^IRX</code>, <code>^FVX</code>, <code>^TNX</code>, and <code>^TYX</code> with <code>SHY</code>, <code>IEF</code>, <code>TLT</code>, <code>TIP</code>, <code>GLD</code> (<strong>gold</strong>), and <code>UUP</code> (U.S. <strong>dollar</strong> proxy)—using OLS regressions on daily 10Y yield moves to measure realized empirical duration.
 
 > Source: [Federal Reserve Bank of New York (Yield Curve FAQ)](https://www.newyorkfed.org/research/capital_markets/ycfaq) and Yahoo Finance daily yields/prices (`^IRX`, `^FVX`, `^TNX`, `^TYX`, `SHY`, `IEF`, `TLT`, `TIP`, `GLD`, `UUP`, `2025-12-19` to `2026-12-18`).
 

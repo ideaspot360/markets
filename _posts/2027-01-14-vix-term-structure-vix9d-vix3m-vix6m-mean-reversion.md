@@ -18,9 +18,9 @@ description: "An empirical analysis of the four-tenor Cboe volatility term struc
 image: "/assets/img/posts/ms_vix_term_structure_4tenor_curve.png"
 ---
 
-Reading headline `^VIX` in isolation tells institutional desks very little about *how* options markets are pricing risk across time. A `VIX` print of `22` during a smooth upward-sloping **contango** curve represents a fundamentally different **market structure** regime than a `VIX` print of `22` during an acute front-end **backwardation** spike driven by **dealer positioning** and short-**gamma** hedging demand.
+A headline <code>^VIX</code> print of <code>22</code> means almost nothing until you check the rest of the curve. On an upward-sloping <strong>contango</strong> curve, it signals ordinary hedging demand; during front-end <strong>backwardation</strong>, it marks acute stress driven by <strong>dealer positioning</strong> and short-<strong>gamma</strong> covering.
 
-To map that horizon structure precisely, this research note evaluates four Cboe constant-maturity implied **volatility** indices—`^VIX9D` (9-day), `^VIX` (30-day), `^VIX3M` (93-day), and `^VIX6M` (180-day)—across 251 aligned trading sessions (`2025-12-22` through `2026-12-21`). We extract **forward implied volatility** via variance additivity, measure inversion frequencies down the curve, and test conditional forward 5-day and 21-day S&P 500 (`^GSPC`) returns across `VIX / VIX3M` **term structure** regimes.
+Across 251 aligned sessions (<code>2025-12-22</code> through <code>2026-12-21</code>), we line up <code>^VIX9D</code> (9-day), <code>^VIX</code> (30-day), <code>^VIX3M</code> (93-day), and <code>^VIX6M</code> (180-day) to extract <strong>forward implied volatility</strong>, count inversions down the curve, and measure forward 5-day and 21-day S&amp;P 500 (<code>^GSPC</code>) returns by <strong>term structure</strong> regime.
 
 > Source: [Cboe Global Markets (VIX & Term Structure Suite)](https://www.cboe.com/tradable_products/vix/) and Yahoo Finance daily closing series (`^VIX9D`, `^VIX`, `^VIX3M`, `^VIX6M`, `^GSPC`, `2025-12-22` to `2026-12-21`).
 

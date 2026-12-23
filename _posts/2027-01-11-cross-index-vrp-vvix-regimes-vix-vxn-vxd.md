@@ -18,9 +18,9 @@ description: "An empirical analysis of the forward 21-day Volatility Risk Premiu
 image: "/assets/img/posts/ms_cross_index_vrp_vix_vxn_vxd.png"
 ---
 
-Implied **volatility** indices such as Cboe's `^VIX`, `^VXN`, and `^VXD` are routinely quoted as headline "fear gauges," yet in institutional **market structure** they serve a more precise economic function: they represent the model-free market price of 30-day forward variance. When asset managers hedge equity portfolios against systemic drawdowns, persistent demand for out-of-the-money (OTM) protective options pushes implied variance structurally above the realized variance that subsequently occurs.
+Calling <code>^VIX</code>, <code>^VXN</code>, and <code>^VXD</code> "fear gauges" sells them short. On an institutional desk, they are the market's model-free price tag for 30-day forward variance—and because hedging demand keeps protective puts bid up, implied variance usually trades rich to realized variance.
 
-This structural markup is the **Volatility Risk Premium** (VRP). In this research note, we evaluate `230` aligned forward 21-trading-day evaluation windows (`2025-12-22` through `2026-11-19`, using underlying price prints through `2026-12-21`) across three major U.S. equity benchmarks—**S&P 500** (`^GSPC` / `^VIX`), **Nasdaq-100** (`^NDX` / `^VXN`), and **Dow Jones Industrial Average** (`^DJI` / `^VXD`)—and condition S&P 500 VRP payoffs on **volatility-of-volatility** (`^VVIX`) regimes.
+That persistent gap is the <strong>Volatility Risk Premium</strong> (VRP). Across <code>230</code> aligned forward 21-trading-day windows (<code>2025-12-22</code> through <code>2026-11-19</code>, prices through <code>2026-12-21</code>), we compare VRP across the <strong>S&amp;P 500</strong> (<code>^GSPC</code> / <code>^VIX</code>), <strong>Nasdaq-100</strong> (<code>^NDX</code> / <code>^VXN</code>), and <strong>Dow Jones</strong> (<code>^DJI</code> / <code>^VXD</code>), then split payoffs by <strong>volatility-of-volatility</strong> (<code>^VVIX</code>) regime.
 
 > Source: [Cboe Global Markets (VIX Methodology)](https://www.cboe.com/tradable_products/vix/), [Cboe VVIX Dashboard](https://www.cboe.com/us/indices/dashboard/vvix/), and Yahoo Finance daily closing series (`^GSPC`, `^VIX`, `^NDX`, `^VXN`, `^DJI`, `^VXD`, `^VVIX`, `2025-11-15` to `2026-12-21`).
 
