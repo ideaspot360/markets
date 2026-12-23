@@ -28,11 +28,9 @@ image: "/assets/images/posts/2026-11-21-treasury-yield-equity-transmission.png"
 description: "Across modern capital markets, the 10-Year U.S. Treasury note represents the foundational risk-free discount rate against which all financial assets are..."
 ---
 
-Across modern capital markets, the 10-Year U.S. Treasury note represents the foundational risk-free discount rate against which all financial assets are priced. Over the past four decades, institutional allocators grew accustomed to a structural secular decline in sovereign bond yields, which culminated in the Zero Interest Rate Policy (ZIRP) era. During that multi-year regime, nominal 10-year yields below 2.0% justified equity valuation multiples expanding well beyond historical norms.
+For four decades, equity investors got used to falling Treasury yields lifting valuation multiples almost effortlessly—culminating in sub-2.0% nominal 10-year yields during the ZIRP era. Between 2024 and 2026, heavier fiscal issuance, resilient nominal GDP, and Fed balance-sheet runoff reset that floor to the <code>4.40%–4.65%</code> band.
 
-However, the macroeconomic regime that took hold across 2024 to 2026 has established a fundamentally different baseline. Driven by sustained fiscal debt issuance, resilient nominal gross domestic product, and the Federal Reserve's balance sheet normalization (Quantitative Tightening), the 10-Year Treasury yield has anchored in the 4.40% to 4.65% band. 
-
-Despite this seismic shift in the risk-free rate of return, the S&P 500 benchmark trades near 21.8x forward consensus earnings. For cross-asset portfolio managers and quantitative allocators, this pricing dynamic creates an acute mathematical friction. Equity price-to-earnings multiples are not arbitrary sentiment indices; they represent the discounted present value of expected cash flow streams. When the baseline discount rate rises by more than 300 basis points, the mechanical laws of asset pricing dictate observable constraints on equity multiple expansion.
+Yet the S&amp;P 500 still trades near <code>21.8x</code> forward earnings. Because P/E multiples are simply discounted cash flows in disguise, a baseline rate jump of over 300 basis points creates real mathematical friction for further multiple expansion.
 
 In this research report, we examine the quantitative architecture governing the relationship between long-term sovereign bond yields and equity valuations, deconstructing the three primary transmission mechanisms that govern S&P 500 pricing multiples.
 

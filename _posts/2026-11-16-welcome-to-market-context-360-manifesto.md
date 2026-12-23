@@ -30,9 +30,7 @@ description: "In modern financial markets, narrative frequently follows price, y
 
 # Welcome to Market Context 360
 
-In modern financial markets, narrative frequently follows price, yet price invariably follows **systemic dollar liquidity and structural capital productivity**.
-
-Financial commentary in the digital era has become increasingly fragmented. Investors are bombarded with headline-driven noise, short-term earnings sentiment, and speculative extrapolation. Meanwhile, institutional portfolio managers and quantitative allocators recognize that sustainable alpha and risk preservation originate from a disciplined understanding of macro regimes: **how central bank balance sheets expand and contract, how real discount rates shape equity multiples, and how corporate cash flows convert into true economic value**.
+Markets constantly invent stories after a move has already happened, yet prices over full cycles tend to follow <strong>systemic dollar liquidity and real corporate cash-flow productivity</strong>. Market Context 360 exists to cut through noisy daily commentary and track the actual plumbing—<strong>central bank balance sheets, real discount rates, and verified cash-flow economics</strong>.
 
 **Market Context 360** was established to bridge this analytical divide. We provide institutional-grade macroeconomic intelligence, quantitative valuation frameworks, and empirical market research designed for serious investors, capital allocators, and systematic traders globally.
 

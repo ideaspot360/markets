@@ -30,9 +30,7 @@ image: "/assets/images/posts/2026-11-20-hyperscaler-ai-capex-roic-wacc-decompila
 description: "The secular valuation premium enjoyed by megacap technology over the past decade was underpinned by a distinctive financial model: asset-light software..."
 ---
 
-The secular valuation premium enjoyed by megacap technology over the past decade was underpinned by a distinctive financial model: asset-light software monopolies generating gross margins exceeding 70%, minimal capital intensity, and operating cash flow (CFO) conversion rates into unencumbered free cash flow (FCF) near 80%.
-
-Between FY2015 and FY2021, Alphabet, Microsoft, Meta, and Amazon expanded aggregated revenues by 240% while aggregate capital expenditures absorbed less than 38% of operating cash flow. This structural dynamic permitted massive, non-dilutive share repurchases, continuous margin expansion, and a persistent return on invested capital (ROIC) spread over the weighted average cost of capital (WACC) exceeding 2,000 basis points.
+Megacap tech earned its premium multiple on an asset-light playbook: gross margins above <code>70%</code>, light capital spending, and operating cash flow converting to free cash flow near <code>80%</code>. From FY2015 through FY2021, Alphabet, Microsoft, Meta, and Amazon grew combined revenue by <code>240%</code> while CapEx absorbed under <code>38%</code> of operating cash flow—funding buybacks and keeping ROIC more than <code>2,000 bps</code> above WACC. The AI infrastructure cycle is now testing whether that cash-machine math still holds.
 
 The rapid scaling of generative artificial intelligence and frontier foundation models has fundamentally inverted this capital structure. To maintain technical parity and secure enterprise workloads, hyperscalers have entered an aggressive, capital-intensive infrastructure cycle characterized by multi-gigawatt data center developments, direct power purchase agreements, and large-scale procurement of graphics processing units (GPUs) and custom application-specific integrated circuits (ASICs). 
 

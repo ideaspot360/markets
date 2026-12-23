@@ -28,11 +28,9 @@ image: "/assets/images/posts/2026-11-17-dealer-gamma-exposure-and-zero-gamma-vol
 description: "In market microstructure research, intraday price action is frequently attributed to macroeconomic headlines, yet order-level price trajectory over short..."
 ---
 
-In market microstructure research, intraday price action is frequently attributed to macroeconomic headlines, yet order-level price trajectory over short horizons remains heavily constrained by the mechanics of derivative hedging.
+Big intraday swings often get blamed on headlines, yet short-horizon S&amp;P 500 price action is frequently steered by mechanical option-dealer hedging. With trillions in daily gross notional flowing through SPX, SPY, and 0DTE contracts, market makers must constantly buy or sell futures to stay delta-neutral—either dampening volatility or accelerating it depending on whether aggregate gamma is positive or negative.
 
-With index options volume across the S&P 500 complex—including SPX index contracts, SPY exchange-traded funds, and same-day expiring (0DTE) contracts—representing trillions in daily gross notional exposure, liquidity providers must continuously adjust underlying equity and futures hedges to remain delta-neutral. These non-discretionary hedging flows act as either an endogenous volatility dampener or an aggressive accelerator, depending on whether market makers operate in positive or negative gamma territory.
-
-Understanding the structural boundary where aggregate dealer gamma transitions from positive to negative—known as the Zero-Gamma Flip level—provides systematic market participants with an objective framework for assessing intraday liquidity depth, tail risk, and execution friction.
+Locating that boundary—the <strong>Zero-Gamma Flip</strong>—gives systematic traders a practical read on intraday liquidity depth, tail risk, and execution friction.
 
 ---
 

@@ -28,11 +28,7 @@ image: "/assets/images/posts/2026-11-16-fed-net-liquidity-framework.png"
 description: "In macroeconomic theory, market narrative frequently tracks asset price, but asset price over medium horizons remains anchored to systemic dollar..."
 ---
 
-In macroeconomic theory, market narrative frequently tracks asset price, but asset price over medium horizons remains anchored to systemic dollar liquidity.
-
-While consensus equity commentary concentrates heavily on quarterly bottom-up earnings revisions, history indicates that headline valuation multiples are primarily constrained by sovereign discount rates and settlement reserves. With the S&P 500 trading above 21.8 times forward earnings against ongoing balance sheet normalization by the Federal Reserve, this divergence between valuation multiples and central bank liquidity warrants close empirical scrutiny. Multiple expansion cannot proceed indefinitely in an environment where the supply of high-powered reserves is contracting.
-
-This analysis examines the operational mechanics governing aggregate commercial bank reserves, quantifies the consequences of an exhausted reverse repo facility on private debt absorption, and evaluates the mathematical constraints that a compressed Equity Risk Premium (ERP) imposes on forward index valuations.
+Earnings headlines move stocks day to day, but medium-term valuation multiples usually answer to systemic dollar liquidity and sovereign discount rates. With the S&amp;P 500 sitting above <code>21.8x</code> forward earnings while the Federal Reserve trims its balance sheet, that tension deserves hard numbers rather than slogans. Below, we track bank reserves, the drained ON RRP buffer, and how a tight Equity Risk Premium (ERP) caps forward multiple expansion.
 
 ---
 
