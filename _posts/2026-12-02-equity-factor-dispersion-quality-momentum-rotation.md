@@ -68,7 +68,7 @@ Combining uncorrelated factors (such as pairing **VLUE** or **QUAL** with **USMV
 
 ## Related Internal Research
 
-- [Hyperscaler AI CapEx & The ROIC-WACC Compression: Empirical Decompilation of Megacap FCF Productivity](/equities%20&%20factor%20research/2026/11/20/hyperscaler-ai-capex-fcf-productivity-and-roic-wacc-decompilation.html)
+- [Hyperscaler AI CapEx & The ROIC-WACC Compression: Empirical Decomposition of Megacap FCF Productivity](/equities%20&%20factor%20research/2026/11/20/hyperscaler-ai-capex-fcf-productivity-and-roic-wacc-decompilation.html)
 - [De-Concentration Payoff: Equal-Weight (RSP, QQQE) & Small-Cap (IWM) vs Cap-Weighted Concentration (2025–2026)](/equities%20&%20factor%20research/2026/12/07/equal-weight-vs-cap-weight-breadth-rotation.html)
 
 

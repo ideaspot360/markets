@@ -166,7 +166,7 @@ To understand the mathematical boundaries governing equity pricing, we analyze a
 
 ---
 
-## 4. Equity Duration Decompilation: Sector Vulnerability Analysis
+## 4. Equity Duration Decomposition: Sector Vulnerability Analysis
 
 Just as fixed-income securities exhibit varying sensitivity to interest rate shifts based on their bond duration, equities possess an intrinsic **Equity Duration** determined by the timing of their expected cash flow distributions.
 
