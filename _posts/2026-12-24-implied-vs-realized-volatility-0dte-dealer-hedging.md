@@ -57,9 +57,9 @@ However, late-2026 telemetry reveals a sharp microstructure regime shift. As ill
 
 | Benchmark / Index | 1-Year Total Return | Full-Period Ann. Vol | Latest 20-Day RV | 1-Year Max Drawdown | Start Price -> End Price |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **SPY** (S&P 500 ETF) | +3.56% | 15.43% | 27.86% | -11.46% | $673.46 -> $697.43 |
-| **QQQ** (Nasdaq-100 ETF) | +3.97% | 24.04% | 42.02% | -19.90% | $607.68 -> $631.80 |
-| **IWM** (Russell 2000 ETF) | +4.62% | 19.12% | 25.02% | -15.67% | $249.40 -> $260.92 |
+| **SPY** (S&P 500 ETF) | +3.56% | 15.43% | 27.86% | -11.46% | <code>$673.46</code> -> <code>$697.43</code> |
+| **QQQ** (Nasdaq-100 ETF) | +3.97% | 24.04% | 42.02% | -19.90% | <code>$607.68</code> -> <code>$631.80</code> |
+| **IWM** (Russell 2000 ETF) | +4.62% | 19.12% | 25.02% | -15.67% | <code>$249.40</code> -> <code>$260.92</code> |
 
 When `SPY` 20-day realized volatility (`27.86%`) and `QQQ` 20-day realized volatility (`42.02%`) exceed `^VIX` (`24.61`), short-gamma hedging dynamics dominate. Option sellers no longer collect excess carry over actual daily price variance; instead, realized intraday movement exceeds the breakeven implied move priced into straddles.
 

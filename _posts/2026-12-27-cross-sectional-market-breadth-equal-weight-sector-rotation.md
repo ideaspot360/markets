@@ -37,10 +37,10 @@ Empirical performance over the 251-trading-day window from December 15, 2025 to 
 
 | Benchmark ETF | Weighting Methodology | Start -> End Price | 1Y Total Return | Annualized Volatility | 1Y Max Drawdown |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| **RSP** | S&P 500 Equal-Weight | $190.60 -> $210.23 | +10.30% | 12.77% | -7.85% |
-| **SPY** | S&P 500 Cap-Weight | $673.46 -> $697.43 | +3.56% | 15.43% | -11.46% |
-| **QQQE** | Nasdaq-100 Equal-Weight | $102.38 -> $109.61 | +7.06% | 19.23% | -15.34% |
-| **QQQ** | Nasdaq-100 Cap-Weight | $607.68 -> $631.80 | +3.97% | 24.04% | -19.90% |
+| **RSP** | S&P 500 Equal-Weight | <code>$190.60</code> -> <code>$210.23</code> | +10.30% | 12.77% | -7.85% |
+| **SPY** | S&P 500 Cap-Weight | <code>$673.46</code> -> <code>$697.43</code> | +3.56% | 15.43% | -11.46% |
+| **QQQE** | Nasdaq-100 Equal-Weight | <code>$102.38</code> -> <code>$109.61</code> | +7.06% | 19.23% | -15.34% |
+| **QQQ** | Nasdaq-100 Cap-Weight | <code>$607.68</code> -> <code>$631.80</code> | +3.97% | 24.04% | -19.90% |
 
 Two structural findings stand out from the equal-weight vs. cap-weight spread:
 
@@ -57,11 +57,11 @@ Breadth expansion rarely occurs in a vacuum; it is mechanically driven by **sect
 
 | Sector ETF | Sector Coverage | Start -> End Price | 1Y Total Return | Annualized Volatility | 1Y Max Drawdown |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| **XLE** | Energy Select Sector SPDR | $43.94 -> $58.28 | +32.64% | 24.04% | -16.77% |
-| **XLV** | Health Care Select Sector SPDR | $153.53 -> $178.40 | +16.20% | 17.32% | -10.47% |
-| **XLK** | Technology Select Sector SPDR | $141.57 -> $153.19 | +8.21% | 31.81% | -26.23% |
-| **XLU** | Utilities Select Sector SPDR | $42.02 -> $42.15 | +0.31% | 15.93% | -16.05% |
-| **XLF** | Financial Select Sector SPDR | $54.14 -> $53.66 | -0.88% | 15.75% | -14.79% |
+| **XLE** | Energy Select Sector SPDR | <code>$43.94</code> -> <code>$58.28</code> | +32.64% | 24.04% | -16.77% |
+| **XLV** | Health Care Select Sector SPDR | <code>$153.53</code> -> <code>$178.40</code> | +16.20% | 17.32% | -10.47% |
+| **XLK** | Technology Select Sector SPDR | <code>$141.57</code> -> <code>$153.19</code> | +8.21% | 31.81% | -26.23% |
+| **XLU** | Utilities Select Sector SPDR | <code>$42.02</code> -> <code>$42.15</code> | +0.31% | 15.93% | -16.05% |
+| **XLF** | Financial Select Sector SPDR | <code>$54.14</code> -> <code>$53.66</code> | -0.88% | 15.75% | -14.79% |
 
 Examining the 1-year sector dispersion highlights why equal-weight portfolios captured superior risk-adjusted returns:
 

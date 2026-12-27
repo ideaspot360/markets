@@ -51,12 +51,12 @@ In classical macro theory, a stronger US dollar exerts downward pressure on doll
 
 | Asset Proxy | Exposure Profile | Start -> End Price | 1Y Total Return | Annualized Volatility | 1Y Max Drawdown | Daily Corr. vs. UUP |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| **USO** | United States Oil Fund (WTI Crude) | $67.89 -> $129.57 | +90.85% | 51.98% | -32.49% | +0.22 |
-| **UUP** | Invesco DB US Dollar Index Bullish | $27.01 -> $30.30 | +12.19% | 5.70% | -3.50% | +1.00 |
-| **EEM** | iShares MSCI Emerging Markets ETF | $53.04 -> $56.46 | +6.45% | 29.06% | -24.39% | -0.30 |
-| **FXY** | Invesco CurrencyShares Japanese Yen | $59.25 -> $56.65 | -4.39% | 8.01% | -7.22% | -0.67 |
-| **FXE** | Invesco CurrencyShares Euro Trust | $107.52 -> $99.14 | -7.79% | 5.69% | -10.05% | -0.96 |
-| **GLD** | SPDR Gold Shares | $395.80 -> $335.36 | -15.27% | 30.19% | -34.89% | -0.46 |
+| **USO** | United States Oil Fund (WTI Crude) | <code>$67.89</code> -> <code>$129.57</code> | +90.85% | 51.98% | -32.49% | +0.22 |
+| **UUP** | Invesco DB US Dollar Index Bullish | <code>$27.01</code> -> <code>$30.30</code> | +12.19% | 5.70% | -3.50% | +1.00 |
+| **EEM** | iShares MSCI Emerging Markets ETF | <code>$53.04</code> -> <code>$56.46</code> | +6.45% | 29.06% | -24.39% | -0.30 |
+| **FXY** | Invesco CurrencyShares Japanese Yen | <code>$59.25</code> -> <code>$56.65</code> | -4.39% | 8.01% | -7.22% | -0.67 |
+| **FXE** | Invesco CurrencyShares Euro Trust | <code>$107.52</code> -> <code>$99.14</code> | -7.79% | 5.69% | -10.05% | -0.96 |
+| **GLD** | SPDR Gold Shares | <code>$395.80</code> -> <code>$335.36</code> | -15.27% | 30.19% | -34.89% | -0.46 |
 
 Three structural dynamics stand out from the 1-year empirical table [Source: Yahoo Finance]:
 

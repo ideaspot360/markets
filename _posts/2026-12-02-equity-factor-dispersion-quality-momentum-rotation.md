@@ -25,7 +25,7 @@ From December 1, 2025 through December 1, 2026 (252 trading days), that spread b
 | Metric | VLUE (Enhanced Value) | QUAL (Quality) | USMV (Min Volatility) | MTUM (Momentum) |
 | :--- | :--- | :--- | :--- | :--- |
 | **Ticker** | **VLUE** | **QUAL** | **USMV** | **MTUM** |
-| **AUM (Late 2026)** | ~$8.4B – $9.4B | ~$47.0B – $48.0B | ~$23.8B – $24.1B | ~$16.0B – $17.8B |
+| **AUM (Late 2026)** | ~<code>$8.4B</code> – <code>$9.4B</code> | ~<code>$47.0B</code> – <code>$48.0B</code> | ~<code>$23.8B</code> – <code>$24.1B</code> | ~<code>$16.0B</code> – <code>$17.8B</code> |
 | **Expense Ratio** | **0.15%** | **0.15%** | **0.15%** | **0.15%** |
 | **Selection Signal** | P/B, Forward P/E, EV/CFO<br>(Sector-Neutral) | High ROE, Low Debt/Equity,<br>Low Earnings Variability | Minimum Portfolio Variance<br>(Constrained Optimization) | 6M & 12M Risk-Adjusted<br>Price Momentum |
 | **Core Risk** | Value Trap / Cyclical Beta | Valuation Compression | Up-Market Beta Lag | Momentum Crash / Whipsaw |

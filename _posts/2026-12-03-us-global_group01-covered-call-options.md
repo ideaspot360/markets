@@ -27,7 +27,7 @@ Between December 1, 2025 and December 1, 2026 (252 trading days), <strong>SPY</s
 | Metric | GPIX (Goldman Sachs) | SPYI (NEOS) | XYLD (Global X) | JEPI (JPMorgan) |
 | :--- | :--- | :--- | :--- | :--- |
 | **Ticker** | **GPIX** | **SPYI** | **XYLD** | **JEPI** |
-| **AUM (Late 2026)** | ~$6.40B – $6.58B | ~$12.3B – $12.6B | ~$3.19B – $3.35B | ~$45.5B – $46.2B |
+| **AUM (Late 2026)** | ~<code>$6.40B</code> – <code>$6.58B</code> | ~<code>$12.3B</code> – <code>$12.6B</code> | ~<code>$3.19B</code> – <code>$3.35B</code> | ~<code>$45.5B</code> – <code>$46.2B</code> |
 | **Expense Ratio** | **0.29%** (net) | **0.68%** | **0.60%** | **0.35%** |
 | **Underlying Equity** | S&P 500 Full Replication | S&P 500 Full Replication | S&P 500 Full Replication | Defensive Low-Vol Active Selection |
 | **Option Mechanism** | Dynamic FLEX/Index Calls<br>(25%–75% Overwrite) | Dynamic OTM SPX Calls<br>(Section 1256) | Mechanical 100% ATM<br>Monthly Buy-Write | OTM Call Exposure via<br>Up to 20% ELNs |

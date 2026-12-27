@@ -53,7 +53,7 @@ While all four vehicles seek cash flow from the Nasdaq-100 index, their underlyi
 | **Underlying Equity Basket** | Fundamental Defensive Tech Basket | Full Nasdaq-100 Portfolio | Full Nasdaq-100 Replication | Full Nasdaq-100 Index Basket |
 | **Option Overlay Mechanics** | Equity-Linked Notes (ELN) OTM Calls | Section 1256 NDX Call Spread | Dynamic Flex Overwrite (25%–75%) | 100% At-The-Money (ATM) Monthly Roll |
 | **Target Distribution Yield** | ~9.5% – 11.0% | ~13.5% – 14.5% | ~9.0% – 9.5% | ~11.5% – 12.5% |
-| **Realized 1Y Yield (Empirical)** | 12.36% ($1,235.78 / $10k) | 15.63% ($1,563.27 / $10k) | 11.30% ($1,129.78 / $10k) | 12.38% ($1,238.01 / $10k) |
+| **Realized 1Y Yield (Empirical)** | 12.36% (<code>$1,235.78</code> / <code>$10</code>k) | 15.63% (<code>$1,563.27</code> / <code>$10</code>k) | 11.30% (<code>$1,129.78</code> / <code>$10</code>k) | 12.38% (<code>$1,238.01</code> / <code>$10</code>k) |
 | **Distribution Frequency** | Monthly | Monthly | Monthly | Monthly |
 | **Currency / FX Exposure** | USD Unhedged (100% US Dollar) | USD Unhedged (100% US Dollar) | USD Unhedged (100% US Dollar) | USD Unhedged (100% US Dollar) |
 
@@ -115,7 +115,7 @@ Conventional wisdom often cautions against **QYLD** due to its 100% ATM monthly 
 **JEPQ** pairs an actively managed, low-beta tech stock basket with equity-linked notes (ELNs) selling out-of-the-money (OTM) calls on the NDX index. While this defensive stock selection provides resilience during thematic tech corrections, the equity portfolio lagged the broader Nasdaq-100 mega-caps during aggressive AI-driven rallies, resulting in a +2.76% Hold total return.
 
 ### ④ High Nominal Yield vs Net Capital Erosion (QQQI)
-**QQQI** achieved the highest realized cash yield at **15.63%** ($1,563.27 on a $10,000 base). Its Section 1256 call spread structure systematically buys an OTM call above the short strike to keep extreme right-tail upside open. However, purchasing the long call creates an ongoing option debit drag. In a chop market without massive parabolic extensions, the long wing expired unexercised, compounding NAV attrition and leading to a -13.26% pure price decline.
+**QQQI** achieved the highest realized cash yield at **15.63%** (<code>$1,563.27</code> on a <code>$10,000</code> base). Its Section 1256 call spread structure systematically buys an OTM call above the short strike to keep extreme right-tail upside open. However, purchasing the long call creates an ongoing option debit drag. In a chop market without massive parabolic extensions, the long wing expired unexercised, compounding NAV attrition and leading to a -13.26% pure price decline.
 
 ---
 

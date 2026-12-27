@@ -35,12 +35,12 @@ Empirical performance across the 250-trading-day sample from December 16, 2025 t
 
 | Factor ETF | Factor Mandate | Start -> End Price | 1Y Total Return | Annualized Volatility | 1Y Max Drawdown | Calmar Ratio | Corr. vs. SPY |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **SCHD** | Dow Jones U.S. Dividend 100 | $26.60 -> $33.63 | +26.43% | 12.28% | -6.87% | +3.84 | +0.34 |
-| **DGRO** | Morningstar US Dividend Growth | $68.36 -> $77.14 | +12.85% | 10.79% | -6.54% | +1.96 | +0.66 |
-| **VIG** | S&P U.S. Dividend Growers | $216.79 -> $236.32 | +9.01% | 11.60% | -7.91% | +1.14 | +0.83 |
-| **SPY** | S&P 500 Benchmark | $671.62 -> $697.43 | +3.84% | 15.46% | -11.46% | +0.34 | +1.00 |
-| **SPMO** | S&P 500 Momentum | $117.70 -> $121.67 | +3.37% | 29.16% | -26.84% | +0.13 | +0.82 |
-| **MTUM** | MSCI USA Momentum | $61.68 -> $63.29 | +2.61% | 31.74% | -30.03% | +0.09 | +0.80 |
+| **SCHD** | Dow Jones U.S. Dividend 100 | <code>$26.60</code> -> <code>$33.63</code> | +26.43% | 12.28% | -6.87% | +3.84 | +0.34 |
+| **DGRO** | Morningstar US Dividend Growth | <code>$68.36</code> -> <code>$77.14</code> | +12.85% | 10.79% | -6.54% | +1.96 | +0.66 |
+| **VIG** | S&P U.S. Dividend Growers | <code>$216.79</code> -> <code>$236.32</code> | +9.01% | 11.60% | -7.91% | +1.14 | +0.83 |
+| **SPY** | S&P 500 Benchmark | <code>$671.62</code> -> <code>$697.43</code> | +3.84% | 15.46% | -11.46% | +0.34 | +1.00 |
+| **SPMO** | S&P 500 Momentum | <code>$117.70</code> -> <code>$121.67</code> | +3.37% | 29.16% | -26.84% | +0.13 | +0.82 |
+| **MTUM** | MSCI USA Momentum | <code>$61.68</code> -> <code>$63.29</code> | +2.61% | 31.74% | -30.03% | +0.09 | +0.80 |
 
 ---
 

@@ -35,12 +35,12 @@ Empirical performance over the 251 trading days from December 16, 2025 to Decemb
 
 | Fixed-Income ETF | Asset Class & Rate Profile | Start -> End Price | 1Y Total Return | Annualized Volatility | 1Y Max Drawdown | Daily Corr. vs. IEF |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| **BKLN** | Invesco Senior Loan ETF (Floating) | $19.73 -> $20.50 | +3.93% | 3.13% | -3.07% | +0.03 |
-| **SHY** | iShares 1-3 Year Treasury Bond ETF | $80.04 -> $81.50 | +1.82% | 1.49% | -0.91% | +0.87 |
-| **JNK** | SPDR Bloomberg High Yield Bond ETF | $90.90 -> $91.04 | +0.16% | 3.98% | -3.27% | +0.54 |
-| **HYG** | iShares iBoxx High Yield Corporate ETF | $76.00 -> $76.07 | +0.09% | 3.96% | -3.04% | +0.57 |
-| **IEF** | iShares 7-10 Year Treasury Bond ETF | $92.77 -> $92.17 | -0.64% | 5.29% | -6.81% | +1.00 |
-| **LQD** | iShares iBoxx Investment Grade Corp ETF | $105.45 -> $104.07 | -1.31% | 5.70% | -6.01% | +0.90 |
+| **BKLN** | Invesco Senior Loan ETF (Floating) | <code>$19.73</code> -> <code>$20.50</code> | +3.93% | 3.13% | -3.07% | +0.03 |
+| **SHY** | iShares 1-3 Year Treasury Bond ETF | <code>$80.04</code> -> <code>$81.50</code> | +1.82% | 1.49% | -0.91% | +0.87 |
+| **JNK** | SPDR Bloomberg High Yield Bond ETF | <code>$90.90</code> -> <code>$91.04</code> | +0.16% | 3.98% | -3.27% | +0.54 |
+| **HYG** | iShares iBoxx High Yield Corporate ETF | <code>$76.00</code> -> <code>$76.07</code> | +0.09% | 3.96% | -3.04% | +0.57 |
+| **IEF** | iShares 7-10 Year Treasury Bond ETF | <code>$92.77</code> -> <code>$92.17</code> | -0.64% | 5.29% | -6.81% | +1.00 |
+| **LQD** | iShares iBoxx Investment Grade Corp ETF | <code>$105.45</code> -> <code>$104.07</code> | -1.31% | 5.70% | -6.01% | +0.90 |
 
 ---
 

@@ -34,7 +34,7 @@ Megacap tech earned its premium multiple on an asset-light playbook: gross margi
 
 The rapid scaling of generative artificial intelligence and frontier foundation models has fundamentally inverted this capital structure. To maintain technical parity and secure enterprise workloads, hyperscalers have entered an aggressive, capital-intensive infrastructure cycle characterized by multi-gigawatt data center developments, direct power purchase agreements, and large-scale procurement of graphics processing units (GPUs) and custom application-specific integrated circuits (ASICs). 
 
-With consensus hyperscaler capital expenditures reaching $270.0 billion in FY2025 and projected to surpass $310.0 billion in FY2026, institutional allocators face a fundamental asset pricing transition: the shift of megacap technology from high-margin, asset-light platforms into capital-intensive, industrial-type infrastructure providers.
+With consensus hyperscaler capital expenditures reaching <code>$270.0</code> billion in FY2025 and projected to surpass <code>$310.0</code> billion in FY2026, institutional allocators face a fundamental asset pricing transition: the shift of megacap technology from high-margin, asset-light platforms into capital-intensive, industrial-type infrastructure providers.
 
 This research paper provides an empirical decomposition of hyperscaler balance sheets, quantifies the erosion of economic value added (EVA) spreads, evaluates accounting distortions arising from depreciable useful life mismatches, and examines the implications of capital intensity for cross-sectional factor risk premia.
 

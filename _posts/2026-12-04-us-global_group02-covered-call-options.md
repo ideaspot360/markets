@@ -27,7 +27,7 @@ From December 2, 2025 to December 2, 2026 (252 trading days), <strong>QQQ</stron
 | Metric | QYLD (Global X) | GPIQ (Goldman Sachs) | QQQI (NEOS) | JEPQ (JPMorgan) |
 | :--- | :--- | :--- | :--- | :--- |
 | **Ticker** | **QYLD** | **GPIQ** | **QQQI** | **JEPQ** |
-| **AUM (Late 2026)** | ~$7.52B | ~$6.41B – $6.49B | ~$14.2B – $14.9B | ~$41.4B |
+| **AUM (Late 2026)** | ~$7.52B | ~<code>$6.41B</code> – <code>$6.49B</code> | ~<code>$14.2B</code> – <code>$14.9B</code> | ~$41.4B |
 | **Expense Ratio** | **0.60%** | **0.29%** (net) | **0.68%** | **0.35%** |
 | **Underlying Equity** | Nasdaq-100 Full Replication | Nasdaq-100 Full Replication | Nasdaq-100 Full Replication | Active Nasdaq-100 Selection |
 | **Option Mechanism** | Mechanical 100% ATM<br>Monthly NDX Buy-Write | Dynamic FLEX/Index Calls<br>(25%–75% Overwrite) | Dynamic OTM NDX Calls<br>(Section 1256) | OTM Call Exposure via<br>Up to 20% ELNs |

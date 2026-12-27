@@ -54,7 +54,7 @@ Although all four vehicles target high-quality equity exposure combined with opt
 | **AUM (Assets Under Mgt)** | ~$8.2B | ~$3.5B | ~$1.6B | ~$900M |
 | **Option Overlay Mechanics** | Tactical Single-Stock OTM (0%–40%) | Cboe Target Income Call Overwrite | Systematic S&P 500 Index Overlay | Tactical Single-Stock OTM (0%–40%) |
 | **Target Distribution Yield** | ~4.5% – 5.5% | ~8.0% – 9.5% | ~6.5% – 7.8% | ~11.0% – 12.0% |
-| **Realized 1Y Yield (Empirical)** | 6.81% ($680.61 / $10k) | 9.43% ($942.52 / $10k) | 8.58% ($857.51 / $10k) | 11.05% ($1,104.91 / $10k) |
+| **Realized 1Y Yield (Empirical)** | 6.81% (<code>$680.61</code> / <code>$10</code>k) | 9.43% (<code>$942.52</code> / <code>$10</code>k) | 8.58% (<code>$857.51</code> / <code>$10</code>k) | 11.05% (<code>$1,104.91</code> / <code>$10</code>k) |
 | **Distribution Frequency** | Monthly | Monthly | Monthly | Monthly |
 | **Currency / FX Exposure** | USD Unhedged (100% US Dollar) | USD Unhedged (100% US Dollar) | USD Unhedged (100% US Dollar) | USD Unhedged (100% US Dollar) |
 
