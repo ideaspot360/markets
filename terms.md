@@ -27,6 +27,6 @@ permalink: /terms/
     </p>
 
     <h2>4. Contact</h2>
-    <p>Terms or copyright inquiries: <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+    <p>Terms or copyright inquiries: <a href="{{ '/contact/' | relative_url }}">Guestbook &amp; Inquiries page</a> (no login required, Google Forms).</p>
   </div>
 </article>

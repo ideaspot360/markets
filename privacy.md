@@ -30,7 +30,7 @@ permalink: /privacy/
 
     <h3>3. Contact Us</h3>
     <p>
-      If you have questions about this privacy statement, please contact us at everhashk@gmail.com.
+      If you have questions about this privacy statement, please reach out via our <a href="{{ '/contact/' | relative_url }}">Guestbook &amp; Inquiries page</a> (no login required, Google Forms).
     </p>
   </div>
 </article>
