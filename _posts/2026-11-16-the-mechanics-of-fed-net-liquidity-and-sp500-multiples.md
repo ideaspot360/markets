@@ -74,7 +74,7 @@ The resilience of equity multiples during the 2023–2024 tightening phase was l
 
 | Regime Dimension | 2023–2024 Liquidity Buffer Regime | 2026 Binding Contraction Regime |
 | :--- | :--- | :--- |
-| **ON RRP Facility Balance** | Contracted from \$2.3T to ~\$400B | Depleted to operational friction baseline (~\$165B) |
+| **ON RRP Facility Balance** | Contracted from `$2.3T` to `~$400B` | Depleted to operational friction baseline (~`$165B`) |
 | **Treasury Issuance Absorption** | Money market funds absorbed T-bills via RRP outflows | Primary dealers and depository banks absorb new issuance |
 | **Commercial Bank Reserve Path** | Preserved above \$3.3T despite active asset runoff | Direct reserve subtraction per dollar of QT and TGA accumulation |
 | **Index Multiple Response** | Forward P/E expanded from 17.5x to 21.8x | Forward P/E constrained at 21.8x against elevated hurdle rates |
@@ -115,7 +115,7 @@ To evaluate potential cross-asset trajectories under this balance sheet regime, 
 
 | Scenario | Probability | Primary Balance Sheet Driver | Multiple Trajectory | Relative Asset Class Performance |
 | :--- | :---: | :--- | :--- | :--- |
-| **Scenario A: Policy Normalization & Reserve Floor** | **40%** | Federal Open Market Committee (FOMC) tapers and concludes QT as bank reserves approach \$3.0 trillion; TGA targets stabilize near \$750B. | Forward P/E consolidates within the **20.5x – 21.5x** band; valuation upside remains capped by real rates. | Quality balance-sheet mega-caps with robust Free Cash Flow margins outperform broad cyclical beta. |
+| **Scenario A: Policy Normalization & Reserve Floor** | **40%** | Federal Open Market Committee (FOMC) tapers and concludes QT as bank reserves approach `$3.0 trillion`; TGA targets stabilize near `$750B`. | Forward P/E consolidates within the **20.5x – 21.5x** band; valuation upside remains capped by real rates. | Quality balance-sheet mega-caps with robust Free Cash Flow margins outperform broad cyclical beta. |
 | **Scenario B: Sustained Reserve Runoff & Multiple Friction** | **45%** | Fed maintains runoff pace while Treasury expands coupon auctions, draining commercial bank balances. | Forward multiples compress toward **18.5x – 19.5x**, creating an approximate 10% valuation drag. | Cash equivalents, short-duration Treasury bills, defensive dividend growth profiles, and short-duration cash-flow assets. |
 | **Scenario C: Settlement Volatility & Liquidity Shock** | **15%** | Concentrated tax settlement drives sharp TGA accumulation; repo spreads print above the interest on reserve balances (IORB). | Rapid multiple compression testing **17.0x – 17.5x** forward earnings amid institutional de-grossing. | Long volatility structures, systematic trend-following strategies, and the U.S. Dollar Index (`DXY`). |
 
